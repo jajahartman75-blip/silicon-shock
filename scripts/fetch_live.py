@@ -15,6 +15,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -97,7 +98,27 @@ def get_json(url, tries=2, wait=5, timeout=25):
             except json.JSONDecodeError:
                 # GDELT answers errors (bad query, rate limit) as plain text
                 raise RuntimeError("Non-JSON response: " + body[:200].strip())
-        except Exception as e:  # noqa: BLE001 - log and retry any failure
+        except urllib.error.HTTPError as e:
+            # Keep the site's own explanation (FRED and EIA say why a key was refused)
+            try:
+                detail = e.read().decode("utf-8", "replace")[:240]
+            except Exception:  # noqa: BLE001
+                detail = ""
+            detail = " ".join(detail.split())
+            # never let a key end up in the public live.json
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+            for k in q.get("api_key", []):
+                if k:
+                    detail = detail.replace(k, "***")
+            last = RuntimeError(f"HTTP {e.code} {e.reason}" + (f" - {detail}" if detail else ""))
+            if e.code in (400, 401, 403, 404):
+                break  # a bad key or request will not fix itself on a retry
+            if e.code == 429 and i < tries - 1:
+                time.sleep(30)  # GDELT rate limit: back off longer
+                continue
+            if i < tries - 1:
+                time.sleep(wait * (i + 1))
+        except Exception as e:  # noqa: BLE001 - log and retry any other failure
             last = e
             if i < tries - 1:
                 time.sleep(wait * (i + 1))
@@ -147,7 +168,7 @@ def fetch_topic(t):
     prior = counts[:-7][-28:]
     baseline = (sum(prior) / len(prior) * 7) if prior else 0.0
     lvl, ratio = level_from_news(last7, baseline)
-    time.sleep(6)  # GDELT asks for at most one request every 5 seconds
+    time.sleep(10)  # GDELT asks for at most one request every 5 seconds
 
     q = {"query": t["query"], "mode": "artlist", "format": "json", "timespan": "7d",
          "maxrecords": "8", "sort": "hybridrel"}
@@ -163,7 +184,7 @@ def fetch_topic(t):
                      "date": gdelt_date(a.get("seendate", ""))})
         if len(arts) == 5:
             break
-    time.sleep(6)
+    time.sleep(10)
     return {
         "label": t["label"], "method": "news_volume", "level": lvl, "levelName": LEVELS[lvl],
         "last7": last7, "baseline7": round(baseline, 1), "ratio": round(ratio, 2),
@@ -185,7 +206,7 @@ def level_from_pct(p, steps):
 
 
 def fetch_fred(series_id, label, unit, note):
-    key = os.environ.get("FRED_API_KEY")
+    key = (os.environ.get("FRED_API_KEY") or "").strip().strip("\"'")
     if not key:
         raise RuntimeError("FRED_API_KEY is not set")
     url = "https://api.stlouisfed.org/fred/series/observations?" + urllib.parse.urlencode({
@@ -212,7 +233,7 @@ def fetch_fred(series_id, label, unit, note):
 
 
 def fetch_eia(route, series, label, unit, note, src_url):
-    key = os.environ.get("EIA_API_KEY")
+    key = (os.environ.get("EIA_API_KEY") or "").strip().strip("\"'")
     if not key:
         raise RuntimeError("EIA_API_KEY is not set")
     params = [("api_key", key), ("frequency", "daily"), ("data[0]", "value"),
@@ -304,7 +325,7 @@ def main():
             data["topics"][t["key"]] = prev
             errors.append(f"topic {t['key']}: {e}")
             log(f"error topic {t['key']}: {e}")
-            time.sleep(6)
+            time.sleep(10)
 
     data["deadlines"] = DEADLINES
     data["mode"] = "live"
