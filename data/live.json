@@ -1,7 +1,7 @@
 {
- "mode": "snapshot",
- "updated": "2026-12-24T22:00:00Z",
- "method": "Snapshot assembled by hand on Dec 24, 2026 from dated news and official data. The scheduled GitHub job replaces it with computed levels from GDELT, FRED and EIA.",
+ "mode": "live",
+ "updated": "2026-12-25T07:28:37Z",
+ "method": "Topic levels compare the last 7 days of matching news articles (GDELT) with the average week of the 4 weeks before. Price levels compare the latest value with its 90-day average (energy) or 12 months earlier (industrial gas).",
  "topics": {
   "taiwan_strait": {
    "label": "Taiwan Strait military activity",
@@ -23,7 +23,8 @@
      "date": "2026-12-02"
     }
    ],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "shipping_lanes": {
    "label": "South China Sea and Malacca shipping",
@@ -32,7 +33,8 @@
    "levelName": null,
    "note": "No snapshot assessment. The first live update will score this topic.",
    "articles": [],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "hormuz_lng": {
    "label": "Hormuz and LNG supply",
@@ -48,7 +50,8 @@
      "date": "2026-11-06"
     }
    ],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "us_export": {
    "label": "U.S. chip export controls",
@@ -76,7 +79,8 @@
      "date": "2026-12-08"
     }
    ],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "china_minerals": {
    "label": "China minerals export curbs",
@@ -104,7 +108,8 @@
      "date": "2026-12-07"
     }
    ],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "helium": {
    "label": "Helium supply",
@@ -126,7 +131,8 @@
      "date": "2026-07-15"
     }
    ],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   },
   "taiwan_quake": {
    "label": "Taiwan earthquakes and power",
@@ -135,7 +141,8 @@
    "levelName": null,
    "note": "No snapshot assessment. The first live update will score this topic.",
    "articles": [],
-   "status": "snapshot"
+   "status": "error",
+   "error": "HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
   }
  },
  "series": {
@@ -146,14 +153,54 @@
    "url": "https://fred.stlouisfed.org/series/PCU325120325120",
    "note": "Helium has no public spot price. This U.S. producer price index for industrial gas makers is the closest public signal.",
    "latest": {
-    "date": "2026-07-01",
-    "value": 297.217
+    "date": "2026-11-01",
+    "value": 300.037
    },
-   "change": 11.9,
-   "changeLabel": "vs Oct 2025",
+   "change": 11.7,
+   "changeLabel": "vs 2025-11",
    "level": 2,
    "levelName": "Elevated",
    "history": [
+    {
+     "date": "2024-12-01",
+     "value": 234.951
+    },
+    {
+     "date": "2025-01-01",
+     "value": 258.575
+    },
+    {
+     "date": "2025-02-01",
+     "value": 261.588
+    },
+    {
+     "date": "2025-03-01",
+     "value": 256.685
+    },
+    {
+     "date": "2025-04-01",
+     "value": 271.632
+    },
+    {
+     "date": "2025-05-01",
+     "value": 272.026
+    },
+    {
+     "date": "2025-06-01",
+     "value": 279.168
+    },
+    {
+     "date": "2025-07-01",
+     "value": 284.852
+    },
+    {
+     "date": "2025-08-01",
+     "value": 281.868
+    },
+    {
+     "date": "2025-09-01",
+     "value": 276.589
+    },
     {
      "date": "2025-10-01",
      "value": 265.645
@@ -168,11 +215,11 @@
     },
     {
      "date": "2026-01-01",
-     "value": 310.681
+     "value": 294.434
     },
     {
      "date": "2026-02-01",
-     "value": 310.738
+     "value": 289.08
     },
     {
      "date": "2026-03-01",
@@ -188,144 +235,1029 @@
     },
     {
      "date": "2026-06-01",
-     "value": 290.968
+     "value": 290.967
     },
     {
      "date": "2026-07-01",
-     "value": 297.217
+     "value": 297.41
+    },
+    {
+     "date": "2026-08-01",
+     "value": 292.965
+    },
+    {
+     "date": "2026-09-01",
+     "value": 297.627
+    },
+    {
+     "date": "2026-10-01",
+     "value": 300.059
+    },
+    {
+     "date": "2026-11-01",
+     "value": 300.037
     }
    ],
-   "status": "snapshot"
+   "status": "ok",
+   "fetched": "2026-12-25T07:21:13Z"
   },
   "henry_hub": {
    "label": "Natural gas, Henry Hub spot",
    "unit": "$/MMBtu",
-   "source": "U.S. Energy Information Administration (weekly, via Alpha Vantage)",
-   "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm",
+   "source": "FRED (U.S. Energy Information Administration data)",
+   "url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "note": "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.",
    "latest": {
-    "date": "2026-12-18",
-    "value": 3.3
+    "date": "2026-12-22",
+    "value": 2.7
    },
-   "change": 10.1,
-   "changeLabel": "vs prior 13 weeks",
-   "level": 1,
-   "levelName": "Watch",
+   "change": -9.2,
+   "changeLabel": "vs 90-day average",
+   "level": 0,
+   "levelName": "Low",
    "history": [
     {
-     "date": "2026-06-26",
-     "value": 3.2
+     "date": "2026-07-06",
+     "value": 3.29
     },
     {
-     "date": "2026-07-03",
-     "value": 3.34
+     "date": "2026-07-07",
+     "value": 3.13
+    },
+    {
+     "date": "2026-07-08",
+     "value": 3.13
+    },
+    {
+     "date": "2026-07-09",
+     "value": 3.17
     },
     {
      "date": "2026-07-10",
-     "value": 3.09
+     "value": 2.73
+    },
+    {
+     "date": "2026-07-13",
+     "value": 2.83
+    },
+    {
+     "date": "2026-07-14",
+     "value": 2.76
+    },
+    {
+     "date": "2026-07-15",
+     "value": 2.8
+    },
+    {
+     "date": "2026-07-16",
+     "value": 2.83
     },
     {
      "date": "2026-07-17",
-     "value": 2.79
+     "value": 2.75
+    },
+    {
+     "date": "2026-07-20",
+     "value": 2.8
+    },
+    {
+     "date": "2026-07-21",
+     "value": 2.8
+    },
+    {
+     "date": "2026-07-22",
+     "value": 2.93
+    },
+    {
+     "date": "2026-07-23",
+     "value": 2.92
     },
     {
      "date": "2026-07-24",
-     "value": 2.86
+     "value": 2.87
+    },
+    {
+     "date": "2026-07-27",
+     "value": 2.63
+    },
+    {
+     "date": "2026-07-28",
+     "value": 2.65
+    },
+    {
+     "date": "2026-07-29",
+     "value": 2.58
+    },
+    {
+     "date": "2026-07-30",
+     "value": 2.65
     },
     {
      "date": "2026-07-31",
-     "value": 2.62
+     "value": 2.59
+    },
+    {
+     "date": "2026-08-03",
+     "value": 2.81
+    },
+    {
+     "date": "2026-08-04",
+     "value": 2.74
+    },
+    {
+     "date": "2026-08-05",
+     "value": 2.6
+    },
+    {
+     "date": "2026-08-06",
+     "value": 2.6
     },
     {
      "date": "2026-08-07",
-     "value": 2.66
+     "value": 2.56
+    },
+    {
+     "date": "2026-08-10",
+     "value": 2.72
+    },
+    {
+     "date": "2026-08-11",
+     "value": 2.79
+    },
+    {
+     "date": "2026-08-12",
+     "value": 2.82
+    },
+    {
+     "date": "2026-08-13",
+     "value": 2.82
     },
     {
      "date": "2026-08-14",
      "value": 2.79
     },
     {
-     "date": "2026-08-21",
-     "value": 2.86
+     "date": "2026-08-17",
+     "value": 2.77
     },
     {
-     "date": "2026-08-28",
-     "value": 2.81
+     "date": "2026-08-18",
+     "value": 2.82
     },
     {
-     "date": "2026-09-04",
-     "value": 2.91
-    },
-    {
-     "date": "2026-09-11",
-     "value": 2.79
-    },
-    {
-     "date": "2026-09-18",
+     "date": "2026-08-19",
      "value": 2.94
     },
     {
+     "date": "2026-08-20",
+     "value": 2.94
+    },
+    {
+     "date": "2026-08-21",
+     "value": 2.82
+    },
+    {
+     "date": "2026-08-24",
+     "value": 2.83
+    },
+    {
+     "date": "2026-08-25",
+     "value": 2.7
+    },
+    {
+     "date": "2026-08-26",
+     "value": 2.81
+    },
+    {
+     "date": "2026-08-27",
+     "value": 2.89
+    },
+    {
+     "date": "2026-08-28",
+     "value": 2.82
+    },
+    {
+     "date": "2026-08-31",
+     "value": 2.9
+    },
+    {
+     "date": "2026-09-01",
+     "value": 2.9
+    },
+    {
+     "date": "2026-09-02",
+     "value": 2.88
+    },
+    {
+     "date": "2026-09-03",
+     "value": 2.95
+    },
+    {
+     "date": "2026-09-04",
+     "value": 2.92
+    },
+    {
+     "date": "2026-09-08",
+     "value": 2.9
+    },
+    {
+     "date": "2026-09-09",
+     "value": 2.81
+    },
+    {
+     "date": "2026-09-10",
+     "value": 2.76
+    },
+    {
+     "date": "2026-09-11",
+     "value": 2.71
+    },
+    {
+     "date": "2026-09-14",
+     "value": 2.85
+    },
+    {
+     "date": "2026-09-15",
+     "value": 2.97
+    },
+    {
+     "date": "2026-09-16",
+     "value": 3.0
+    },
+    {
+     "date": "2026-09-17",
+     "value": 2.9
+    },
+    {
+     "date": "2026-09-18",
+     "value": 2.97
+    },
+    {
+     "date": "2026-09-21",
+     "value": 2.93
+    },
+    {
+     "date": "2026-09-22",
+     "value": 2.9
+    },
+    {
+     "date": "2026-09-23",
+     "value": 3.06
+    },
+    {
+     "date": "2026-09-24",
+     "value": 3.0
+    },
+    {
      "date": "2026-09-25",
+     "value": 3.21
+    },
+    {
+     "date": "2026-09-28",
+     "value": 3.13
+    },
+    {
+     "date": "2026-09-29",
+     "value": 3.18
+    },
+    {
+     "date": "2026-09-30",
      "value": 3.02
     },
     {
+     "date": "2026-10-01",
+     "value": 3.0
+    },
+    {
      "date": "2026-10-02",
-     "value": 3.05
+     "value": 2.9
+    },
+    {
+     "date": "2026-10-05",
+     "value": 2.96
+    },
+    {
+     "date": "2026-10-06",
+     "value": 3.03
+    },
+    {
+     "date": "2026-10-07",
+     "value": 3.16
+    },
+    {
+     "date": "2026-10-08",
+     "value": 3.24
     },
     {
      "date": "2026-10-09",
      "value": 3.1
     },
     {
+     "date": "2026-10-12",
+     "value": 3.1
+    },
+    {
+     "date": "2026-10-13",
+     "value": 3.14
+    },
+    {
+     "date": "2026-10-14",
+     "value": 3.22
+    },
+    {
+     "date": "2026-10-15",
+     "value": 3.3
+    },
+    {
      "date": "2026-10-16",
-     "value": 3.2
+     "value": 3.22
+    },
+    {
+     "date": "2026-10-19",
+     "value": 3.28
+    },
+    {
+     "date": "2026-10-20",
+     "value": 3.1
+    },
+    {
+     "date": "2026-10-21",
+     "value": 3.01
+    },
+    {
+     "date": "2026-10-22",
+     "value": 2.95
     },
     {
      "date": "2026-10-23",
-     "value": 3.02
+     "value": 2.78
+    },
+    {
+     "date": "2026-10-26",
+     "value": 2.52
+    },
+    {
+     "date": "2026-10-27",
+     "value": 2.76
+    },
+    {
+     "date": "2026-10-28",
+     "value": 2.86
+    },
+    {
+     "date": "2026-10-29",
+     "value": 2.68
     },
     {
      "date": "2026-10-30",
-     "value": 2.65
+     "value": 2.42
     },
     {
-     "date": "2026-11-06",
+     "date": "2026-11-02",
+     "value": 2.54
+    },
+    {
+     "date": "2026-11-03",
+     "value": 2.63
+    },
+    {
+     "date": "2026-11-04",
+     "value": 2.63
+    },
+    {
+     "date": "2026-11-05",
      "value": 2.61
     },
     {
+     "date": "2026-11-06",
+     "value": 2.6
+    },
+    {
+     "date": "2026-11-09",
+     "value": 2.89
+    },
+    {
+     "date": "2026-11-10",
+     "value": 3.0
+    },
+    {
+     "date": "2026-11-11",
+     "value": 3.0
+    },
+    {
+     "date": "2026-11-12",
+     "value": 3.0
+    },
+    {
      "date": "2026-11-13",
-     "value": 3.03
+     "value": 3.26
+    },
+    {
+     "date": "2026-11-16",
+     "value": 3.2
+    },
+    {
+     "date": "2026-11-17",
+     "value": 3.1
+    },
+    {
+     "date": "2026-11-18",
+     "value": 3.24
+    },
+    {
+     "date": "2026-11-19",
+     "value": 3.31
     },
     {
      "date": "2026-11-20",
-     "value": 3.23
+     "value": 3.29
+    },
+    {
+     "date": "2026-11-23",
+     "value": 3.28
+    },
+    {
+     "date": "2026-11-24",
+     "value": 3.3
+    },
+    {
+     "date": "2026-11-25",
+     "value": 3.29
     },
     {
      "date": "2026-11-27",
      "value": 3.29
     },
     {
+     "date": "2026-11-30",
+     "value": 3.1
+    },
+    {
+     "date": "2026-12-01",
+     "value": 3.14
+    },
+    {
+     "date": "2026-12-02",
+     "value": 3.1
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2.84
+    },
+    {
      "date": "2026-12-04",
-     "value": 2.94
+     "value": 2.54
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.54
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3.09
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2.9
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.95
     },
     {
      "date": "2026-12-11",
      "value": 2.87
     },
     {
+     "date": "2026-12-14",
+     "value": 3.16
+    },
+    {
+     "date": "2026-12-15",
+     "value": 3.29
+    },
+    {
+     "date": "2026-12-16",
+     "value": 3.55
+    },
+    {
+     "date": "2026-12-17",
+     "value": 3.26
+    },
+    {
      "date": "2026-12-18",
-     "value": 3.3
+     "value": 3.22
+    },
+    {
+     "date": "2026-12-21",
+     "value": 2.99
+    },
+    {
+     "date": "2026-12-22",
+     "value": 2.7
     }
    ],
-   "status": "snapshot"
+   "status": "ok",
+   "fetched": "2026-12-25T07:21:13Z"
   },
   "brent": {
    "label": "Brent crude oil spot",
    "unit": "$/bbl",
-   "source": "U.S. Energy Information Administration",
-   "url": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+   "source": "FRED (U.S. Energy Information Administration data)",
+   "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "note": "Drives jet fuel and air freight costs on every J&J lane.",
-   "status": "pending"
+   "latest": {
+    "date": "2026-12-22",
+    "value": 93.05
+   },
+   "change": -12.4,
+   "changeLabel": "vs 90-day average",
+   "level": 0,
+   "levelName": "Low",
+   "history": [
+    {
+     "date": "2026-07-07",
+     "value": 71.78
+    },
+    {
+     "date": "2026-07-08",
+     "value": 76.5
+    },
+    {
+     "date": "2026-07-09",
+     "value": 74.46
+    },
+    {
+     "date": "2026-07-10",
+     "value": 74.34
+    },
+    {
+     "date": "2026-07-13",
+     "value": 81.62
+    },
+    {
+     "date": "2026-07-14",
+     "value": 83.69
+    },
+    {
+     "date": "2026-07-15",
+     "value": 83.08
+    },
+    {
+     "date": "2026-07-16",
+     "value": 81.23
+    },
+    {
+     "date": "2026-07-17",
+     "value": 85.01
+    },
+    {
+     "date": "2026-07-20",
+     "value": 86.99
+    },
+    {
+     "date": "2026-07-21",
+     "value": 93.85
+    },
+    {
+     "date": "2026-07-22",
+     "value": 94.12
+    },
+    {
+     "date": "2026-07-23",
+     "value": 105.32
+    },
+    {
+     "date": "2026-07-24",
+     "value": 100.31
+    },
+    {
+     "date": "2026-07-27",
+     "value": 91.82
+    },
+    {
+     "date": "2026-07-28",
+     "value": 85.51
+    },
+    {
+     "date": "2026-07-29",
+     "value": 91.95
+    },
+    {
+     "date": "2026-07-30",
+     "value": 91.91
+    },
+    {
+     "date": "2026-07-31",
+     "value": 96.95
+    },
+    {
+     "date": "2026-08-03",
+     "value": 88.9
+    },
+    {
+     "date": "2026-08-04",
+     "value": 86.47
+    },
+    {
+     "date": "2026-08-05",
+     "value": 86.65
+    },
+    {
+     "date": "2026-08-06",
+     "value": 89.65
+    },
+    {
+     "date": "2026-08-07",
+     "value": 87.62
+    },
+    {
+     "date": "2026-08-10",
+     "value": 92.74
+    },
+    {
+     "date": "2026-08-11",
+     "value": 93.26
+    },
+    {
+     "date": "2026-08-12",
+     "value": 92.52
+    },
+    {
+     "date": "2026-08-13",
+     "value": 92.03
+    },
+    {
+     "date": "2026-08-14",
+     "value": 92.02
+    },
+    {
+     "date": "2026-08-17",
+     "value": 92.43
+    },
+    {
+     "date": "2026-08-18",
+     "value": 95.29
+    },
+    {
+     "date": "2026-08-19",
+     "value": 92.37
+    },
+    {
+     "date": "2026-08-20",
+     "value": 94.0
+    },
+    {
+     "date": "2026-08-21",
+     "value": 96.92
+    },
+    {
+     "date": "2026-08-24",
+     "value": 92.71
+    },
+    {
+     "date": "2026-08-25",
+     "value": 88.24
+    },
+    {
+     "date": "2026-08-26",
+     "value": 87.77
+    },
+    {
+     "date": "2026-08-27",
+     "value": 90.18
+    },
+    {
+     "date": "2026-08-28",
+     "value": 89.75
+    },
+    {
+     "date": "2026-09-01",
+     "value": 96.02
+    },
+    {
+     "date": "2026-09-02",
+     "value": 97.59
+    },
+    {
+     "date": "2026-09-03",
+     "value": 100.52
+    },
+    {
+     "date": "2026-09-04",
+     "value": 102.24
+    },
+    {
+     "date": "2026-09-07",
+     "value": 104.47
+    },
+    {
+     "date": "2026-09-08",
+     "value": 106.12
+    },
+    {
+     "date": "2026-09-09",
+     "value": 109.51
+    },
+    {
+     "date": "2026-09-10",
+     "value": 120.98
+    },
+    {
+     "date": "2026-09-11",
+     "value": 118.06
+    },
+    {
+     "date": "2026-09-14",
+     "value": 121.25
+    },
+    {
+     "date": "2026-09-15",
+     "value": 130.8
+    },
+    {
+     "date": "2026-09-16",
+     "value": 127.84
+    },
+    {
+     "date": "2026-09-17",
+     "value": 121.18
+    },
+    {
+     "date": "2026-09-18",
+     "value": 119.66
+    },
+    {
+     "date": "2026-09-21",
+     "value": 116.15
+    },
+    {
+     "date": "2026-09-22",
+     "value": 114.89
+    },
+    {
+     "date": "2026-09-23",
+     "value": 117.45
+    },
+    {
+     "date": "2026-09-24",
+     "value": 120.92
+    },
+    {
+     "date": "2026-09-25",
+     "value": 116.01
+    },
+    {
+     "date": "2026-09-28",
+     "value": 119.97
+    },
+    {
+     "date": "2026-09-29",
+     "value": 113.96
+    },
+    {
+     "date": "2026-09-30",
+     "value": 115.91
+    },
+    {
+     "date": "2026-10-01",
+     "value": 114.82
+    },
+    {
+     "date": "2026-10-02",
+     "value": 135.51
+    },
+    {
+     "date": "2026-10-05",
+     "value": 125.51
+    },
+    {
+     "date": "2026-10-06",
+     "value": 125.44
+    },
+    {
+     "date": "2026-10-07",
+     "value": 126.0
+    },
+    {
+     "date": "2026-10-08",
+     "value": 130.18
+    },
+    {
+     "date": "2026-10-09",
+     "value": 130.03
+    },
+    {
+     "date": "2026-10-12",
+     "value": 129.95
+    },
+    {
+     "date": "2026-10-13",
+     "value": 125.78
+    },
+    {
+     "date": "2026-10-14",
+     "value": 126.55
+    },
+    {
+     "date": "2026-10-15",
+     "value": 126.35
+    },
+    {
+     "date": "2026-10-16",
+     "value": 119.33
+    },
+    {
+     "date": "2026-10-19",
+     "value": 118.82
+    },
+    {
+     "date": "2026-10-20",
+     "value": 115.22
+    },
+    {
+     "date": "2026-10-21",
+     "value": 117.37
+    },
+    {
+     "date": "2026-10-22",
+     "value": 125.39
+    },
+    {
+     "date": "2026-10-23",
+     "value": 128.3
+    },
+    {
+     "date": "2026-10-26",
+     "value": 128.12
+    },
+    {
+     "date": "2026-10-27",
+     "value": 123.1
+    },
+    {
+     "date": "2026-10-28",
+     "value": 119.2
+    },
+    {
+     "date": "2026-10-29",
+     "value": 115.28
+    },
+    {
+     "date": "2026-10-30",
+     "value": 120.15
+    },
+    {
+     "date": "2026-11-02",
+     "value": 107.39
+    },
+    {
+     "date": "2026-11-03",
+     "value": 107.03
+    },
+    {
+     "date": "2026-11-04",
+     "value": 91.84
+    },
+    {
+     "date": "2026-11-05",
+     "value": 97.96
+    },
+    {
+     "date": "2026-11-06",
+     "value": 97.83
+    },
+    {
+     "date": "2026-11-09",
+     "value": 91.03
+    },
+    {
+     "date": "2026-11-10",
+     "value": 90.16
+    },
+    {
+     "date": "2026-11-11",
+     "value": 92.14
+    },
+    {
+     "date": "2026-11-12",
+     "value": 95.42
+    },
+    {
+     "date": "2026-11-13",
+     "value": 95.17
+    },
+    {
+     "date": "2026-11-16",
+     "value": 92.9
+    },
+    {
+     "date": "2026-11-17",
+     "value": 92.94
+    },
+    {
+     "date": "2026-11-18",
+     "value": 92.88
+    },
+    {
+     "date": "2026-11-19",
+     "value": 95.17
+    },
+    {
+     "date": "2026-11-20",
+     "value": 92.76
+    },
+    {
+     "date": "2026-11-23",
+     "value": 91.2
+    },
+    {
+     "date": "2026-11-24",
+     "value": 91.8
+    },
+    {
+     "date": "2026-11-25",
+     "value": 96.11
+    },
+    {
+     "date": "2026-11-26",
+     "value": 98.14
+    },
+    {
+     "date": "2026-11-27",
+     "value": 99.91
+    },
+    {
+     "date": "2026-11-30",
+     "value": 99.13
+    },
+    {
+     "date": "2026-12-01",
+     "value": 98.28
+    },
+    {
+     "date": "2026-12-02",
+     "value": 101.81
+    },
+    {
+     "date": "2026-12-03",
+     "value": 99.52
+    },
+    {
+     "date": "2026-12-04",
+     "value": 96.89
+    },
+    {
+     "date": "2026-12-07",
+     "value": 95.19
+    },
+    {
+     "date": "2026-12-08",
+     "value": 101.36
+    },
+    {
+     "date": "2026-12-09",
+     "value": 95.7
+    },
+    {
+     "date": "2026-12-10",
+     "value": 90.83
+    },
+    {
+     "date": "2026-12-11",
+     "value": 84.37
+    },
+    {
+     "date": "2026-12-14",
+     "value": 84.28
+    },
+    {
+     "date": "2026-12-15",
+     "value": 83.33
+    },
+    {
+     "date": "2026-12-16",
+     "value": 85.39
+    },
+    {
+     "date": "2026-12-17",
+     "value": 92.59
+    },
+    {
+     "date": "2026-12-18",
+     "value": 90.39
+    },
+    {
+     "date": "2026-12-21",
+     "value": 92.01
+    },
+    {
+     "date": "2026-12-22",
+     "value": 93.05
+    }
+   ],
+   "status": "ok",
+   "fetched": "2026-12-25T07:21:14Z"
   }
  },
  "deadlines": [
@@ -342,5 +1274,13 @@
    "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
   }
  ],
- "errors": []
+ "errors": [
+  "topic taiwan_strait: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic shipping_lanes: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic hormuz_lng: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic us_export: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic china_minerals: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic helium: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant",
+  "topic taiwan_quake: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant"
+ ]
 }
