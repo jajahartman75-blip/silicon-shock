@@ -266,18 +266,61 @@ def fetch_eia(route, series, label, unit, note, src_url):
     }
 
 
+def fetch_fred_daily(series_id, label, unit, note):
+    """Daily FRED price series (EIA data republished by FRED): latest vs 90-day average."""
+    key = (os.environ.get("FRED_API_KEY") or "").strip().strip("\"'")
+    if not key:
+        raise RuntimeError("FRED_API_KEY is not set")
+    url = "https://api.stlouisfed.org/fred/series/observations?" + urllib.parse.urlencode({
+        "series_id": series_id, "api_key": key, "file_type": "json",
+        "sort_order": "desc", "limit": "160"})
+    j = get_json(url)
+    rows = [(o["date"], float(o["value"])) for o in j.get("observations", []) if o.get("value") not in (None, ".", "")]
+    if not rows:
+        raise RuntimeError("no observations")
+    rows.sort()
+    latest = rows[-1]
+    window = [v for _, v in rows[-91:-1]] or [latest[1]]
+    avg = sum(window) / len(window)
+    change = pct(latest[1], avg)
+    lvl = level_from_pct(change, [10, 20, 40])
+    return {
+        "label": label, "unit": unit, "source": "FRED (U.S. Energy Information Administration data)",
+        "url": f"https://fred.stlouisfed.org/series/{series_id}", "note": note,
+        "latest": {"date": latest[0], "value": latest[1]},
+        "change": round(change, 1), "changeLabel": "vs 90-day average",
+        "level": lvl, "levelName": LEVELS[lvl],
+        "history": [{"date": d, "value": v} for d, v in rows[-120:]],
+        "status": "ok", "fetched": now_iso(),
+    }
+
+
+def eia_or_fred(fred_id, eia_args, label, unit, note):
+    """EIA blocks some cloud servers (GitHub Actions), so FRED's copy of the
+    same EIA series comes first; the EIA API is a fallback if an EIA key is set."""
+    try:
+        return fetch_fred_daily(fred_id, label, unit, note)
+    except Exception as first:  # noqa: BLE001
+        if not (os.environ.get("EIA_API_KEY") or "").strip():
+            raise
+        try:
+            return fetch_eia(eia_args[0], eia_args[1], label, unit, note, eia_args[2])
+        except Exception:  # noqa: BLE001
+            raise first
+
+
 SERIES = [
     ("industrial_gas", lambda: fetch_fred(
         "PCU325120325120", "Industrial gas prices (helium proxy)", "index",
         "Helium has no public spot price. This U.S. producer price index for industrial gas makers is the closest public signal.")),
-    ("henry_hub", lambda: fetch_eia(
-        "natural-gas/pri/fut", "RNGWHHD", "Natural gas, Henry Hub spot", "$/MMBtu",
-        "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.",
-        "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm")),
-    ("brent", lambda: fetch_eia(
-        "petroleum/pri/spt", "RBRTE", "Brent crude oil spot", "$/bbl",
-        "Drives jet fuel and air freight costs on every J&J lane.",
-        "https://www.eia.gov/dnav/pet/hist/rbrted.htm")),
+    ("henry_hub", lambda: eia_or_fred(
+        "DHHNGSP", ("natural-gas/pri/fut", "RNGWHHD", "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"),
+        "Natural gas, Henry Hub spot", "$/MMBtu",
+        "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.")),
+    ("brent", lambda: eia_or_fred(
+        "DCOILBRENTEU", ("petroleum/pri/spt", "RBRTE", "https://www.eia.gov/dnav/pet/hist/rbrted.htm"),
+        "Brent crude oil spot", "$/bbl",
+        "Drives jet fuel and air freight costs on every J&J lane.")),
 ]
 
 
