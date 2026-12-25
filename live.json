@@ -1,0 +1,346 @@
+{
+ "mode": "snapshot",
+ "updated": "2026-12-24T22:00:00Z",
+ "method": "Snapshot assembled by hand on Dec 24, 2026 from dated news and official data. The scheduled GitHub job replaces it with computed levels from GDELT, FRED and EIA.",
+ "topics": {
+  "taiwan_strait": {
+   "label": "Taiwan Strait military activity",
+   "method": "snapshot",
+   "level": 1,
+   "levelName": "Watch",
+   "note": "China Coast Guard patrols east of Taiwan after the Nov 28 local elections; Taiwan reported no signs of large PLA drills on Dec 1.",
+   "articles": [
+    {
+     "title": "Taiwan military sees no immediate sign of PLA planning major drills",
+     "url": "https://focustaiwan.tw/politics/202612010012",
+     "domain": "focustaiwan.tw",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "No sign yet of any major PLA drills: military",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736",
+     "domain": "taipeitimes.com",
+     "date": "2026-12-02"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "shipping_lanes": {
+   "label": "South China Sea and Malacca shipping",
+   "method": "snapshot",
+   "level": null,
+   "levelName": null,
+   "note": "No snapshot assessment. The first live update will score this topic.",
+   "articles": [],
+   "status": "snapshot"
+  },
+  "hormuz_lng": {
+   "label": "Hormuz and LNG supply",
+   "method": "snapshot",
+   "level": 2,
+   "levelName": "Elevated",
+   "note": "The Iran war cut about 30% of world helium supply and disrupted Gulf energy flows; U.S. gas prices remain near normal.",
+   "articles": [
+    {
+     "title": "Can chip manufacturers find an alternative to helium?",
+     "url": "https://www.marketplace.org/story/2026/11/06/helium-shortage",
+     "domain": "marketplace.org",
+     "date": "2026-11-06"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "us_export": {
+   "label": "U.S. chip export controls",
+   "method": "snapshot",
+   "level": 3,
+   "levelName": "High",
+   "note": "Commerce tightened rules Nov 16; Nvidia halted compliant China shipments Dec 15; Congress passed a chip export package Dec 20–21 that awaits the President's signature.",
+   "articles": [
+    {
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+     "domain": "opb.org",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Nvidia halts China shipments as Congress presses Lutnick on chip controls",
+     "url": "https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026",
+     "domain": "factrail.ai",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Nvidia China export controls: where things stand",
+     "url": "https://leverageshares.com/us/insights/nvidia-china-export-controls-2026/",
+     "domain": "leverageshares.com",
+     "date": "2026-12-08"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "china_minerals": {
+   "label": "China minerals export curbs",
+   "method": "snapshot",
+   "level": 3,
+   "levelName": "High",
+   "note": "China is weighing broader rare earth curbs, including a possible ban, in retaliation for the U.S. chip bill; it fined two Japanese firms for gallium violations Dec 24.",
+   "articles": [
+    {
+     "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill (Reuters)",
+     "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+     "domain": "cp24.com",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "China fines two Japanese firms for breaching gallium export controls",
+     "url": "https://www.caixinglobal.com/2026-12-24/china-fines-two-japanese-firms-for-breaching-gallium-export-controls-102518486.html",
+     "domain": "caixinglobal.com",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "China export controls 2026: rare earths and licences",
+     "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html",
+     "domain": "batongls.com",
+     "date": "2026-12-07"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "helium": {
+   "label": "Helium supply",
+   "method": "snapshot",
+   "level": 2,
+   "levelName": "Elevated",
+   "note": "About 30% of global helium supply has been cut off since the Iran war began; chipmakers are drawing on 4–6 months of inventory.",
+   "articles": [
+    {
+     "title": "Can chip manufacturers find an alternative to helium?",
+     "url": "https://www.marketplace.org/story/2026/11/06/helium-shortage",
+     "domain": "marketplace.org",
+     "date": "2026-11-06"
+    },
+    {
+     "title": "Why helium supply is becoming a bigger risk for advanced semiconductor manufacturing",
+     "url": "https://www.mobilityglobal.com/en-us/automotive-insights/blog/helium-supply-risk",
+     "domain": "mobilityglobal.com",
+     "date": "2026-07-15"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "taiwan_quake": {
+   "label": "Taiwan earthquakes and power",
+   "method": "snapshot",
+   "level": null,
+   "levelName": null,
+   "note": "No snapshot assessment. The first live update will score this topic.",
+   "articles": [],
+   "status": "snapshot"
+  }
+ },
+ "series": {
+  "industrial_gas": {
+   "label": "Industrial gas prices (helium proxy)",
+   "unit": "index",
+   "source": "FRED (U.S. Bureau of Labor Statistics)",
+   "url": "https://fred.stlouisfed.org/series/PCU325120325120",
+   "note": "Helium has no public spot price. This U.S. producer price index for industrial gas makers is the closest public signal.",
+   "latest": {
+    "date": "2026-07-01",
+    "value": 297.217
+   },
+   "change": 11.9,
+   "changeLabel": "vs Oct 2025",
+   "level": 2,
+   "levelName": "Elevated",
+   "history": [
+    {
+     "date": "2025-10-01",
+     "value": 265.645
+    },
+    {
+     "date": "2025-11-01",
+     "value": 268.5
+    },
+    {
+     "date": "2025-12-01",
+     "value": 279.227
+    },
+    {
+     "date": "2026-01-01",
+     "value": 310.681
+    },
+    {
+     "date": "2026-02-01",
+     "value": 310.738
+    },
+    {
+     "date": "2026-03-01",
+     "value": 289.69
+    },
+    {
+     "date": "2026-04-01",
+     "value": 283.244
+    },
+    {
+     "date": "2026-05-01",
+     "value": 288.02
+    },
+    {
+     "date": "2026-06-01",
+     "value": 290.968
+    },
+    {
+     "date": "2026-07-01",
+     "value": 297.217
+    }
+   ],
+   "status": "snapshot"
+  },
+  "henry_hub": {
+   "label": "Natural gas, Henry Hub spot",
+   "unit": "$/MMBtu",
+   "source": "U.S. Energy Information Administration (weekly, via Alpha Vantage)",
+   "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm",
+   "note": "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.",
+   "latest": {
+    "date": "2026-12-18",
+    "value": 3.3
+   },
+   "change": 10.1,
+   "changeLabel": "vs prior 13 weeks",
+   "level": 1,
+   "levelName": "Watch",
+   "history": [
+    {
+     "date": "2026-06-26",
+     "value": 3.2
+    },
+    {
+     "date": "2026-07-03",
+     "value": 3.34
+    },
+    {
+     "date": "2026-07-10",
+     "value": 3.09
+    },
+    {
+     "date": "2026-07-17",
+     "value": 2.79
+    },
+    {
+     "date": "2026-07-24",
+     "value": 2.86
+    },
+    {
+     "date": "2026-07-31",
+     "value": 2.62
+    },
+    {
+     "date": "2026-08-07",
+     "value": 2.66
+    },
+    {
+     "date": "2026-08-14",
+     "value": 2.79
+    },
+    {
+     "date": "2026-08-21",
+     "value": 2.86
+    },
+    {
+     "date": "2026-08-28",
+     "value": 2.81
+    },
+    {
+     "date": "2026-09-04",
+     "value": 2.91
+    },
+    {
+     "date": "2026-09-11",
+     "value": 2.79
+    },
+    {
+     "date": "2026-09-18",
+     "value": 2.94
+    },
+    {
+     "date": "2026-09-25",
+     "value": 3.02
+    },
+    {
+     "date": "2026-10-02",
+     "value": 3.05
+    },
+    {
+     "date": "2026-10-09",
+     "value": 3.1
+    },
+    {
+     "date": "2026-10-16",
+     "value": 3.2
+    },
+    {
+     "date": "2026-10-23",
+     "value": 3.02
+    },
+    {
+     "date": "2026-10-30",
+     "value": 2.65
+    },
+    {
+     "date": "2026-11-06",
+     "value": 2.61
+    },
+    {
+     "date": "2026-11-13",
+     "value": 3.03
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3.23
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.29
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.94
+    },
+    {
+     "date": "2026-12-11",
+     "value": 2.87
+    },
+    {
+     "date": "2026-12-18",
+     "value": 3.3
+    }
+   ],
+   "status": "snapshot"
+  },
+  "brent": {
+   "label": "Brent crude oil spot",
+   "unit": "$/bbl",
+   "source": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+   "note": "Drives jet fuel and air freight costs on every J&J lane.",
+   "status": "pending"
+  }
+ },
+ "deadlines": [
+  {
+   "date": "2027-01-10",
+   "label": "China's suspension of its expanded rare earth export controls ends",
+   "source": "Batong, China Export Controls 2026",
+   "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
+  },
+  {
+   "date": "2027-01-27",
+   "label": "China's suspension of its ban on U.S.-bound gallium, germanium and antimony ends",
+   "source": "Batong, China Export Controls 2026",
+   "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
+  }
+ ],
+ "errors": []
+}

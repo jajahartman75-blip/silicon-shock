@@ -161,7 +161,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opa
 .topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
   margin-inline:-20px;padding:12px 20px;background:rgba(6,8,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:15px;letter-spacing:.06em;color:var(--ink);text-decoration:none}
-.logo .mk{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:conic-gradient(from 200deg,var(--accent),var(--wafer),var(--accent));color:#05070D;font-size:11px;font-weight:800;box-shadow:0 0 22px rgba(57,213,255,.35)}
+.logo .mk{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:conic-gradient(from 200deg,var(--accent),var(--wafer),var(--accent));color:#05070D;font-size:8.5px;font-weight:800;letter-spacing:0;box-shadow:0 0 22px rgba(57,213,255,.35)}
 .logo small{display:block;font-family:var(--mono);font-weight:500;font-size:10px;letter-spacing:.08em;color:var(--ink3)}
 .chip{background:rgba(255,255,255,.03);border-color:var(--line);color:var(--ink2);font-family:var(--mono);font-size:11px;letter-spacing:.02em}
 .chip.sample{background:var(--warn-soft);color:var(--warn)}
@@ -227,6 +227,49 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
 .site-foot b{color:var(--ink);font-weight:600}
 @media (prefers-reduced-motion:reduce){.live-dot{animation:none}.cta,.fcard{transition:none}}
 
+
+/* ===== live signals ===== */
+.livestrip{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.livestrip .ls-h{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--ink3);display:inline-flex;align-items:center;gap:7px;margin-right:4px}
+.lchip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:999px;padding:5px 11px;font:inherit;font-size:12px;color:var(--ink2);cursor:pointer}
+.lchip:hover{border-color:var(--accent);color:var(--ink)}
+.lchip i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.lchip b{font-weight:600;color:var(--ink)}
+.lh-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.lh-top > div:first-child{flex:1 1 380px}
+.lh-actions{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+#liveStatus{white-space:normal;max-width:100%;line-height:1.4}
+.lh-actions{max-width:100%}
+.topicgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.tcard{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012)),var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.tcard::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--lc,var(--line))}
+.tcard header{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.tcard h3{margin:0;font-family:var(--display);font-weight:600;font-size:14.5px;letter-spacing:-.01em;line-height:1.25}
+.tmeta{font-size:12.5px;color:var(--ink2)}
+.spark{display:block;width:100%;height:44px}
+.tcard ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.tcard li a{color:var(--ink);text-decoration:none;font-size:13px;line-height:1.35}
+.tcard li a:hover{color:var(--accent);text-decoration:underline}
+.tcard li span{display:block;font-family:var(--mono);font-size:10.5px;color:var(--ink3);margin-top:2px}
+.tfoot{margin-top:auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;color:var(--ink3);border-top:1px solid var(--line);padding-top:8px}
+.seriesgrid{display:flex;flex-direction:column;gap:12px}
+.scard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.025);display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:4px 14px;align-items:center}
+.scard .sv{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.scard .sv small{font-family:var(--body);font-size:12px;font-weight:500;color:var(--ink2);margin-left:4px}
+.scard .sl{font-size:12.5px;color:var(--ink2)}
+.scard .snote{grid-column:1/-1;font-size:11.5px;color:var(--ink3)}
+.scard .spark{height:40px}
+@media (max-width:520px){.scard{grid-template-columns:minmax(0,1fr)}}
+.dl-item{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.dl-item:last-child{border-bottom:0}
+.dl-days{font-family:var(--display);font-weight:700;font-size:24px;min-width:70px;text-align:center;line-height:1}
+.dl-days small{display:block;font-family:var(--mono);font-size:10px;font-weight:500;color:var(--ink3);margin-top:4px;letter-spacing:.08em}
+.dl-item a{color:var(--accent)}
+.liveapply{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.ghostbtn{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.lbadge{font-family:var(--mono);font-size:9.5px;font-weight:600;padding:1px 5px;border-radius:4px;margin-left:5px;vertical-align:1px;background:var(--warn-soft);color:var(--warn)}
+.lbadge.crit{background:var(--crit-soft);color:var(--crit)}
+
 </style>
 </head>
 <body>
@@ -245,28 +288,30 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
     <div class="hero-copy">
       <span class="kicker"><span class="live-dot"></span>CASE STUDY · SUPPLY CHAIN RISK</span>
       <h1>What happens to your chips when <span class="hl">Taiwan goes dark?</span></h1>
-      <p class="lede">An SAP-style control tower for a fictional fabless chip company. Follow wafer lots from TSMC Taiwan through Penang and Singapore to Changi, then hit it with a quarantine, blockade or earthquake and watch the buffers burn down live.</p>
+      <p class="lede">An SAP-style control tower for a fictional fabless chip company. Follow wafer lots from TSMC Taiwan through Penang and Singapore to Changi, then hit it with a quarantine, blockade, export ban or minerals cutoff and watch the buffers burn down live. Real news and price signals refresh every 6 hours and feed the risk scores.</p>
       <div class="ctas"><button type="button" class="cta" data-go="risk">Run the simulator →</button><button type="button" class="cta ghost" data-go="tower">Explore the network</button></div>
       <div class="hero-stats">
         <div><b>72.5%</b><span>TSMC foundry share, Q2 2026</span></div>
         <div><b>~20 wks</b><span>Wafer start to customer</span></div>
-        <div><b>6</b><span>Disruption scenarios</span></div>
+        <div><b>8</b><span>Disruption scenarios</span></div>
         <div><b>8</b><span>Alternative foundries rated</span></div>
       </div>
     </div>
     <div class="hero-art"><canvas id="waferCv" role="img" aria-label="Animated wafer map with a probe sweeping across the dies"></canvas><div class="wafer-cap">WAFER MAP · N5 · LOT TSM-A7-2305</div></div>
   </section>
-  <div class="section-head" id="app"><div><h2>The control tower</h2><p>Five modules, one network. Everything below is live, so click, drag and break things.</p></div></div>
+  <div class="section-head" id="app"><div><h2>The control tower</h2><p>Six modules, one network. Everything below is interactive, and the Live signals tab pulls real news and prices every 6 hours.</p></div></div>
   <nav class="tabs" role="tablist" aria-label="Modules">
     <button role="tab" id="t-tower" aria-selected="true" data-tab="tower">Control tower</button>
     <button role="tab" id="t-lots" aria-selected="false" data-tab="lots">Lot tracking</button>
     <button role="tab" id="t-lead" aria-selected="false" data-tab="lead">Lead times</button>
     <button role="tab" id="t-risk" aria-selected="false" data-tab="risk">Risk &amp; scenarios</button>
+    <button role="tab" id="t-live" aria-selected="false" data-tab="live">Live signals</button>
     <button role="tab" id="t-alt" aria-selected="false" data-tab="alt">Alternative sources</button>
   </nav>
 
   <!-- CONTROL TOWER -->
   <section data-view="tower" class="grid" style="gap:16px">
+    <div class="livestrip" id="liveStrip"></div>
     <div class="grid g-kpi" id="kpis"></div>
     <div class="grid g-2">
       <div class="panel">
@@ -349,6 +394,7 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
       <p class="sub">Pick an event, then adjust how long it lasts, how much Taiwan output still ships, and your buffers. The map replays the event week by week: planes carry wafer lots and finished chips, tankers bring LNG to Taiwan, and each site shows its inventory as the buffers run down.</p>
       <div class="seg" id="scenBtns" role="group" aria-label="Scenario"></div>
       <p class="note" id="scenDesc"></p>
+      <div class="liveapply"><button type="button" class="pbtn ghostbtn" id="applyLive2">Apply live conditions</button><span class="note" id="liveApplied" style="margin:0">Sets the scenario from today's strongest live signal.</span></div>
       <div class="simgrid">
         <div class="mapcol">
           <div class="mapbox" id="mapBox">
@@ -374,6 +420,7 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
         <div class="sim-controls">
           <div class="slider"><label for="sDur">Disruption length (weeks)</label><output id="oDur"></output><input type="range" id="sDur" min="0" max="52" step="1" value="12"></div>
           <div class="slider"><label for="sOut">Taiwan output that still ships during the event</label><output id="oOut"></output><input type="range" id="sOut" min="0" max="100" step="5" value="40"></div>
+          <div class="slider"><label for="sCut">Demand blocked by export rules</label><output id="oCut"></output><input type="range" id="sCut" min="0" max="60" step="5" value="0"></div>
           <div class="slider"><label for="sDie">Die bank at Penang (weeks of demand)</label><output id="oDie"></output><input type="range" id="sDie" min="0" max="20" step="1" value="6"></div>
           <div class="slider"><label for="sFg">Finished goods at Changi (weeks)</label><output id="oFg"></output><input type="range" id="sFg" min="0" max="10" step="1" value="3"></div>
           <div class="slider"><label for="sRev">Weekly revenue shipped ($M)</label><output id="oRev"></output><input type="range" id="sRev" min="1" max="20" step="0.5" value="4.5"></div>
@@ -395,9 +442,9 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
       </div>
       <h3 class="eyebrow" style="margin:18px 0 0">Cost of the event</h3>
       <div class="costbar" id="costbar" role="img"></div>
-      <div class="legend" style="margin-top:6px"><span><i style="background:var(--accent)"></i>Holding</span><span><i style="background:var(--warn)"></i>Idle back end</span><span><i style="background:var(--crit)"></i>Lost margin</span></div>
+      <div class="legend" style="margin-top:6px"><span><i style="background:var(--accent)"></i>Holding</span><span><i style="background:var(--warn)"></i>Idle back end</span><span><i style="background:var(--crit)"></i>Lost margin</span><span><i style="background:var(--wafer)"></i>Compliance</span></div>
       <div class="outcome" id="costs"></div>
-      <p class="note">Inventory is valued at cost, assumed to be 50% of revenue. Idle cost is the share of Penang and Singapore fixed cost (labour, reserved OSAT capacity, depreciation) that has no wafers to work on.</p>
+      <p class="note">Inventory is valued at cost, assumed to be 50% of revenue. Idle cost is the share of Penang and Singapore fixed cost (labour, reserved OSAT capacity, depreciation) that has no wafers to work on. In an export ban, compliance screening and chip tracking are assumed to cost 2% of shipped revenue.</p>
       <ul class="actions" id="actions"></ul>
     </div>
     <div class="grid g-2">
@@ -414,6 +461,44 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
         <p class="sub">Likelihood (next 12 months) against impact on J&amp;J supply. Select an ID to find it in the register.</p>
         <div class="heat" id="heat"></div>
         <p class="note">Scores are judgement-based starting points for your team to review, not forecasts.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- LIVE -->
+  <section data-view="live" class="grid" hidden>
+    <div class="panel">
+      <div class="lh-top">
+        <div>
+          <h2>Live supply chain signals</h2>
+          <p class="sub">News about J&amp;J's shipping routes and materials, plus energy and industrial gas prices. A scheduled job refreshes this every 6 hours from GDELT, FRED and EIA. The levels feed the risk register, the live map and the simulator.</p>
+        </div>
+        <div class="lh-actions">
+          <span class="pill mute" id="liveStatus">Loading signals…</span>
+          <label class="check"><input type="checkbox" id="liveOn" checked> Use live signals in risk scores and on the map</label>
+          <button type="button" class="pbtn" id="applyLive">Apply live conditions to the simulator →</button>
+        </div>
+      </div>
+    </div>
+    <div class="topicgrid" id="liveTopics"></div>
+    <div class="grid g-2e">
+      <div class="panel">
+        <h2>Critical inputs and energy prices</h2>
+        <p class="sub">Price signals for what J&amp;J's fabs and lanes run on. Taiwan imports almost all its energy, mostly as LNG, and leading-edge fabs cannot run without helium.</p>
+        <div class="seriesgrid" id="liveSeries"></div>
+      </div>
+      <div class="panel">
+        <h2>Deadlines to watch</h2>
+        <p class="sub">Dated policy cliffs that could change J&amp;J's supply overnight.</p>
+        <div id="liveDeadlines"></div>
+        <h3 class="eyebrow" style="margin:18px 0 6px">How levels are scored</h3>
+        <p class="note" id="liveMethod" style="margin:0"></p>
+        <ul class="note" style="margin:8px 0 0;padding-left:18px">
+          <li>Risk register: Elevated adds 1 to a risk's likelihood, High adds 2 (max 5).</li>
+          <li>Map: each watched route or region gets a live badge in its level color.</li>
+          <li>Simulator: "Apply live conditions" picks the scenario behind the strongest signal and sets its length and severity.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -486,8 +571,18 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
       <li><a href="https://www.freightamigo.com/en/blog/electronics-logistics/semiconductor-supply-chain-2026-from-shortages-to-resillience/" target="_blank" rel="noopener">Semiconductor logistics costs 2026 (FreightAmigo)</a></li>
       <li><a href="https://www.everstream.ai/risk-centers/3-china-taiwan-risk-scenarios-for-semiconductor-supplies/" target="_blank" rel="noopener">3 China–Taiwan risk scenarios (Everstream)</a></li>
       <li><a href="https://averroes.ai/blog/top-10-semiconductor-foundries" target="_blank" rel="noopener">Top 10 semiconductor foundries 2026 (Averroes)</a></li>
+      <li><a href="https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/" target="_blank" rel="noopener">Congress just made it harder to sell Nvidia chips to China (OPB, Dec 22, 2026)</a></li>
+      <li><a href="https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026" target="_blank" rel="noopener">Nvidia halts China shipments as Congress presses Lutnick (Factrail, Dec 2026)</a></li>
+      <li><a href="https://leverageshares.com/us/insights/nvidia-china-export-controls-2026/" target="_blank" rel="noopener">Nvidia China export controls: where things stand (Leverage Shares, Dec 8, 2026)</a></li>
+      <li><a href="https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/" target="_blank" rel="noopener">China weighs broader rare earth export curbs, Reuters exclusive (CP24, Dec 23, 2026)</a></li>
+      <li><a href="https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html" target="_blank" rel="noopener">China export controls 2026: rare earths and licences (Batong)</a></li>
+      <li><a href="https://www.caixinglobal.com/2026-12-24/china-fines-two-japanese-firms-for-breaching-gallium-export-controls-102518486.html" target="_blank" rel="noopener">China fines two Japanese firms over gallium exports (Caixin Global, Dec 24, 2026)</a></li>
+      <li><a href="https://www.marketplace.org/story/2026/11/06/helium-shortage" target="_blank" rel="noopener">Can chip manufacturers find an alternative to helium? (Marketplace, Nov 6, 2026)</a></li>
+      <li><a href="https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/" target="_blank" rel="noopener">GDELT DOC 2.0 API (live news signals)</a></li>
+      <li><a href="https://fred.stlouisfed.org/series/PCU325120325120" target="_blank" rel="noopener">PPI: Industrial Gas Manufacturing (FRED)</a></li>
+      <li><a href="https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm" target="_blank" rel="noopener">Henry Hub natural gas spot price (EIA)</a></li>
     </ol>
-    <p class="note">Lots, quantities, revenue, inventory and planning parameters are illustrative sample data for J&amp;J Semiconductors. Market, lead-time and policy figures come from the sources above and change quickly; verify before committing.</p>
+    <p class="note">Lots, quantities, revenue, inventory and planning parameters are illustrative sample data for J&amp;J Semiconductors. Live signals come from GDELT, FRED and EIA through a scheduled job and are labeled with their update time. Market, lead-time and policy figures come from the sources above and change quickly; verify before committing.</p>
   </div>
   <footer class="site-foot"><span>Built by <b>Jasper Hartman</b> · Supply Chain Management + ERP · University of Arkansas</span><span>J&amp;J Semiconductors is fictional. Market data from public 2026 sources.</span></footer>
 </div>
@@ -496,6 +591,361 @@ select,input[type=search]{background:var(--surface2);border-radius:9px}
 (function(){
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+/* ---------- live signal state (filled by loadLive) ---------- */
+const SNAPSHOT={
+ "mode": "snapshot",
+ "updated": "2026-12-24T22:00:00Z",
+ "method": "Snapshot assembled by hand on Dec 24, 2026 from dated news and official data. The scheduled GitHub job replaces it with computed levels from GDELT, FRED and EIA.",
+ "topics": {
+  "taiwan_strait": {
+   "label": "Taiwan Strait military activity",
+   "method": "snapshot",
+   "level": 1,
+   "levelName": "Watch",
+   "note": "China Coast Guard patrols east of Taiwan after the Nov 28 local elections; Taiwan reported no signs of large PLA drills on Dec 1.",
+   "articles": [
+    {
+     "title": "Taiwan military sees no immediate sign of PLA planning major drills",
+     "url": "https://focustaiwan.tw/politics/202612010012",
+     "domain": "focustaiwan.tw",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "No sign yet of any major PLA drills: military",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736",
+     "domain": "taipeitimes.com",
+     "date": "2026-12-02"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "shipping_lanes": {
+   "label": "South China Sea and Malacca shipping",
+   "method": "snapshot",
+   "level": null,
+   "levelName": null,
+   "note": "No snapshot assessment. The first live update will score this topic.",
+   "articles": [],
+   "status": "snapshot"
+  },
+  "hormuz_lng": {
+   "label": "Hormuz and LNG supply",
+   "method": "snapshot",
+   "level": 2,
+   "levelName": "Elevated",
+   "note": "The Iran war cut about 30% of world helium supply and disrupted Gulf energy flows; U.S. gas prices remain near normal.",
+   "articles": [
+    {
+     "title": "Can chip manufacturers find an alternative to helium?",
+     "url": "https://www.marketplace.org/story/2026/11/06/helium-shortage",
+     "domain": "marketplace.org",
+     "date": "2026-11-06"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "us_export": {
+   "label": "U.S. chip export controls",
+   "method": "snapshot",
+   "level": 3,
+   "levelName": "High",
+   "note": "Commerce tightened rules Nov 16; Nvidia halted compliant China shipments Dec 15; Congress passed a chip export package Dec 20–21 that awaits the President's signature.",
+   "articles": [
+    {
+     "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+     "domain": "opb.org",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Nvidia halts China shipments as Congress presses Lutnick on chip controls",
+     "url": "https://factrail.ai/news/nvidia-halts-china-ai-chip-shipments-us-export-controls-december-2026",
+     "domain": "factrail.ai",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "Nvidia China export controls: where things stand",
+     "url": "https://leverageshares.com/us/insights/nvidia-china-export-controls-2026/",
+     "domain": "leverageshares.com",
+     "date": "2026-12-08"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "china_minerals": {
+   "label": "China minerals export curbs",
+   "method": "snapshot",
+   "level": 3,
+   "levelName": "High",
+   "note": "China is weighing broader rare earth curbs, including a possible ban, in retaliation for the U.S. chip bill; it fined two Japanese firms for gallium violations Dec 24.",
+   "articles": [
+    {
+     "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill (Reuters)",
+     "url": "https://www.cp24.com/news/world/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+     "domain": "cp24.com",
+     "date": "2026-12-23"
+    },
+    {
+     "title": "China fines two Japanese firms for breaching gallium export controls",
+     "url": "https://www.caixinglobal.com/2026-12-24/china-fines-two-japanese-firms-for-breaching-gallium-export-controls-102518486.html",
+     "domain": "caixinglobal.com",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "China export controls 2026: rare earths and licences",
+     "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html",
+     "domain": "batongls.com",
+     "date": "2026-12-07"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "helium": {
+   "label": "Helium supply",
+   "method": "snapshot",
+   "level": 2,
+   "levelName": "Elevated",
+   "note": "About 30% of global helium supply has been cut off since the Iran war began; chipmakers are drawing on 4–6 months of inventory.",
+   "articles": [
+    {
+     "title": "Can chip manufacturers find an alternative to helium?",
+     "url": "https://www.marketplace.org/story/2026/11/06/helium-shortage",
+     "domain": "marketplace.org",
+     "date": "2026-11-06"
+    },
+    {
+     "title": "Why helium supply is becoming a bigger risk for advanced semiconductor manufacturing",
+     "url": "https://www.mobilityglobal.com/en-us/automotive-insights/blog/helium-supply-risk",
+     "domain": "mobilityglobal.com",
+     "date": "2026-07-15"
+    }
+   ],
+   "status": "snapshot"
+  },
+  "taiwan_quake": {
+   "label": "Taiwan earthquakes and power",
+   "method": "snapshot",
+   "level": null,
+   "levelName": null,
+   "note": "No snapshot assessment. The first live update will score this topic.",
+   "articles": [],
+   "status": "snapshot"
+  }
+ },
+ "series": {
+  "industrial_gas": {
+   "label": "Industrial gas prices (helium proxy)",
+   "unit": "index",
+   "source": "FRED (U.S. Bureau of Labor Statistics)",
+   "url": "https://fred.stlouisfed.org/series/PCU325120325120",
+   "note": "Helium has no public spot price. This U.S. producer price index for industrial gas makers is the closest public signal.",
+   "latest": {
+    "date": "2026-07-01",
+    "value": 297.217
+   },
+   "change": 11.9,
+   "changeLabel": "vs Oct 2025",
+   "level": 2,
+   "levelName": "Elevated",
+   "history": [
+    {
+     "date": "2025-10-01",
+     "value": 265.645
+    },
+    {
+     "date": "2025-11-01",
+     "value": 268.5
+    },
+    {
+     "date": "2025-12-01",
+     "value": 279.227
+    },
+    {
+     "date": "2026-01-01",
+     "value": 310.681
+    },
+    {
+     "date": "2026-02-01",
+     "value": 310.738
+    },
+    {
+     "date": "2026-03-01",
+     "value": 289.69
+    },
+    {
+     "date": "2026-04-01",
+     "value": 283.244
+    },
+    {
+     "date": "2026-05-01",
+     "value": 288.02
+    },
+    {
+     "date": "2026-06-01",
+     "value": 290.968
+    },
+    {
+     "date": "2026-07-01",
+     "value": 297.217
+    }
+   ],
+   "status": "snapshot"
+  },
+  "henry_hub": {
+   "label": "Natural gas, Henry Hub spot",
+   "unit": "$/MMBtu",
+   "source": "U.S. Energy Information Administration (weekly, via Alpha Vantage)",
+   "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm",
+   "note": "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.",
+   "latest": {
+    "date": "2026-12-18",
+    "value": 3.3
+   },
+   "change": 10.1,
+   "changeLabel": "vs prior 13 weeks",
+   "level": 1,
+   "levelName": "Watch",
+   "history": [
+    {
+     "date": "2026-06-26",
+     "value": 3.2
+    },
+    {
+     "date": "2026-07-03",
+     "value": 3.34
+    },
+    {
+     "date": "2026-07-10",
+     "value": 3.09
+    },
+    {
+     "date": "2026-07-17",
+     "value": 2.79
+    },
+    {
+     "date": "2026-07-24",
+     "value": 2.86
+    },
+    {
+     "date": "2026-07-31",
+     "value": 2.62
+    },
+    {
+     "date": "2026-08-07",
+     "value": 2.66
+    },
+    {
+     "date": "2026-08-14",
+     "value": 2.79
+    },
+    {
+     "date": "2026-08-21",
+     "value": 2.86
+    },
+    {
+     "date": "2026-08-28",
+     "value": 2.81
+    },
+    {
+     "date": "2026-09-04",
+     "value": 2.91
+    },
+    {
+     "date": "2026-09-11",
+     "value": 2.79
+    },
+    {
+     "date": "2026-09-18",
+     "value": 2.94
+    },
+    {
+     "date": "2026-09-25",
+     "value": 3.02
+    },
+    {
+     "date": "2026-10-02",
+     "value": 3.05
+    },
+    {
+     "date": "2026-10-09",
+     "value": 3.1
+    },
+    {
+     "date": "2026-10-16",
+     "value": 3.2
+    },
+    {
+     "date": "2026-10-23",
+     "value": 3.02
+    },
+    {
+     "date": "2026-10-30",
+     "value": 2.65
+    },
+    {
+     "date": "2026-11-06",
+     "value": 2.61
+    },
+    {
+     "date": "2026-11-13",
+     "value": 3.03
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3.23
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.29
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.94
+    },
+    {
+     "date": "2026-12-11",
+     "value": 2.87
+    },
+    {
+     "date": "2026-12-18",
+     "value": 3.3
+    }
+   ],
+   "status": "snapshot"
+  },
+  "brent": {
+   "label": "Brent crude oil spot",
+   "unit": "$/bbl",
+   "source": "U.S. Energy Information Administration",
+   "url": "https://www.eia.gov/dnav/pet/hist/rbrted.htm",
+   "note": "Drives jet fuel and air freight costs on every J&J lane.",
+   "status": "pending"
+  }
+ },
+ "deadlines": [
+  {
+   "date": "2027-01-10",
+   "label": "China's suspension of its expanded rare earth export controls ends",
+   "source": "Batong, China Export Controls 2026",
+   "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
+  },
+  {
+   "date": "2027-01-27",
+   "label": "China's suspension of its ban on U.S.-bound gallium, germanium and antimony ends",
+   "source": "Batong, China Export Controls 2026",
+   "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
+  }
+ ],
+ "errors": []
+};
+let LIVE=null, liveOn=true;
+const LVN=['Low','Watch','Elevated','High'], LVC=['ok','info','warn','crit'], LVV=['--ok','--accent','--warn','--crit'];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?String(u):'#';
+function topicLevel(k){if(!LIVE||!liveOn)return null;const t=LIVE.topics&&LIVE.topics[k];return t&&typeof t.level==='number'?t.level:null}
+function seriesLevel(k){if(!LIVE||!liveOn)return null;const t=LIVE.series&&LIVE.series[k];return t&&typeof t.level==='number'?t.level:null}
+function sigLevel(key){return key.startsWith('s:')?seriesLevel(key.slice(2)):topicLevel(key)}
 
 /* ---------- tabs ---------- */
 function show(tab){
@@ -515,7 +965,7 @@ const kpis=[
   {l:'Wafer supply from Taiwan',v:'100',u:'%',n:'Single-country front end',c:'crit'},
   {l:'Critical risks open',v:'3',u:'',n:'Score 15 or higher',c:'crit'}
 ];
-$('#kpis').innerHTML=kpis.map(k=>`<div class="panel kpi ${k.c}"><span class="eyebrow">${k.l}</span><span class="v">${k.v}<small>${k.u}</small></span><span class="n">${k.n}</span></div>`).join('');
+$('#kpis').innerHTML=kpis.map((k,i)=>`<div class="panel kpi ${k.c}" id="kpi-${i}"><span class="eyebrow">${k.l}</span><span class="v">${k.v}<small>${k.u}</small></span><span class="n">${k.n}</span></div>`).join('');
 
 /* ---------- network ---------- */
 const nodes=[
@@ -609,7 +1059,10 @@ const alerts=[
   {s:'ok',t:'Changi outbound on schedule',d:'All 9 export shipments this week departed within SLA.',w:'Sample · 24 Sep'}
 ];
 const acol={crit:'--crit',warn:'--warn',info:'--accent',ok:'--ok'};
-$('#alerts').innerHTML=alerts.map(a=>`<div class="alert"><div class="stripe" style="background:var(${acol[a.s]})"></div><div><b>${a.t}</b><span>${a.d}</span><div class="when">${a.w}</div></div></div>`).join('');
+function renderAlerts(){
+  $('#alerts').innerHTML=[...liveAlerts(),...alerts].map(a=>`<div class="alert"><div class="stripe" style="background:var(${acol[a.s]})"></div><div><b>${a.href?`<a href="${esc(a.href)}" target="_blank" rel="noopener" style="color:inherit">${a.t}</a>`:a.t}</b><span>${a.d}</span><div class="when">${a.w}</div></div></div>`).join('');
+}
+renderAlerts();
 
 /* ---------- lots ---------- */
 const stagesOrder=['Wafer fab','Wafer probe','In transit TW→MY','Assembly','In transit MY→SG','Final test','Changi DC','Shipped'];
@@ -672,33 +1125,42 @@ const risks=[
   {id:'R04',t:'Taiwan power shortfall from LNG supply shock (Hormuz)',n:'Front end',L:3,I:4,w:'Taipower reserve margin warnings; LNG spot price spikes',m:'Contractual allocation priority with TSMC; watch reserve margin weekly',src:'[2][14]'},
   {id:'R05',t:'Major earthquake in Taiwan',n:'Front end',L:2,I:4,w:'CWA seismic alerts; TSMC tool recovery bulletins',m:'Die bank covers 6 wks; business-interruption insurance',src:'[18]'},
   {id:'R06',t:'TSMC capacity crowded out by AI demand',n:'Front end',L:4,I:4,w:'Quoted lead times rising; allocation letters',m:'Rolling 18-month wafer forecast; long-term capacity agreement; move mature parts off TSMC',src:'[3][5]'},
-  {id:'R07',t:'China export controls on gallium, germanium, rare earths',n:'Tier-2 inputs',L:3,I:3,w:'MOFCOM notices; supplier price jumps',m:'Map sub-tier content; hold safety stock of affected materials at OSAT',src:''},
+  {id:'R07',t:'China curbs gallium, germanium and rare earth exports (suspensions end Jan 10 and Jan 27, 2027)',n:'Tier-2 inputs',L:4,I:4,w:'MOFCOM notices; enforcement fines (Shin-Etsu unit, Dec 24, 2026); supplier price jumps',m:'Map sub-tier content; hold safety stock of affected materials; qualify non-China gallium and rare earth sources',src:'[22][23][24]'},
   {id:'R08',t:'US tariffs: Section 232 Phase 2 broadens coverage',n:'Americas',L:4,I:3,w:'Commerce update; new HTS lists in Federal Register',m:'Confirm HTS and origin per part; model duty-inclusive price; consider US-fab second source for US-bound volume',src:'[12][13]'},
   {id:'R09',t:'US export-control breach on China-bound shipments',n:'APAC',L:2,I:4,w:'Entity List updates; new ECCN rules',m:'Automated restricted-party screening at Changi DC; end-use certificates',src:''},
   {id:'R10',t:'ABF substrate shortage limits flip-chip output',n:'Penang ATP',L:4,I:3,w:'Substrate allocation cuts; lead time >20 wks',m:'Qualify second substrate vendor; 8-wk substrate safety stock',src:'[11]'},
   {id:'R11',t:'Single distribution hub at Changi',n:'Distribution',L:2,I:3,w:'Airport disruption; 3PL system outage',m:'Backup export from Penang (PEN) or KUL; mirrored WMS',src:''},
   {id:'R12',t:'Air freight and cargo insurance cost spikes',n:'All lanes',L:4,I:2,w:'Rate indices; insurer notices',m:'Annual rate contracts; value-based insurance review',src:'[16]'},
-  {id:'R13',t:'Cyberattack on foundry, OSAT or 3PL',n:'All nodes',L:3,I:4,w:'Vendor security incidents; phishing on EDI accounts',m:'Supplier security audits; offline copies of wafer maps and lot genealogy',src:''}
+  {id:'R13',t:'Cyberattack on foundry, OSAT or 3PL',n:'All nodes',L:3,I:4,w:'Vendor security incidents; phishing on EDI accounts',m:'Supplier security audits; offline copies of wafer maps and lot genealogy',src:''},
+  {id:'R14',t:'U.S. export ban blocks chip sales to China-based customers',n:'APAC customers',L:4,I:4,w:'BIS rule changes (Nov 16, 2026); chip export law awaiting signature; customer end-use reviews',m:'Re-plan demand without China; restricted-party and end-use screening at Changi; location tracking on controlled parts',src:'[19][20][21]'},
+  {id:'R15',t:'Helium shortage limits fab output',n:'Front end',L:3,I:4,w:'Qatar helium output; supplier allocation letters; industrial gas price index',m:'Confirm TSMC helium allocation and recapture plans; favor fabs on U.S. helium supply',src:'[25]'}
 ];
+const RISK_TOPICS={R01:['taiwan_strait'],R02:['taiwan_strait'],R03:['taiwan_strait','shipping_lanes'],R04:['hormuz_lng','s:henry_hub'],R05:['taiwan_quake'],R07:['china_minerals'],R09:['us_export'],R12:['shipping_lanes','s:brent'],R14:['us_export'],R15:['helium','s:industrial_gas']};
+risks.forEach(r=>r.topic=RISK_TOPICS[r.id]||null);
+function riskAdj(r){if(!r.topic)return 0;const lv=Math.max(...r.topic.map(k=>{const v=sigLevel(k);return v==null?-1:v}));return lv>=3?2:lv>=2?1:0}
+
 function sevClass(s){return s>=15?'crit':s>=9?'warn':'ok'}
 function renderRisk(){
-  $('#riskBody').innerHTML=risks.map(r=>{const s=r.L*r.I;return `<tr id="row-${r.id}"><td class="mono">${r.id}</td><td><b style="font-weight:600">${r.t}</b> <sup>${r.src}</sup></td><td>${r.n}</td><td class="num mono">${r.L}</td><td class="num mono">${r.I}</td><td><span class="pill ${sevClass(s)}">${s}</span></td><td style="color:var(--ink2);min-width:180px">${r.w}</td><td style="min-width:220px">${r.m}</td></tr>`}).join('');
+  const eff=risks.map(r=>{const a=riskAdj(r);return Object.assign({},r,{Le:Math.min(5,r.L+a),adj:Math.min(5,r.L+a)-r.L})});
+  $('#riskBody').innerHTML=eff.map(r=>{const s=r.Le*r.I;return `<tr id="row-${r.id}"><td class="mono">${r.id}</td><td><b style="font-weight:600">${r.t}</b> <sup>${r.src}</sup></td><td>${r.n}</td><td class="num mono">${r.adj?`${r.L}→${r.Le}<span class="lbadge ${r.adj>1?'crit':''}">LIVE</span>`:r.L}</td><td class="num mono">${r.I}</td><td><span class="pill ${sevClass(s)}">${s}</span></td><td style="color:var(--ink2);min-width:180px">${r.w}</td><td style="min-width:220px">${r.m}</td></tr>`}).join('');
   let h='';
   for(let L=5;L>=1;L--){
     h+=`<div class="ax">${L}</div>`;
     for(let I=1;I<=5;I++){
       const s=L*I, cls=sevClass(s);
-      const ids=risks.filter(r=>r.L===L&&r.I===I).map(r=>`<button class="rid" data-r="${r.id}">${r.id}</button>`).join('');
+      const ids=eff.filter(r=>r.Le===L&&r.I===I).map(r=>`<button class="rid" data-r="${r.id}"${r.adj?' style="border-color:var(--warn)"':''}>${r.id}</button>`).join('');
       h+=`<div class="c" style="background:var(--${cls}-soft)">${ids}</div>`;
     }
   }
   h+=`<div></div>`+[1,2,3,4,5].map(i=>`<div class="ax">${i}</div>`).join('');
-  $('#heat').innerHTML=h+`<div style="grid-column:1/-1;display:flex;justify-content:space-between;color:var(--ink3);font-size:11px"><span>↑ Likelihood</span><span>Impact →</span></div>`;
+  $('#heat').innerHTML=h+`<div style="grid-column:1/-1;display:flex;justify-content:space-between;color:var(--ink3);font-size:11px"><span>↑ Likelihood${eff.some(r=>r.adj)?' (live-adjusted)':''}</span><span>Impact →</span></div>`;
   $('#heat').style.gridTemplateRows='repeat(5,52px) 24px auto';
   $$('.rid').forEach(b=>b.addEventListener('click',()=>{
     $$('#riskBody tr').forEach(t=>t.classList.remove('hl'));
     const row=$('#row-'+b.dataset.r);row.classList.add('hl');row.scrollIntoView({behavior:'smooth',block:'center'});
   }));
+  const crit=eff.filter(r=>r.Le*r.I>=15).length, k5=document.getElementById('kpi-5');
+  if(k5){k5.querySelector('.v').innerHTML=`${crit}<small></small>`;k5.querySelector('.n').textContent=eff.some(r=>r.adj)?'Score 15 or higher, live-adjusted':'Score 15 or higher'}
 }
 
 /* ---------- scenario simulator ---------- */
@@ -708,72 +1170,79 @@ const scen=[
   {k:'quar',n:'Quarantine',f:.4,D:12,add:{x1:4,fab:2},desc:'PRC declares an inspection regime on Taiwan-bound traffic. Energy imports and exports slow sharply for about 3 months; researchers judge Taiwan most vulnerable to this before 2027 [1].',act:['Activate allocation rules: protect highest-margin customers first.','Trigger TSMC Arizona/Kumamoto transfer for JJ-A7 and JJ-P3.','Raise die bank target to 12 weeks for the following year.']},
   {k:'block',n:'Blockade',f:0,D:26,add:{},desc:'No wafers leave Taiwan for about 6 months. Only inventory outside Taiwan and non-Taiwan fabs can ship.',act:['Declare force majeure with customers per contract.','Run all qualified non-Taiwan capacity at maximum.','Start emergency qualification at Samsung / GlobalFoundries for mature parts.']},
   {k:'quake',n:'M7 earthquake',f:.6,D:4,add:{fab:3,probe:1},desc:'Tool recalibration and wafer scrap reduce TSMC output for about a month.',act:['Request scrap and restart status by lot from TSMC.','Re-promise customer orders from die bank.']},
-  {k:'lng',n:'LNG shock',f:.85,D:8,add:{fab:1.5},desc:'Middle East disruption tightens Taiwan\'s LNG supply; power rationing trims fab output [2][14].',act:['Ask TSMC for allocation priority on JJ-A7.','Pull forward wafer starts before rationing.']}
+  {k:'lng',n:'LNG shock',f:.85,D:8,add:{fab:1.5},desc:'Middle East disruption tightens Taiwan\'s LNG supply; power rationing trims fab output [2][14].',act:['Ask TSMC for allocation priority on JJ-A7.','Pull forward wafer starts before rationing.']},
+  {k:'ban',n:'US export ban',f:1,D:26,cut:.25,add:{dc:1},comp:true,desc:'New U.S. rules block chip sales to customers in China. Taiwan keeps shipping, but about a quarter of J&J demand disappears, Changi screens every order for restricted buyers, and controlled parts need location tracking. Mirrors the Nov–Dec 2026 rules that halted Nvidia\'s licensed China sales [19][20][21].',act:['Re-plan the demand forecast without China-based customers; cut wafer starts before excess inventory piles up.','Run restricted-party and end-use screening on every Changi order; add location tracking to controlled parts.','Redirect allocation to U.S., European and other APAC customers.']},
+  {k:'minerals',n:'Minerals & helium',f:.7,D:26,lag:8,add:{},desc:'China lets its gallium, germanium and rare earth suspensions lapse and widens its curbs, as it threatened in December 2026, while helium stays short [22][23][25]. Fabs run on stockpiles for about 8 weeks, then shortages of materials, substrates and tool parts cut TSMC output.',act:['Map which J&J parts depend on Chinese gallium, germanium and rare earths, two tiers down.','Ask TSMC and OSATs for their materials and helium stock cover; pre-buy where possible.','Qualify non-China material sources and favor fabs on U.S. helium supply.']}
 ];
 let cur='quar', mapRestart=true;
 $('#scenBtns').innerHTML=scen.map(s=>`<button data-k="${s.k}" aria-pressed="${s.k===cur}">${s.n}</button>`).join('');
 $$('#scenBtns button').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.k;$$('#scenBtns button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===cur));setScenDefaults();mapRestart=true;runSim()}));
-function setScenDefaults(){const S=scen.find(s=>s.k===cur);$('#sDur').value=S.D;$('#sOut').value=Math.round(S.f*100)}
-['#sDur','#sOut','#sDie','#sFg','#sRev','#sAlt','#sCarry','#sIdle'].forEach(s=>$(s).addEventListener('input',runSim));
+function setScenDefaults(){const S=scen.find(s=>s.k===cur);$('#sDur').value=S.D;$('#sOut').value=Math.round(S.f*100);$('#sCut').value=Math.round((S.cut||0)*100);const la=$('#liveApplied');if(la)la.textContent='Sets the scenario from today\'s strongest live signal.'}
+['#sDur','#sOut','#sCut','#sDie','#sFg','#sRev','#sAlt','#sCarry','#sIdle'].forEach(s=>$(s).addEventListener('input',runSim));
 function runSim(){
   const S=scen.find(s=>s.k===cur);
-  const D=+$('#sDur').value, f0=+$('#sOut').value/100;
+  const D=+$('#sDur').value, f0=+$('#sOut').value/100, cut=+$('#sCut').value/100;
   const die=+$('#sDie').value, fg=+$('#sFg').value, rev=+$('#sRev').value, alt=$('#sAlt').checked;
-  $('#oDur').textContent=D+' wks';$('#oOut').textContent=Math.round(f0*100)+'%';
+  $('#oDur').textContent=D+' wks';$('#oOut').textContent=Math.round(f0*100)+'%';$('#oCut').textContent=Math.round(cut*100)+'%';
   $('#oDie').textContent=die+' wks';$('#oFg').textContent=fg+' wks';$('#oRev').textContent='$'+rev.toFixed(1)+'M';
   $('#scenDesc').textContent=S.desc;
   const base=products[0].w, wipDown=base.x1+base.asm+base.x2+base.test+base.dc; // chips already past Taiwan
-  const delay=D>0?Object.values(S.add).reduce((a,b)=>a+b,0):0; // added transit/fab weeks = weeks with no arrivals
+  const delay=D>0?Object.values(S.add).reduce((a,b)=>a+b,0):0; // added transit/screening weeks = weeks with no arrivals
+  const lag=S.lag||0; // weeks fabs keep running on stockpiled materials
   const cover=die+fg+wipDown, full=20+10+wipDown;
-  const supplyAt=t=>{ // share of weekly demand arriving in week t
-    if(t>D) return 1;
-    let f=f0; if(alt&&t>=6) f=Math.min(1,f+.3);
-    const blocked=Math.min(1,Math.max(0,delay-(t-1))); // arrivals paused while delay works through
-    return f*(1-blocked);
-  };
+  const outAt=t=>(lag&&t<=lag)?1:f0;
+  const blkAt=t=>t<=D?Math.min(1,Math.max(0,delay-(t-1))):0;
+  const twAt=t=>t>D?1:outAt(t)*(1-blkAt(t));
+  const altAt=t=>(t>D||!alt||t<6)?0:(Math.min(1,outAt(t)+.3)-outAt(t))*(1-blkAt(t));
+  const demAt=t=>t<=D?1-cut:1;
   const carry=+$('#sCarry').value/100, idleWk=+$('#sIdle').value;
   $('#oCarry').textContent=Math.round(carry*100)+'%';$('#oIdle').textContent='$'+idleWk.toFixed(1)+'M';
   const unitVal=rev*0.5, wkRate=carry/52; // $M of inventory per week of demand; carrying rate per week
-  let inv=cover, series=[inv], lost=0, gross=0, stockWk=null, holdEvt=0, stuckCost=0, idleCost=0, idleWks=0, cancelCum=0; const weeks=[];
+  let inv=cover, series=[inv], lost=0, gross=0, stockWk=null, holdEvt=0, stuckCost=0, idleCost=0, idleWks=0, cancelCum=0, banned=0, compCost=0, peakExcess=0; const weeks=[];
   const horizon=Math.max(D+8,20);
   for(let t=1;t<=horizon;t++){
-    const sup=supplyAt(t), short=1-sup;
-    if(t<=D) gross+=short;
+    const tw=twAt(t), al=altAt(t), sup=tw+al, dem=demAt(t), short=dem-sup;
+    if(t<=D) gross+=Math.max(0,short);
     inv-=short;
-    if(t>D && inv<cover) inv=Math.min(cover,inv+0.25);
+    if(t>D){ if(inv<cover) inv=Math.min(cover,inv+0.25); else if(inv>cover) inv=Math.max(cover,inv-0.5); }
     if(inv<0){lost+=-inv;inv=0;if(stockWk===null)stockWk=t}
     // back end idles once die bank + pipeline are gone and only finished goods remain
-    if(inv<=fg && short>0){const idle=Math.min(1,short);idleCost+=idle*idleWk;idleWks+=idle}
-    if(t<=D){holdEvt+=inv*unitVal*wkRate; stuckCost+=Math.min(delay,t)*f0*unitVal*wkRate}
+    const idle=(inv<=fg&&short>0)?Math.min(1,short):0; idleCost+=idle*idleWk; idleWks+=idle;
+    if(t<=D){holdEvt+=inv*unitVal*wkRate; stuckCost+=Math.min(delay,t)*f0*unitVal*wkRate; banned+=cut; if(S.comp) compCost+=0.02*rev*dem}
+    peakExcess=Math.max(peakExcess,inv-cover);
     series.push(inv);
-    const blk=t<=D?Math.min(1,Math.max(0,delay-(t-1))):0, tw=t<=D?f0*(1-blk):1, altS=t<=D&&alt&&t>=6?(Math.min(1,f0+.3)-f0)*(1-blk):0;
     if(t<=D) cancelCum+=4*(1-tw);
-    weeks.push({tw,alt:altS,inv,fgL:Math.min(inv,fg),upL:Math.max(0,inv-fg),idle:(inv<=fg&&short>0)?Math.min(1,short):0,stock:inv<=0&&short>0,lost,cancel:cancelCum});
+    weeks.push({tw,alt:al,dem,inv,fgL:Math.min(inv,fg),upL:Math.max(0,inv-fg),idle,stock:inv<=0&&short>0,lost,cancel:cancelCum,banned});
   }
-  const bufAnnual=(die+fg)*unitVal*carry, lostMargin=lost*rev*0.5, holdTot=holdEvt+stuckCost, total=holdTot+idleCost+lostMargin;
+  const bufAnnual=(die+fg)*unitVal*carry, lostMargin=lost*rev*0.5, banMargin=banned*rev*0.5, holdTot=holdEvt+stuckCost, total=holdTot+idleCost+lostMargin+banMargin+compCost;
   const covered=Math.max(0,gross-lost);
   const lt=Object.entries(base).reduce((a,[k,v])=>a+v+(D>0?(S.add[k]||0):0),0);
-  $('#outcome').innerHTML=`
-    <div><div class="v">${D>0&&f0===0?'No supply':lt.toFixed(1)+' wks'}</div><div class="n">JJ-A7 cycle time during event</div></div>
+  const m=v=>'$'+(v>=10?v.toFixed(1):v.toFixed(2))+'M';
+  let out=`
+    <div><div class="v">${D>0&&f0===0&&!lag?'No supply':lt.toFixed(1)+' wks'}</div><div class="n">JJ-A7 cycle time during event</div></div>
     <div><div class="v">${cover.toFixed(1)} wks</div><div class="n">Cover outside Taiwan (${die} die bank + ${fg} FG + ${wipDown.toFixed(1)} pipeline)</div></div>
-    <div><div class="v" style="color:var(${stockWk?'--crit':'--ok'})">${stockWk?'Week '+stockWk:'None'}</div><div class="n">First stock-out</div></div>
+    <div><div class="v" style="color:var(${stockWk?'--crit':'--ok'})">${stockWk?'Week '+stockWk:'None'}</div><div class="n">First stock-out${lag&&D>0?` (fabs run on stockpiles for ${lag} wks)`:''}</div></div>
     <div><div class="v">$${(gross*rev).toFixed(1)}M</div><div class="n">Revenue exposed (${gross.toFixed(1)} wks of supply missing)</div></div>
     <div><div class="v" style="color:var(--ok)">$${(covered*rev).toFixed(1)}M</div><div class="n">Protected by buffers</div></div>
     <div><div class="v" style="color:var(${lost>0?'--crit':'--ok'})">$${(lost*rev).toFixed(1)}M</div><div class="n">Revenue lost (${lost.toFixed(1)} wks stocked out)</div></div>`;
-  const m=v=>'$'+(v>=10?v.toFixed(1):v.toFixed(2))+'M';
+  if(cut>0&&D>0) out+=`
+    <div><div class="v" style="color:var(--crit)">$${(banned*rev).toFixed(1)}M</div><div class="n">Revenue blocked by export rules (${Math.round(cut*100)}% of demand for ${D} wks)</div></div>
+    <div><div class="v" style="color:var(${peakExcess>0.5?'--warn':'--ok'})">${peakExcess>0.05?peakExcess.toFixed(1)+' wks':'None'}</div><div class="n">Peak excess inventory (stock built for customers you can no longer serve)</div></div>`;
+  $('#outcome').innerHTML=out;
+  const lm=lostMargin+banMargin;
   $('#costs').innerHTML=`
     <div><div class="v">${m(holdTot)}</div><div class="n">Holding cost during event (buffers ${m(holdEvt)} + stuck in transit ${m(stuckCost)})</div></div>
     <div><div class="v" style="color:var(${idleCost>0?'--warn':'--ok'})">${m(idleCost)}</div><div class="n">Idle back-end cost (${idleWks.toFixed(1)} wks with no wafers to run)</div></div>
-    <div><div class="v" style="color:var(${lostMargin>0?'--crit':'--ok'})">${m(lostMargin)}</div><div class="n">Lost gross margin on stocked-out sales</div></div>
+    <div><div class="v" style="color:var(${lm>0?'--crit':'--ok'})">${m(lm)}</div><div class="n">${banMargin>0?`Lost gross margin (stock-outs ${m(lostMargin)} + export ban ${m(banMargin)})`:'Lost gross margin on stocked-out sales'}</div></div>
     <div class="total"><div class="v" style="color:var(--crit)">${m(total)}</div><div class="n">Total cost of the event</div></div>
     <div><div class="v">${m(bufAnnual)}</div><div class="n">Yearly cost to keep ${die+fg} wks of buffer on hand</div></div>
-    <div><div class="v" style="color:var(--ok)">${m(covered*rev*0.5)}</div><div class="n">Margin protected by inventory in this event</div></div>`;
-  const parts=[[holdTot,'--accent','Holding'],[idleCost,'--warn','Idle'],[lostMargin,'--crit','Lost margin']];
+    ${S.comp&&D>0?`<div><div class="v" style="color:var(--warn)">${m(compCost)}</div><div class="n">Compliance screening and chip tracking</div></div>`:`<div><div class="v" style="color:var(--ok)">${m(covered*rev*0.5)}</div><div class="n">Margin protected by inventory in this event</div></div>`}`;
+  const parts=[[holdTot,'--accent','Holding'],[idleCost,'--warn','Idle'],[lm,'--crit','Lost margin'],[compCost,'--wafer','Compliance']];
   $('#costbar').innerHTML=total>0?parts.map(([v,c,l])=>`<i style="width:${v/total*100}%;background:var(${c})" title="${l}: ${m(v)}"></i>`).join(''):'';
   $('#costbar').setAttribute('aria-label',parts.map(([v,,l])=>l+' '+m(v)).join(', '));
   $('#actions').innerHTML=S.act.map(a=>`<li>${a}</li>`).join('');
   drawDeplete(series,D,full);
-  LiveMap.set({S,D,horizon,weeks,cover,fg,die,wip:wipDown,rev,alt,full},mapRestart); mapRestart=false;
+  LiveMap.set({S,D,horizon,weeks,cover,fg,die,wip:wipDown,rev,alt,full,cut,lag},mapRestart); mapRestart=false;
 }
 function drawDeplete(s,D,cap){
   const W=420,H=220,p={l:36,r:12,t:14,b:30};
@@ -913,17 +1382,32 @@ const LiveMap=(function(){
     bctx.font=`500 ${fs(9.5)}px Manrope, system-ui, sans-serif`;bctx.fillStyle=C['--ink2'];
     bctx.textAlign='right';bctx.fillText('To Americas (LAX · DFW) →',W-8/k,442);
     bctx.textAlign='left';bctx.fillText('← To Europe (FRA)',8/k,605);bctx.fillText('← LNG from Qatar via Hormuz',8/k,640);
+
+    if(LIVE&&liveOn){
+      const badge=(x,y,label,lv,al)=>{if(lv==null||lv<0)return;const txt=`LIVE · ${label}: ${LVN[lv]}`;bctx.font=`600 ${fs(9)}px "JetBrains Mono", ui-monospace, monospace`;
+        const w=bctx.measureText(txt).width+fs(17),h=fs(16);let x0=al==='left'?x:al==='right'?x-w:x-w/2;x0=Math.max(4/k,Math.min(x0,W-w-4/k));const col=C[LVV[lv]];
+        bctx.fillStyle=C['--surface'];bctx.globalAlpha=.9;bctx.fillRect(x0,y-h/2,w,h);bctx.globalAlpha=1;bctx.strokeStyle=col;bctx.lineWidth=1/k;bctx.strokeRect(x0,y-h/2,w,h);
+        bctx.beginPath();bctx.arc(x0+fs(7),y,fs(2.6),0,7);bctx.fillStyle=col;bctx.fill();
+        bctx.fillStyle=col;bctx.textAlign='left';bctx.textBaseline='middle';bctx.fillText(txt,x0+fs(12),y+0.5/k);bctx.textBaseline='alphabetic'};
+      const mx2=(a,b)=>{const v=Math.max(a==null?-1:a,b==null?-1:b);return v<0?null:v};
+      badge(430,350,'Taiwan Strait',topicLevel('taiwan_strait'),'center');
+      badge(405,548,'Sea lanes',topicLevel('shipping_lanes'),'center');
+      badge(8/k,562,'Hormuz/LNG',mx2(topicLevel('hormuz_lng'),seriesLevel('henry_hub')),'left');
+      badge(8/k,582,'Helium',mx2(topicLevel('helium'),seriesLevel('industrial_gas')),'left');
+      badge(379,272,'China minerals',topicLevel('china_minerals'),'center');
+      badge(562,214,'Export controls',topicLevel('us_export'),'left');
+    }
   }
 
   /* ---------- simulation state at a fractional week ---------- */
   function stateAt(t){
     if(!sim)return null;
     const D=sim.D, active=t>0&&t<=D;
-    if(t<=0)return {active:false,tw:1,alt:0,inv:sim.cover,fgL:Math.min(sim.cover,sim.fg),upL:Math.max(0,sim.cover-sim.fg),idle:0,stock:false,lost:0,cancel:0,w:0};
+    if(t<=0)return {active:false,tw:1,alt:0,inv:sim.cover,fgL:Math.min(sim.cover,sim.fg),upL:Math.max(0,sim.cover-sim.fg),idle:0,stock:false,lost:0,cancel:0,w:0,dem:1,banned:0};
     const w=Math.min(sim.weeks.length,Math.ceil(t)), r=sim.weeks[w-1];
     const pr=w>1?sim.weeks[w-2]:{inv:sim.cover,fgL:Math.min(sim.cover,sim.fg),upL:Math.max(0,sim.cover-sim.fg),lost:0,cancel:0};
     const f=Math.max(0,Math.min(1,t-(w-1))), L=(a,b)=>a+(b-a)*f;
-    return Object.assign({},r,{active,w,inv:L(pr.inv,r.inv),fgL:L(pr.fgL,r.fgL),upL:L(pr.upL,r.upL),lost:L(pr.lost,r.lost),cancel:L(pr.cancel,r.cancel)});
+    return Object.assign({},r,{active,w,inv:L(pr.inv,r.inv),fgL:L(pr.fgL,r.fgL),upL:L(pr.upL,r.upL),lost:L(pr.lost,r.lost),cancel:L(pr.cancel,r.cancel),banned:L(pr.banned||0,r.banned||0)});
   }
 
   /* ---------- agents ---------- */
@@ -932,7 +1416,7 @@ const LiveMap=(function(){
     const s=stateAt(simT); if(!s)return;
     const S=sim.S, active=s.active;
     const rate={ // shipments per simulated week
-      wafer:4*s.tw, alt:4*s.alt, truck:4*(1-s.idle), out:s.stock?6*Math.max(0,s.tw+s.alt):6,
+      wafer:4*s.tw, alt:4*s.alt, truck:4*(1-s.idle), out:s.stock?6*Math.max(0,s.tw+s.alt):6*(s.dem==null?1:s.dem),
       lng:active&&S.k==='lng'?0.35:active&&S.k==='block'?0.9:1.1
     };
     for(const key in rate){acc[key]=(acc[key]||0)+dtW*rate[key];
@@ -940,7 +1424,7 @@ const LiveMap=(function(){
         if(key==='wafer')spawn('plane',active&&S.k==='drill'?R.detour:R.wafer,active&&S.k==='drill'?0.85:0.6,'--wafer',{fromTW:true});
         if(key==='alt')spawn('plane',Math.random()<.5?R.kum:R.az,0.7,'--ok');
         if(key==='truck')spawn('truck',R.truck,0.45,'--ink2');
-        if(key==='out'){const r=Math.random();spawn('plane',r<.35?R.am:r<.55?R.eu:r<.7?R.pvg:r<.85?R.icn:R.nrt,0.75,'--accent')}
+        if(key==='out'){const r=Math.random(),noCN=active&&sim.cut>0;spawn('plane',noCN?(r<.4?R.am:r<.62?R.eu:r<.81?R.icn:R.nrt):(r<.35?R.am:r<.55?R.eu:r<.7?R.pvg:r<.85?R.icn:R.nrt),0.75,'--accent')}
         if(key==='lng')spawn('ship',R.lng,3.2,'--warn',{toTW:true});
       }}
     for(const a of agents){
@@ -991,6 +1475,20 @@ const LiveMap=(function(){
       if(S.k==='quake'){const ep=P.hualien;for(let i=0;i<3;i++){const ph=((tt*0.6+i/3)%1);ctx.beginPath();ctx.arc(ep[0],ep[1],(6+ph*38)/k,0,7);ctx.strokeStyle=C['--warn'];ctx.globalAlpha=1-ph;ctx.lineWidth=2/k;ctx.stroke()}ctx.globalAlpha=1;
         tag(ep[0]+30,ep[1]+40,'M7 earthquake · Hualien · fab output cut',C['--warn'])}
       if(S.k==='lng'){tag(P.scs2[0]+20,P.scs2[1]+26,'LNG deliveries cut · Taiwan power rationing',C['--warn'])}
+
+      if(sim.cut>0){
+        const r=R.pvg;ctx.beginPath();r.pts.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.strokeStyle=C['--crit'];ctx.lineWidth=2/k;ctx.setLineDash([5/k,4/k]);ctx.stroke();ctx.setLineDash([]);
+        const mp=at(r,.62),xs=fs(5);ctx.beginPath();ctx.moveTo(mp.x-xs,mp.y-xs);ctx.lineTo(mp.x+xs,mp.y+xs);ctx.moveTo(mp.x+xs,mp.y-xs);ctx.lineTo(mp.x-xs,mp.y+xs);ctx.lineWidth=2.4/k;ctx.stroke();
+        tag(P.pvg[0]+16,P.pvg[1]+54,`Export rules · ${Math.round(sim.cut*100)}% of demand blocked`,C['--crit'])}
+      if(S.k==='minerals'){
+        const src=[427,298],tgs=[P.tainan,P.kumamoto,P.pen];
+        ctx.strokeStyle=C['--crit'];ctx.lineWidth=1.6/k;ctx.setLineDash([4/k,4/k]);ctx.lineDashOffset=-tt*10/k;
+        const ctl=tg=>[(src[0]+tg[0])/2,(src[1]+tg[1])/2-30];
+        tgs.forEach(tg=>{const c=ctl(tg);ctx.beginPath();ctx.moveTo(src[0],src[1]);ctx.quadraticCurveTo(c[0],c[1],tg[0],tg[1]);ctx.stroke()});
+        ctx.setLineDash([]);
+        tgs.forEach(tg=>{const c=ctl(tg),qx=.25*src[0]+.5*c[0]+.25*tg[0],qy=.25*src[1]+.5*c[1]+.25*tg[1],xs=fs(4.5);ctx.beginPath();ctx.moveTo(qx-xs,qy-xs);ctx.lineTo(qx+xs,qy+xs);ctx.moveTo(qx+xs,qy-xs);ctx.lineTo(qx-xs,qy+xs);ctx.lineWidth=2.2/k;ctx.stroke()});
+        ctx.beginPath();ctx.arc(src[0],src[1],fs(5),0,7);ctx.fillStyle=C['--crit'];ctx.fill();
+        const w=s.w||0;tag(src[0]-335,src[1]+22,(sim.lag&&w<=sim.lag)?`Minerals & helium cut · stockpiles: ${Math.max(0,sim.lag-w)} wks left`:'Minerals & helium cut · fab output down',C['--crit'])}
     }
     // agents
     for(const a of agents){const p=at(a.route,a.u);const col=C[a.col];
@@ -1006,6 +1504,7 @@ const LiveMap=(function(){
       if(n.id==='pen'&&s&&s.idle>0)st='--warn';
       if(n.id==='sin'&&s&&s.stock)st='--crit';
       if(['pvg','icn','nrt'].includes(n.id))st='--accent';
+      if(n.id==='pvg'&&act&&sim.cut>0)st='--crit';
       const r=fs(['pvg','icn','nrt'].includes(n.id)?3.5:6);
       if(st==='--crit'){ctx.beginPath();ctx.arc(n.x,n.y,r+(4+3*Math.sin(tt*5))/k,0,7);ctx.fillStyle=C['--crit'];ctx.globalAlpha=.25;ctx.fill();ctx.globalAlpha=1}
       ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fillStyle=C[st];ctx.fill();ctx.strokeStyle=C['--surface'];ctx.lineWidth=1.6/k;ctx.stroke();
@@ -1015,6 +1514,7 @@ const LiveMap=(function(){
       if(n.id==='tw'&&act&&s.tw<1){ctx.font=`600 ${fs(10)}px Manrope, system-ui, sans-serif`;ctx.fillStyle=C['--crit'];ctx.strokeText(`Shipments ${Math.round(s.tw*100)}% of normal`,lx,ly+13/k);ctx.fillText(`Shipments ${Math.round(s.tw*100)}% of normal`,lx,ly+13/k)}
       if(n.id==='pen'&&s&&s.idle>0){ctx.font=`700 ${fs(10)}px Manrope, system-ui, sans-serif`;ctx.fillStyle=C['--warn'];ctx.strokeText(`IDLE ${Math.round(s.idle*100)}%`,lx,ly-17/k);ctx.fillText(`IDLE ${Math.round(s.idle*100)}%`,lx,ly-17/k)}
       if(n.id==='sin'&&s&&s.stock){ctx.font=`700 ${fs(10)}px Manrope, system-ui, sans-serif`;ctx.fillStyle=C['--crit'];ctx.strokeText('STOCK-OUT',lx,ly+13/k);ctx.fillText('STOCK-OUT',lx,ly+13/k)}
+      if(n.id==='sin'&&act&&sim.S.comp&&!(s&&s.stock)){ctx.font=`700 ${fs(10)}px Manrope, system-ui, sans-serif`;ctx.fillStyle=C['--warn'];ctx.strokeText('SCREENING ORDERS',lx,ly+13/k);ctx.fillText('SCREENING ORDERS',lx,ly+13/k)}
     });
     if(s&&sim){
       const mx=sim.full;
@@ -1039,13 +1539,15 @@ const LiveMap=(function(){
     let b=`<span class="pill ${ev[0]}">${ev[1]}</span>`;
     if(s.stock)b+=`<span class="pill crit">Stock-out at Changi</span>`;
     else if(s.idle>0)b+=`<span class="pill warn">Penang idle</span>`;
+    if(s.active&&sim.cut>0)b+=`<span class="pill crit">China orders blocked</span>`;
+    if(s.active&&sim.lag&&s.w<=sim.lag)b+=`<span class="pill warn">Fabs on stockpiles</span>`;
     $('#mapBanner').innerHTML=b;
     const cell=(v,n,c)=>`<div class="${c||''}"><div class="v">${v}</div><div class="n">${n}</div></div>`;
     $('#mapHud').innerHTML=
       cell(`${Math.round((s.tw+s.alt)*100)}%`,'Wafer supply arriving',s.tw+s.alt<0.5?'crit':s.tw+s.alt<1?'warn':'ok')+
       cell(`${s.upL.toFixed(1)} wks`,'Penang die bank + WIP',s.upL<1?'crit':s.upL<sim.die?'warn':'ok')+
       cell(`${s.fgL.toFixed(1)} wks`,'Changi finished goods',s.fgL<0.5?'crit':s.fgL<sim.fg?'warn':'ok')+
-      cell(`${Math.round(s.cancel)}`,'Wafer flights cancelled',s.cancel>0?'warn':'ok')+
+      (sim.cut>0?cell(`$${((s.banned||0)*sim.rev).toFixed(1)}M`,'Revenue blocked so far',(s.banned||0)>0?'crit':'ok'):cell(`${Math.round(s.cancel)}`,'Wafer flights cancelled',s.cancel>0?'warn':'ok'))+
       cell(`$${(s.lost*sim.rev).toFixed(1)}M`,'Revenue lost so far',s.lost>0?'crit':'ok');
     $('#mWeek').value=simT;
     const ph=document.getElementById('dPlay');
@@ -1091,12 +1593,127 @@ const LiveMap=(function(){
 })();
 
 $$('[data-go]').forEach(b=>b.addEventListener('click',()=>{show(b.dataset.go);try{history.replaceState(null,'','#'+b.dataset.go)}catch(e){}const el=document.getElementById('app');if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}));
+
+/* ---------- live signals ---------- */
+const TOPIC_ORDER=['us_export','china_minerals','taiwan_strait','helium','hormuz_lng','shipping_lanes','taiwan_quake'];
+const TOPIC_SHORT={us_export:'Export controls',china_minerals:'China minerals',taiwan_strait:'Taiwan Strait',helium:'Helium',hormuz_lng:'Hormuz / LNG',shipping_lanes:'Sea lanes',taiwan_quake:'Quakes / power'};
+const TOPIC_LINKS={taiwan_strait:'R01 · R02 · R03 · PLA exercise, Quarantine, Blockade',shipping_lanes:'R03 · R12 · PLA exercise',hormuz_lng:'R04 · LNG shock',us_export:'R09 · R14 · US export ban',china_minerals:'R07 · Minerals & helium',helium:'R15 · Minerals & helium',taiwan_quake:'R05 · M7 earthquake'};
+function fmtDate(iso){if(!iso)return '';const d=new Date(iso.length<=10?iso+'T00:00:00Z':iso);return isNaN(d)?String(iso):d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}
+function ago(iso){const ms=Date.now()-new Date(iso).getTime();if(isNaN(ms))return '';const h=ms/36e5;return h<1?'under an hour ago':h<48?Math.round(h)+' hours ago':Math.round(h/24)+' days ago'}
+function sparkSVG(vals,hiFrom,col){
+  if(!vals||vals.length<2)return '';
+  const W=300,H=44,mx=Math.max(...vals),mn=Math.min(0,...vals),r=(mx-mn)||1;
+  const X=i=>(i/(vals.length-1))*W, Y=v=>H-3-(v-mn)/r*(H-8);
+  const pts=vals.map((v,i)=>`${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ');
+  let hi='';if(hiFrom!=null&&hiFrom<vals.length-1){hi=`<rect x="${X(hiFrom).toFixed(1)}" y="0" width="${(W-X(hiFrom)).toFixed(1)}" height="${H}" fill="${col}" opacity=".08"/>`}
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${hi}<polygon points="0,${H} ${pts} ${W},${H}" fill="${col}" opacity=".16"/><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="${X(vals.length-1).toFixed(1)}" cy="${Y(vals[vals.length-1]).toFixed(1)}" r="2.6" fill="${col}"/></svg>`;
+}
+async function loadLive(){
+  const found=[SNAPSHOT];
+  const urls=[];
+  const m=location.hostname.match(/^([^.]+)\.github\.io$/i);
+  if(m){const repo=location.pathname.split('/').filter(Boolean)[0]||(m[1]+'.github.io');urls.push(`https://raw.githubusercontent.com/${m[1]}/${repo}/main/data/live.json?v=${Math.floor(Date.now()/300000)}`)}
+  if(location.protocol!=='file:')urls.push('data/live.json');
+  await Promise.all(urls.map(async u=>{try{const r=await fetch(u,{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.topics&&j.updated)found.push(j)}}catch(e){}}));
+  found.sort((a,b)=>String(b.updated).localeCompare(String(a.updated)));
+  return found[0];
+}
+function liveAlerts(){
+  if(!LIVE||!liveOn)return [];
+  return TOPIC_ORDER.map(k=>[k,LIVE.topics[k]]).filter(([k,t])=>t&&t.level>=2&&t.articles&&t.articles.length)
+    .sort((a,b)=>b[1].level-a[1].level).slice(0,2)
+    .map(([k,t])=>({s:t.level>=3?'crit':'warn',t:esc(t.articles[0].title),d:`${esc(t.label)} signal is ${LVN[t.level]}. ${t.note?esc(t.note):''}`,w:`Live · ${esc(t.articles[0].domain||'')} · ${fmtDate(t.articles[0].date)}`,href:safeUrl(t.articles[0].url)}));
+}
+function renderLive(){
+  if(!LIVE)return;
+  const isLive=LIVE.mode==='live', ageH=(Date.now()-new Date(LIVE.updated).getTime())/36e5;
+  const st=$('#liveStatus');
+  if(isLive){st.className='pill '+(ageH>36?'warn':'ok');st.textContent=(ageH>36?'Stale · ':'Live · ')+'updated '+ago(LIVE.updated)}
+  else{st.className='pill info';st.textContent='Snapshot · '+fmtDate(LIVE.updated)+' · waiting for first live update'}
+  $('#asof').textContent=(isLive?'Signals ':'Snapshot ')+fmtDate(LIVE.updated);
+  $('#liveMethod').textContent=LIVE.method||'';
+  // topic cards
+  $('#liveTopics').innerHTML=TOPIC_ORDER.map(k=>{
+    const t=LIVE.topics[k]||{label:TOPIC_SHORT[k]};const lv=typeof t.level==='number'?t.level:null;
+    const col=lv==null?'var(--ink3)':`var(${LVV[lv]})`;
+    const meta=t.method==='news_volume'?`${t.last7} matching articles in the last 7 days · ${t.ratio}× a normal week`:(t.note?esc(t.note):'');
+    const vals=(t.daily||[]).map(d=>d.count);
+    const arts=(t.articles||[]).slice(0,3).map(a=>`<li><a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.title)}</a><span>${esc(a.domain||'')} · ${fmtDate(a.date)}</span></li>`).join('');
+    const err=t.status==='error'?`<div class="note" style="margin:0;color:var(--warn)">Last update failed; showing the previous result.</div>`:'';
+    return `<article class="tcard" style="--lc:${col}"><header><h3>${esc(t.label||TOPIC_SHORT[k])}</h3><span class="pill ${lv==null?'mute':LVC[lv]}">${lv==null?'Not scored yet':LVN[lv]}</span></header>
+      <div class="tmeta">${meta}</div>${vals.length?sparkSVG(vals,vals.length-7,col):''}${err}
+      ${arts?`<ul>${arts}</ul>`:'<div class="note" style="margin:0">No headlines yet.</div>'}
+      <div class="tfoot">FEEDS ${TOPIC_LINKS[k]}</div></article>`;
+  }).join('');
+  // series
+  const ser=[['industrial_gas',v=>v.toFixed(1)],['henry_hub',v=>'$'+v.toFixed(2)],['brent',v=>'$'+v.toFixed(2)]];
+  $('#liveSeries').innerHTML=ser.map(([k,f])=>{
+    const s=LIVE.series&&LIVE.series[k];if(!s)return '';
+    if(!s.latest)return `<div class="scard"><div><div class="sl">${esc(s.label)}</div><div class="sv" style="font-size:15px;color:var(--ink3)">Waiting for first live update</div></div><div></div><div class="snote">${esc(s.note||'')} Source: <a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(s.source||'')}</a></div></div>`;
+    const lv=typeof s.level==='number'?s.level:0, col=`var(${LVV[lv]})`, ch=s.change||0;
+    return `<div class="scard"><div><div class="sl">${esc(s.label)} <span class="pill ${LVC[lv]}" style="margin-left:6px">${LVN[lv]}</span></div>
+      <div class="sv">${f(s.latest.value)}<small>${esc(s.unit)} · ${fmtDate(s.latest.date)}</small></div>
+      <div class="sl" style="color:${ch>0?'var(--warn)':'var(--ok)'}">${ch>0?'+':''}${ch.toFixed(1)}% ${esc(s.changeLabel||'')}</div></div>
+      <div>${sparkSVG((s.history||[]).map(h=>h.value),null,col)}</div>
+      <div class="snote">${esc(s.note||'')} Source: <a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(s.source||'')}</a>${s.status==='error'?' · last update failed':''}</div></div>`;
+  }).join('');
+  // deadlines
+  const today=Date.now();
+  $('#liveDeadlines').innerHTML=(LIVE.deadlines||[]).map(d=>{const days=Math.ceil((new Date(d.date+'T00:00:00Z').getTime()-today)/864e5);
+    return `<div class="dl-item"><div class="dl-days" style="color:var(${days<=14?'--crit':days<=45?'--warn':'--ink'})">${days>0?days:'—'}<small>${days>0?'DAYS':'PASSED'}</small></div><div><b style="font-weight:600">${esc(d.label)}</b><div class="note" style="margin:2px 0 0">${fmtDate(d.date)} · <a href="${esc(safeUrl(d.url))}" target="_blank" rel="noopener">${esc(d.source)}</a></div></div></div>`}).join('')+
+    `<div class="dl-item"><div class="dl-days" style="color:var(--warn)">●<small>PENDING</small></div><div><b style="font-weight:600">U.S. chip export control package awaiting the President's signature</b><div class="note" style="margin:2px 0 0">Passed Congress Dec 20–22, 2026 · bans the most advanced chips to China, adds location tracking and equipment limits [19]</div></div></div>`;
+  // strip on the control tower
+  $('#liveStrip').innerHTML=`<span class="ls-h"><span class="live-dot"></span>${isLive?'LIVE SIGNALS':'SIGNALS (SNAPSHOT)'}</span>`+TOPIC_ORDER.map(k=>{const t=LIVE.topics[k];const lv=t&&typeof t.level==='number'?t.level:null;
+    return `<button type="button" class="lchip" data-golive="1"><i style="background:${lv==null?'var(--ink3)':`var(${LVV[lv]})`}"></i>${TOPIC_SHORT[k]} <b>${lv==null?'—':LVN[lv]}</b></button>`}).join('');
+  $$('[data-golive]').forEach(b=>b.addEventListener('click',()=>{show('live');try{history.replaceState(null,'','#live')}catch(e){}}));
+  renderAlerts();
+}
+/* pick the scenario behind the strongest live signal */
+function liveRecommendation(){
+  const L=k=>{const v=sigLevel(k);return v==null?-1:v};
+  const cands=[
+    {k:'taiwan_strait',lv:L('taiwan_strait'),label:'Taiwan Strait',set:[null,{s:'drill',D:2,out:90},{s:'drill',D:4,out:80},{s:'quar',D:8,out:60}]},
+    {k:'us_export',lv:L('us_export'),label:'U.S. chip export controls',set:[null,{s:'ban',D:12,cut:10},{s:'ban',D:26,cut:15},{s:'ban',D:26,cut:25}]},
+    {k:'minerals',lv:Math.max(L('china_minerals'),L('helium'),L('s:industrial_gas')),label:'China minerals and helium',set:[null,{s:'minerals',D:8,out:90},{s:'minerals',D:16,out:80},{s:'minerals',D:26,out:70}]},
+    {k:'lng',lv:Math.max(L('hormuz_lng'),L('s:henry_hub')),label:'Hormuz and LNG',set:[null,{s:'lng',D:4,out:92},{s:'lng',D:8,out:85},{s:'lng',D:12,out:75}]},
+    {k:'quake',lv:L('taiwan_quake'),label:'Taiwan earthquakes and power',set:[null,{s:'quake',D:2,out:85},{s:'quake',D:4,out:60},{s:'quake',D:4,out:60}]}
+  ];
+  const top=cands.filter(c=>c.lv>=1).sort((a,b)=>b.lv-a.lv)[0];
+  return {top,cands};
+}
+function applyLive(fromLiveTab){
+  if(!LIVE){return}
+  const {top,cands}=liveRecommendation();
+  let msg;
+  if(!top){cur='base';msg='No live signal is above Low right now, so the simulator shows baseline operations.'}
+  else{
+    const cfg=top.set[top.lv];cur=cfg.s;
+    msg=`Live conditions applied: ${top.label} signal is ${LVN[top.lv]}, so this runs the ${scen.find(s=>s.k===cfg.s).n} scenario`;
+    setScenDefaults();
+    $('#sDur').value=cfg.D; if(cfg.out!=null)$('#sOut').value=cfg.out; if(cfg.cut!=null)$('#sCut').value=cfg.cut;
+    // a second strong signal stacks on top: minerals/helium cut Taiwan output, export rules block demand
+    const mn=cands.find(c=>c.k==='minerals'), ex=cands.find(c=>c.k==='us_export');
+    if(cfg.s!=='minerals'&&mn.lv>=2&&cfg.out==null){$('#sOut').value=mn.set[mn.lv].out;msg+=`, with Taiwan output cut to ${mn.set[mn.lv].out}% because the China minerals and helium signal is also ${LVN[mn.lv]}`}
+    else if(cfg.s!=='ban'&&ex.lv>=2){$('#sCut').value=ex.set[ex.lv].cut;msg+=`, with ${ex.set[ex.lv].cut}% of demand blocked because the export controls signal is also ${LVN[ex.lv]}`}
+    msg+='. Adjust any slider to explore from here.';
+  }
+  if(!top)setScenDefaults();
+  $$('#scenBtns button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k===cur));
+  mapRestart=true; runSim(); $('#liveApplied').textContent=msg;
+  if(fromLiveTab){show('risk');try{history.replaceState(null,'','#risk')}catch(e){}const p=$('[data-view="risk"] .panel');if(p)p.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+}
+$('#applyLive').addEventListener('click',()=>applyLive(true));
+$('#applyLive2').addEventListener('click',()=>applyLive(false));
+$('#liveOn').addEventListener('change',e=>{liveOn=e.target.checked;renderAlerts();drawAll();renderLive()});
+async function refreshLive(){LIVE=await loadLive();renderLive();drawAll()}
+
 /* ---------- init ---------- */
 function drawAll(){drawNet();renderGantt();renderRisk();LiveMap.theme();runSim()}
 renderLots();renderFoundries();setScenDefaults();LiveMap.start();drawAll();nodeDetail('fab1');
 let start='tower';const h=location.hash.replace('#','');
-if(['tower','lots','lead','risk','alt'].includes(h))start=h;else{try{const s=localStorage.getItem('jj-tab');if(s)start=s}catch(e){}}
+if(['tower','lots','lead','risk','live','alt'].includes(h))start=h;else{try{const s=localStorage.getItem('jj-tab');if(s)start=s}catch(e){}}
 show(start);
+LIVE=SNAPSHOT;renderLive();drawAll();refreshLive();setInterval(refreshLive,30*60*1000);
 const mq=matchMedia('(prefers-color-scheme: dark)');mq.addEventListener&&mq.addEventListener('change',drawAll);
 new MutationObserver(drawAll).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 })();
