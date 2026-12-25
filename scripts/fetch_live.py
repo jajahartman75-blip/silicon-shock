@@ -3,8 +3,10 @@
 
 Sources
   - GDELT DOC 2.0 API (no key): news volume and headlines per risk topic
+  - Google News RSS search (no key): fallback headline counts when GDELT refuses
   - FRED (FRED_API_KEY): Producer Price Index, industrial gas manufacturing
-  - EIA API v2 (EIA_API_KEY): Henry Hub natural gas spot, Brent crude spot
+  - FRED daily series of EIA data: Henry Hub natural gas spot, Brent crude spot
+    (EIA API v2 with EIA_API_KEY is a backup)
 
 Every source fails on its own. When a call fails, the previous value in
 data/live.json is kept and the error is recorded, so one outage never
@@ -15,6 +17,8 @@ import json
 import os
 import sys
 import time
+import email.utils
+import xml.etree.ElementTree as ET
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -32,36 +36,43 @@ TOPICS = [
         "key": "taiwan_strait",
         "label": "Taiwan Strait military activity",
         "query": '("Taiwan Strait" OR "around Taiwan") (drills OR blockade OR quarantine OR "live-fire" OR "coast guard") sourcelang:english',
+        "gnews": '"Taiwan Strait" (drills OR blockade OR quarantine OR "live-fire" OR "coast guard")',
     },
     {
         "key": "shipping_lanes",
         "label": "South China Sea and Malacca shipping",
         "query": '("South China Sea" OR "Strait of Malacca" OR "Bashi Channel") (shipping OR vessel OR collision OR blockade OR standoff) sourcelang:english',
+        "gnews": '("South China Sea" OR "Strait of Malacca") (shipping OR vessel OR collision OR blockade OR standoff)',
     },
     {
         "key": "hormuz_lng",
         "label": "Hormuz and LNG supply",
         "query": '("Strait of Hormuz" OR "Ras Laffan" OR "liquefied natural gas") (closure OR attack OR disruption OR tanker OR shipping) sourcelang:english',
+        "gnews": '("Strait of Hormuz" OR "Ras Laffan" OR LNG) (closure OR attack OR disruption OR tanker)',
     },
     {
         "key": "us_export",
         "label": "U.S. chip export controls",
         "query": '("export controls" OR "export ban" OR "Entity List") (chips OR semiconductor OR semiconductors OR Nvidia) China sourcelang:english',
+        "gnews": '"export controls" (chips OR semiconductor OR Nvidia) China',
     },
     {
         "key": "china_minerals",
         "label": "China minerals export curbs",
         "query": '(gallium OR germanium OR "rare earth" OR "rare earths" OR antimony) ("export controls" OR "export control" OR "export ban" OR license OR licence) China sourcelang:english',
+        "gnews": '(gallium OR germanium OR "rare earths" OR antimony) China export',
     },
     {
         "key": "helium",
         "label": "Helium supply",
         "query": 'helium (shortage OR supply OR price OR allocation) (semiconductor OR chips OR chipmakers OR Qatar) sourcelang:english',
+        "gnews": 'helium (shortage OR supply OR price) (semiconductor OR chipmakers OR Qatar)',
     },
     {
         "key": "taiwan_quake",
         "label": "Taiwan earthquakes and power",
         "query": '("Taiwan earthquake" OR "Taiwan blackout" OR "Taiwan power outage" OR Taipower) (TSMC OR fab OR chip OR outage OR rationing) sourcelang:english',
+        "gnews": '("Taiwan earthquake" OR "Taiwan power outage" OR Taipower) (TSMC OR chip OR fab)',
     },
 ]
 
@@ -189,6 +200,84 @@ def fetch_topic(t):
         "label": t["label"], "method": "news_volume", "level": lvl, "levelName": LEVELS[lvl],
         "last7": last7, "baseline7": round(baseline, 1), "ratio": round(ratio, 2),
         "daily": [{"date": f"{d[:4]}-{d[4:6]}-{d[6:]}", "count": daily[d]} for d in days],
+        "articles": arts, "status": "ok", "fetched": now_iso(),
+    }
+
+
+def get_text(url, timeout=25):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; silicon-shock-live-data/1.0)"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code} {e.reason}") from None
+
+
+def gnews_window(query, start, end):
+    """Headlines Google News lists for one date window (it returns at most 100)."""
+    q = f"{query} after:{start.isoformat()} before:{end.isoformat()}"
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    root = ET.fromstring(get_text(url))
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        src = it.find("source")
+        source = (src.text or "").strip() if src is not None and src.text else ""
+        if source and title.endswith(" - " + source):
+            title = title[: -len(" - " + source)].strip()
+        try:
+            when = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "")
+            when = when.astimezone(dt.timezone.utc)
+        except Exception:  # noqa: BLE001
+            continue
+        items.append({"title": title, "url": (it.findtext("link") or "").strip(),
+                      "domain": source, "when": when})
+    return items
+
+
+def fetch_topic_gnews(t):
+    """Fallback when GDELT refuses: count Google News headlines in the last 7 days
+    and in each of the 4 weeks before, then score them the same way."""
+    today = dt.datetime.now(dt.timezone.utc).date()
+    seen = set()
+    weeks = []      # weeks[0] = last 7 days, weeks[1..4] = the 4 weeks before
+    capped = False
+    daily = {}
+    recent = []
+    for w in range(5):
+        end = today + dt.timedelta(days=1) - dt.timedelta(days=7 * w)
+        start = end - dt.timedelta(days=7)
+        items = gnews_window(t["gnews"], start, end)
+        capped = capped or len(items) >= 100
+        n = 0
+        for a in items:
+            k = a["title"].lower()
+            if not a["title"] or k in seen:
+                continue
+            seen.add(k)
+            n += 1
+            d = a["when"].date().isoformat()
+            daily[d] = daily.get(d, 0) + 1
+            if w == 0:
+                recent.append(a)
+        weeks.append(n)
+        time.sleep(2)
+    last7 = weeks[0]
+    baseline = sum(weeks[1:]) / 4.0
+    lvl, ratio = level_from_news(last7, baseline)
+    recent.sort(key=lambda a: a["when"], reverse=True)
+    arts = [{"title": a["title"], "url": a["url"], "domain": a["domain"],
+             "date": a["when"].strftime("%Y-%m-%dT%H:%M:%SZ")} for a in recent[:5]]
+    start_day = today - dt.timedelta(days=34)
+    days = [(start_day + dt.timedelta(days=i)).isoformat() for i in range(35)]
+    return {
+        "label": t["label"], "method": "news_volume", "source": "Google News (fallback)",
+        "level": lvl, "levelName": LEVELS[lvl],
+        "last7": last7, "baseline7": round(baseline, 1), "ratio": round(ratio, 2),
+        "capped": capped,
+        "daily": [{"date": d, "count": daily.get(d, 0)} for d in days],
         "articles": arts, "status": "ok", "fetched": now_iso(),
     }
 
@@ -349,32 +438,46 @@ def main():
             errors.append(f"series {key}: {e}")
             log(f"error series {key}: {e}")
 
+    gdelt_blocked = False
     for t in TOPICS:
-        if time.time() - started > budget:
+        result, why = None, ""
+        if gdelt_blocked:
+            why = "GDELT refused earlier this run"
+        elif time.time() - started > budget:
+            why = "GDELT time budget used up"
+        else:
+            try:
+                result = fetch_topic(t)
+                result["source"] = "GDELT"
+            except Exception as e:  # noqa: BLE001
+                why = f"GDELT: {e}"
+                if "429" in str(e):
+                    gdelt_blocked = True  # GitHub's shared servers are rate limited; stop asking this run
+                time.sleep(5)
+        if result is None:
+            log(f"note  topic {t['key']}: {why[:120]} -> trying Google News")
+            try:
+                result = fetch_topic_gnews(t)
+            except Exception as e:  # noqa: BLE001
+                why = f"{why}; Google News: {e}"
+        if result is not None:
+            data["topics"][t["key"]] = result
+            log(f"ok    topic {t['key']}: {result['levelName']} ({result['source']}, "
+                f"{result['last7']} articles vs {result['baseline7']}/week)")
+        else:
             prev = data["topics"].get(t["key"], {"label": t["label"]})
             prev["status"] = "error"
-            prev["error"] = "skipped: GDELT time budget used up this run"
+            prev["error"] = why[:300]
             data["topics"][t["key"]] = prev
-            errors.append(f"topic {t['key']}: skipped (time budget)")
-            log(f"skip  topic {t['key']}: time budget used up")
-            continue
-        try:
-            data["topics"][t["key"]] = fetch_topic(t)
-            log(f"ok    topic {t['key']}: {data['topics'][t['key']]['levelName']}")
-        except Exception as e:  # noqa: BLE001
-            prev = data["topics"].get(t["key"], {"label": t["label"]})
-            prev["status"] = "error"
-            prev["error"] = str(e)[:300]
-            data["topics"][t["key"]] = prev
-            errors.append(f"topic {t['key']}: {e}")
-            log(f"error topic {t['key']}: {e}")
-            time.sleep(10)
+            errors.append(f"topic {t['key']}: {why}")
+            log(f"error topic {t['key']}: {why[:300]}")
 
     data["deadlines"] = DEADLINES
     data["mode"] = "live"
     data["updated"] = now_iso()
     data["errors"] = errors
-    data["method"] = ("Topic levels compare the last 7 days of matching news articles (GDELT) with the "
+    data["method"] = ("Topic levels compare the last 7 days of matching news articles (GDELT, or Google News "
+                      "headlines when GDELT is unavailable) with the "
                       "average week of the 4 weeks before. Price levels compare the latest value with its "
                       "90-day average (energy) or 12 months earlier (industrial gas).")
 
