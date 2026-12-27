@@ -1,23 +1,19 @@
 {
  "mode": "live",
- "updated": "2026-12-26T21:50:20Z",
+ "updated": "2026-12-27T05:45:50Z",
  "method": "Topic levels compare the last 7 days of matching news articles (GDELT, or Google News headlines when GDELT is unavailable) with the average week of the 4 weeks before. Price levels compare the latest value with its 90-day average (energy) or 12 months earlier (industrial gas).",
  "topics": {
   "taiwan_strait": {
    "label": "Taiwan Strait military activity",
    "method": "news_volume",
    "source": "Google News (fallback)",
-   "level": 1,
-   "levelName": "Watch",
-   "last7": 11,
+   "level": 0,
+   "levelName": "Low",
+   "last7": 10,
    "baseline7": 9.0,
-   "ratio": 1.22,
+   "ratio": 1.11,
    "capped": false,
    "daily": [
-    {
-     "date": "2026-11-22",
-     "count": 1
-    },
     {
      "date": "2026-11-23",
      "count": 0
@@ -36,7 +32,7 @@
     },
     {
      "date": "2026-11-27",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-11-28",
@@ -68,7 +64,7 @@
     },
     {
      "date": "2026-12-05",
-     "count": 0
+     "count": 1
     },
     {
      "date": "2026-12-06",
@@ -116,7 +112,7 @@
     },
     {
      "date": "2026-12-17",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-18",
@@ -124,15 +120,15 @@
     },
     {
      "date": "2026-12-19",
-     "count": 1
-    },
-    {
-     "date": "2026-12-20",
      "count": 0
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-20",
      "count": 1
+    },
+    {
+     "date": "2026-12-21",
+     "count": 3
     },
     {
      "date": "2026-12-22",
@@ -144,7 +140,7 @@
     },
     {
      "date": "2026-12-24",
-     "count": 6
+     "count": 5
     },
     {
      "date": "2026-12-25",
@@ -153,6 +149,10 @@
     {
      "date": "2026-12-26",
      "count": 2
+    },
+    {
+     "date": "2026-12-27",
+     "count": 0
     }
    ],
    "articles": [
@@ -188,26 +188,22 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:49:09Z"
+   "fetched": "2026-12-27T05:44:40Z"
   },
   "shipping_lanes": {
    "label": "South China Sea and Malacca shipping",
    "method": "news_volume",
    "source": "Google News (fallback)",
-   "level": 1,
-   "levelName": "Watch",
-   "last7": 37,
-   "baseline7": 30.8,
-   "ratio": 1.2,
+   "level": 0,
+   "levelName": "Low",
+   "last7": 31,
+   "baseline7": 34.5,
+   "ratio": 0.9,
    "capped": false,
    "daily": [
     {
-     "date": "2026-11-22",
-     "count": 4
-    },
-    {
      "date": "2026-11-23",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-11-24",
@@ -223,7 +219,7 @@
     },
     {
      "date": "2026-11-27",
-     "count": 5
+     "count": 6
     },
     {
      "date": "2026-11-28",
@@ -231,15 +227,15 @@
     },
     {
      "date": "2026-11-29",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2026-11-30",
-     "count": 2
+     "count": 6
     },
     {
      "date": "2026-12-01",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-02",
@@ -251,39 +247,39 @@
     },
     {
      "date": "2026-12-04",
-     "count": 3
+     "count": 1
     },
     {
      "date": "2026-12-05",
-     "count": 9
+     "count": 8
     },
     {
      "date": "2026-12-06",
-     "count": 16
-    },
-    {
-     "date": "2026-12-07",
      "count": 12
     },
     {
+     "date": "2026-12-07",
+     "count": 18
+    },
+    {
      "date": "2026-12-08",
-     "count": 6
+     "count": 11
     },
     {
      "date": "2026-12-09",
-     "count": 2
+     "count": 4
     },
     {
      "date": "2026-12-10",
-     "count": 2
-    },
-    {
-     "date": "2026-12-11",
      "count": 3
     },
     {
+     "date": "2026-12-11",
+     "count": 4
+    },
+    {
      "date": "2026-12-12",
-     "count": 0
+     "count": 3
     },
     {
      "date": "2026-12-13",
@@ -295,7 +291,7 @@
     },
     {
      "date": "2026-12-15",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-16",
@@ -323,7 +319,7 @@
     },
     {
      "date": "2026-12-22",
-     "count": 11
+     "count": 10
     },
     {
      "date": "2026-12-23",
@@ -331,7 +327,7 @@
     },
     {
      "date": "2026-12-24",
-     "count": 7
+     "count": 5
     },
     {
      "date": "2026-12-25",
@@ -340,6 +336,10 @@
     {
      "date": "2026-12-26",
      "count": 4
+    },
+    {
+     "date": "2026-12-27",
+     "count": 0
     }
    ],
    "articles": [
@@ -350,7 +350,7 @@
      "date": "2026-12-26T05:30:28Z"
     },
     {
-     "title": "China reasserts sovereignty claims with exhibition marking 80 years since recovery of South China Sea islands",
+     "title": "Mainland China reasserts sovereignty claims with exhibition marking 80 years since recovery of South China Sea islands",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY0JxMG9BbEh4TGVUZWw1NGNKMmM5R2xQbGdER0hkS3VfbTBIMlVTWm43US1aOEVRNDlGM2VNZENLVHpJaHp2Tk9PZ0VHSzBSWlVETWh3bUVJcTg1WUNfM1R0Z0xLSEN4ODFqTE13ek1uZkstUWxlenhCVWs5MVBjQ1A2NWlaQkp4dmk5blpkNnZoTER2UE44ekhqRnhsM1ktbXk5OVgzQnAwR29LRFZieWlJTG1pNlYtdVVicnVZdWxlaTYya0ttTHJVT3JTWVNx?oc=5",
      "domain": "联合早报",
      "date": "2026-12-26T03:29:41Z"
@@ -375,7 +375,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:49:21Z"
+   "fetched": "2026-12-27T05:44:52Z"
   },
   "hormuz_lng": {
    "label": "Hormuz and LNG supply",
@@ -384,49 +384,45 @@
    "level": 0,
    "levelName": "Low",
    "last7": 97,
-   "baseline7": 96.8,
-   "ratio": 1.0,
+   "baseline7": 95.5,
+   "ratio": 1.02,
    "capped": true,
    "daily": [
     {
-     "date": "2026-11-22",
-     "count": 2
-    },
-    {
      "date": "2026-11-23",
-     "count": 8
+     "count": 0
     },
     {
      "date": "2026-11-24",
-     "count": 19
+     "count": 10
     },
     {
      "date": "2026-11-25",
-     "count": 15
+     "count": 16
     },
     {
      "date": "2026-11-26",
-     "count": 22
+     "count": 23
     },
     {
      "date": "2026-11-27",
-     "count": 12
+     "count": 13
     },
     {
      "date": "2026-11-28",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2026-11-29",
-     "count": 13
+     "count": 15
     },
     {
      "date": "2026-11-30",
-     "count": 11
+     "count": 14
     },
     {
      "date": "2026-12-01",
-     "count": 13
+     "count": 6
     },
     {
      "date": "2026-12-02",
@@ -438,11 +434,11 @@
     },
     {
      "date": "2026-12-04",
-     "count": 10
+     "count": 11
     },
     {
      "date": "2026-12-05",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2026-12-06",
@@ -450,27 +446,27 @@
     },
     {
      "date": "2026-12-07",
-     "count": 3
+     "count": 19
     },
     {
      "date": "2026-12-08",
-     "count": 39
+     "count": 21
     },
     {
      "date": "2026-12-09",
-     "count": 27
+     "count": 30
     },
     {
      "date": "2026-12-10",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-11",
-     "count": 4
+     "count": 3
     },
     {
      "date": "2026-12-12",
-     "count": 12
+     "count": 15
     },
     {
      "date": "2026-12-13",
@@ -478,11 +474,11 @@
     },
     {
      "date": "2026-12-14",
-     "count": 22
+     "count": 13
     },
     {
      "date": "2026-12-15",
-     "count": 19
+     "count": 21
     },
     {
      "date": "2026-12-16",
@@ -490,7 +486,7 @@
     },
     {
      "date": "2026-12-17",
-     "count": 25
+     "count": 24
     },
     {
      "date": "2026-12-18",
@@ -498,27 +494,27 @@
     },
     {
      "date": "2026-12-19",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2026-12-20",
-     "count": 3
+     "count": 6
     },
     {
      "date": "2026-12-21",
-     "count": 4
+     "count": 16
     },
     {
      "date": "2026-12-22",
-     "count": 28
+     "count": 30
     },
     {
      "date": "2026-12-23",
-     "count": 24
+     "count": 22
     },
     {
      "date": "2026-12-24",
-     "count": 24
+     "count": 25
     },
     {
      "date": "2026-12-25",
@@ -526,10 +522,32 @@
     },
     {
      "date": "2026-12-26",
-     "count": 11
+     "count": 14
+    },
+    {
+     "date": "2026-12-27",
+     "count": 0
     }
    ],
    "articles": [
+    {
+     "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXZXb0tvMEtxNjZCRUw1azA5Smx0UmNTUVdIOXhGdVJtUUhqUkpkWGh0bzBNeVY1cDdwR0ljeVFUUUJCZjBlb3VPdzV2UDRJNDRGTTVadGJLRk5ReXF3Y2pGajZjRmJmemgzWmtGczUzaXhsWUh3eDkxWGtCMV8tc2tNSE9Pa3NmazFz?oc=5",
+     "domain": "gCaptain",
+     "date": "2026-12-26T22:27:35Z"
+    },
+    {
+     "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+     "domain": "Nikkei Asia",
+     "date": "2026-12-26T21:26:00Z"
+    },
+    {
+     "title": "What happens if Iran closes the Strait of Hormuz?",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMDZFaUlmZ2YzWVJwSmtIOHBOOWJWdUNNc0cyblVFZ3VjTUNsbU1uUDctWVB4VmFnb3d0dFJjMjAyS0xxTUlYWC01dTc5b1JFOGtIaUhSalE1WTBzQVlqS1h2cm15c1FhNko1eGtyS2hheXkxQWpvOQ?oc=5",
+     "domain": "Latest news from Azerbaijan",
+     "date": "2026-12-26T20:04:27Z"
+    },
     {
      "title": "Iran reports more tanker fires after mine strikes in Strait of Hormuz",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlowcmhsQm9oN1pnMDlzRVp3NTNoejZSM1ZENTUxZVdDUjBmbFQxeEl2WnhqMmN4ZkNfUVlpRDJZaGFscURXZjNkSmVWcm9wckpUZ1ZkNEVSZGxHbzZXYjQ4c005WXBaQ0gtcE5FN0Joc21HbVQ1SDJRU1FZNnhmeHY4THY2UXdsTjRISzhMRGdNRU93VEMwR0Q0MFR1aUZaMnRNag?oc=5",
@@ -541,28 +559,10 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdUJHVnFWUzN5c2U1ZGhoTkhQa2JSUE0wMXFMUmQwTGNMMFNWdlFzemRxSjlOeWpGQmM4cHRsVzFTc3B4WFNoM0dnNVMyMEE2VDRDN05xam9NOFNlNmFVbldEMW94NlpxUUljVFNsYWtnVjN4ZEw0cEZsMDMyUk1Qd1JjbEpnOUFGVTEwWk5GZW9RelBtdzZDc3VQbVpLQTlMUnk0UFgwRzA2WXlsLTU1a0VvVmZDSUpiS3Q0?oc=5",
      "domain": "Wolters Kluwer",
      "date": "2026-12-26T17:17:15Z"
-    },
-    {
-     "title": "Two Oil Tankers Explode in Western Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rR0tNcHo3V3loOWYzMGEwa0Q0UlFTaUhVczdQVWE3U1pmLXFCRHA4a1d0QnpHVWFFZVVvY21HTGxzX3ktX2c4UkczTlo3cWdMQXp0cFJqeGc3eWF0Q2EzV0xBQjd5RVo0UlRXbkRSbFBUSExUblZJWXUwYw?oc=5",
-     "domain": "WANA News Agency",
-     "date": "2026-12-26T12:15:21Z"
-    },
-    {
-     "title": "Iranian navy: oil tanker hits mine near Strait of Hormuz | Middle East News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzA2NTNCUEo5elVURjZuOVN4czVBbGVvYkJZbzhMZ0ZVSFprb3RrSDRpcFNXU0twMkJCVldxRXJJYVNjdTladU9xdGl3aGJQdUVBNDQwVXl0bjdqaU5NbHZmTmVLM1g2dU94WHI2ZjhvXzVCZjJLQU14eHFZVWNSaWRydzBIOXBvbHc0ODYwMlZMVTZmdUw1UTlB?oc=5",
-     "domain": "Yeni Safak English",
-     "date": "2026-12-26T11:31:00Z"
-    },
-    {
-     "title": "Iran says third tanker on fire after mine strike east of Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSjVHV0tzY1FGNjFyblNKcC1qQ1VlSXlucm5JR1NjNEtZRjl1LS1NSTRFZmMzQU9aNGtjN1ZCTC11eTRPak9KeEViNnFQZEdhdTd5YW02emdqZ1ZCS2tpYzBJNUdXVFphYjRTZTBOdGg1TENDRnBMT3U2Y2N5RTRvSWJLSFlyc2pCNVQ1SWZCV1JNNHNBSl9jU1dfMWdRZlJYakE?oc=5",
-     "domain": "PrimeXBT",
-     "date": "2026-12-26T11:02:10Z"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:49:33Z"
+   "fetched": "2026-12-27T05:45:04Z"
   },
   "us_export": {
    "label": "U.S. chip export controls",
@@ -571,37 +571,33 @@
    "level": 0,
    "levelName": "Low",
    "last7": 97,
-   "baseline7": 98.2,
-   "ratio": 0.99,
+   "baseline7": 95.5,
+   "ratio": 1.02,
    "capped": true,
    "daily": [
-    {
-     "date": "2026-11-22",
-     "count": 0
-    },
     {
      "date": "2026-11-23",
      "count": 1
     },
     {
      "date": "2026-11-24",
-     "count": 5
+     "count": 0
     },
     {
      "date": "2026-11-25",
-     "count": 22
+     "count": 1
     },
     {
      "date": "2026-11-26",
-     "count": 29
+     "count": 8
     },
     {
      "date": "2026-11-27",
-     "count": 21
+     "count": 23
     },
     {
      "date": "2026-11-28",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-11-29",
@@ -609,7 +605,7 @@
     },
     {
      "date": "2026-11-30",
-     "count": 2
+     "count": 42
     },
     {
      "date": "2026-12-01",
@@ -617,11 +613,11 @@
     },
     {
      "date": "2026-12-02",
-     "count": 14
+     "count": 2
     },
     {
      "date": "2026-12-03",
-     "count": 42
+     "count": 39
     },
     {
      "date": "2026-12-04",
@@ -629,15 +625,15 @@
     },
     {
      "date": "2026-12-05",
-     "count": 9
+     "count": 8
     },
     {
      "date": "2026-12-06",
-     "count": 10
+     "count": 8
     },
     {
      "date": "2026-12-07",
-     "count": 3
+     "count": 18
     },
     {
      "date": "2026-12-08",
@@ -645,67 +641,67 @@
     },
     {
      "date": "2026-12-09",
-     "count": 17
-    },
-    {
-     "date": "2026-12-10",
-     "count": 38
-    },
-    {
-     "date": "2026-12-11",
-     "count": 20
-    },
-    {
-     "date": "2026-12-12",
-     "count": 7
-    },
-    {
-     "date": "2026-12-13",
-     "count": 11
-    },
-    {
-     "date": "2026-12-14",
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "count": 11
-    },
-    {
-     "date": "2026-12-16",
-     "count": 7
-    },
-    {
-     "date": "2026-12-17",
-     "count": 33
-    },
-    {
-     "date": "2026-12-18",
-     "count": 29
-    },
-    {
-     "date": "2026-12-19",
-     "count": 8
-    },
-    {
-     "date": "2026-12-20",
      "count": 10
     },
     {
+     "date": "2026-12-10",
+     "count": 32
+    },
+    {
+     "date": "2026-12-11",
+     "count": 22
+    },
+    {
+     "date": "2026-12-12",
+     "count": 6
+    },
+    {
+     "date": "2026-12-13",
+     "count": 8
+    },
+    {
+     "date": "2026-12-14",
+     "count": 15
+    },
+    {
+     "date": "2026-12-15",
+     "count": 6
+    },
+    {
+     "date": "2026-12-16",
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "count": 18
+    },
+    {
+     "date": "2026-12-18",
+     "count": 8
+    },
+    {
+     "date": "2026-12-19",
+     "count": 4
+    },
+    {
+     "date": "2026-12-20",
+     "count": 29
+    },
+    {
      "date": "2026-12-21",
-     "count": 23
+     "count": 46
     },
     {
      "date": "2026-12-22",
-     "count": 27
+     "count": 25
     },
     {
      "date": "2026-12-23",
-     "count": 13
+     "count": 17
     },
     {
      "date": "2026-12-24",
-     "count": 16
+     "count": 20
     },
     {
      "date": "2026-12-25",
@@ -714,6 +710,10 @@
     {
      "date": "2026-12-26",
      "count": 2
+    },
+    {
+     "date": "2026-12-27",
+     "count": 0
     }
    ],
    "articles": [
@@ -749,7 +749,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:49:45Z"
+   "fetched": "2026-12-27T05:45:16Z"
   },
   "china_minerals": {
    "label": "China minerals export curbs",
@@ -757,18 +757,14 @@
    "source": "Google News (fallback)",
    "level": 2,
    "levelName": "Elevated",
-   "last7": 91,
-   "baseline7": 42.5,
-   "ratio": 2.14,
+   "last7": 92,
+   "baseline7": 39.5,
+   "ratio": 2.33,
    "capped": true,
    "daily": [
     {
-     "date": "2026-11-22",
-     "count": 5
-    },
-    {
      "date": "2026-11-23",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-11-24",
@@ -792,15 +788,15 @@
     },
     {
      "date": "2026-11-29",
-     "count": 2
+     "count": 0
     },
     {
      "date": "2026-11-30",
-     "count": 13
+     "count": 11
     },
     {
      "date": "2026-12-01",
-     "count": 12
+     "count": 13
     },
     {
      "date": "2026-12-02",
@@ -808,11 +804,11 @@
     },
     {
      "date": "2026-12-03",
-     "count": 6
+     "count": 5
     },
     {
      "date": "2026-12-04",
-     "count": 7
+     "count": 5
     },
     {
      "date": "2026-12-05",
@@ -824,7 +820,7 @@
     },
     {
      "date": "2026-12-07",
-     "count": 4
+     "count": 6
     },
     {
      "date": "2026-12-08",
@@ -836,23 +832,23 @@
     },
     {
      "date": "2026-12-10",
-     "count": 6
-    },
-    {
-     "date": "2026-12-11",
      "count": 5
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-11",
      "count": 3
     },
     {
+     "date": "2026-12-12",
+     "count": 2
+    },
+    {
      "date": "2026-12-13",
-     "count": 7
+     "count": 2
     },
     {
      "date": "2026-12-14",
-     "count": 15
+     "count": 12
     },
     {
      "date": "2026-12-15",
@@ -868,7 +864,7 @@
     },
     {
      "date": "2026-12-18",
-     "count": 4
+     "count": 3
     },
     {
      "date": "2026-12-19",
@@ -876,23 +872,23 @@
     },
     {
      "date": "2026-12-20",
-     "count": 3
+     "count": 8
     },
     {
      "date": "2026-12-21",
-     "count": 1
+     "count": 5
     },
     {
      "date": "2026-12-22",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-23",
-     "count": 46
+     "count": 47
     },
     {
      "date": "2026-12-24",
-     "count": 28
+     "count": 29
     },
     {
      "date": "2026-12-25",
@@ -900,6 +896,10 @@
     },
     {
      "date": "2026-12-26",
+     "count": 0
+    },
+    {
+     "date": "2026-12-27",
      "count": 0
     }
    ],
@@ -936,7 +936,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:49:57Z"
+   "fetched": "2026-12-27T05:45:28Z"
   },
   "helium": {
    "label": "Helium supply",
@@ -945,17 +945,13 @@
    "level": 0,
    "levelName": "Low",
    "last7": 10,
-   "baseline7": 16.8,
-   "ratio": 0.6,
+   "baseline7": 17.0,
+   "ratio": 0.59,
    "capped": false,
    "daily": [
     {
-     "date": "2026-11-22",
-     "count": 1
-    },
-    {
      "date": "2026-11-23",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-11-24",
@@ -1027,7 +1023,7 @@
     },
     {
      "date": "2026-12-11",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-12",
@@ -1047,7 +1043,7 @@
     },
     {
      "date": "2026-12-16",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-17",
@@ -1075,7 +1071,7 @@
     },
     {
      "date": "2026-12-23",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-24",
@@ -1087,6 +1083,10 @@
     },
     {
      "date": "2026-12-26",
+     "count": 0
+    },
+    {
+     "date": "2026-12-27",
      "count": 0
     }
    ],
@@ -1104,6 +1104,12 @@
      "date": "2026-12-23T23:20:00Z"
     },
     {
+     "title": "Manitoba backs natural hydrogen and helium exploration with Snowfox Discovery",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUZ5ck1yekVJMDdadGdIQlB1TDl4aVF3b24tYWlzRXBOaXFCR2FFSmEta2RmYkdTY3pjUWphZ2NfN2hsYV90SFNZWVU0Uk8zb1l1Nl9EcXE3eWdYSXcwc01XTTlMOW8ydEh1dWFlYXZ3TmNBM1hzR1lEbVZoeXhhdnl1QmpOb2tsbVU2NnV3Z2tTSzA4aWgwSEtyUzlRWHl2SmNyY1kwLVFUVjNPYnpGdE5Cd3EwSGxNZURJ?oc=5",
+     "domain": "Hydrogen Fuel News",
+     "date": "2026-12-23T08:00:00Z"
+    },
+    {
      "title": "CHARBONE ships its first UHP helium cargo to Europe, with Germany as priority market",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdTNremdxbGZUZkp4R3Fpc0tIUk9HT2o3UkQ2NHlTRHpGZTBrRkt0Zmc5LW5jWDB0RkstQmY3VmcxRngzMGVZWjZ5SU5oSGN4RzljSEV4WW52aEU4OWpRRHBueWRqTTBncjVidUpiNWF3cVNfNHhhS1d1aEQ1ZWp5S2F1anhwTFM3V2xMS0prSm1QcGtaWGptR0RieGNSR05yS0RrZmJVdkZWTkloRFE?oc=5",
      "domain": "energynews.pro",
@@ -1114,16 +1120,10 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXFqdGxkTUVDem0yTEFmLWNKVkpQVnJUYTRFdzRYRkxiVnQ4VFRFSlVGT1g4VUhnNkR5T3QxRmdvZTVYWGpuc1A2Z2I2bEcwOGwwbWlVcTJldThsSXZOSXZLZWk2Tlo4OHlUQVZfWUJocHV0YVg2SVczVy1LalpIMktHODJNN0dGWHdMTHNMSGY3UktZUkZvTHJwdXdDVTVPUmM5MmNyUHRrNGpBczVZ?oc=5",
      "domain": "gasworld",
      "date": "2026-12-22T11:41:43Z"
-    },
-    {
-     "title": "Charbone completes first European UHP helium shipment",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkNkc1psT0k1UEs3cU5kNDBzQzEySUtRdGxsSFBBRGVyVTJwNEZDMmJCYlN4dk1qVWVNXzhmZm1aYjFSeEpJbzI4QUgyME1CaDB2RnR0TzQ4VUY5VnpmVEdodVBsamtaczM3LXkxVUIzNWlORVV6WW81REFPdm5BcjZtaG5IeW5NM3Mya3BzUlVyYVJadVRKVlROdTNzX29lTXdz?oc=5",
-     "domain": "gasworld",
-     "date": "2026-12-22T08:39:01Z"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:50:09Z"
+   "fetched": "2026-12-27T05:45:39Z"
   },
   "taiwan_quake": {
    "label": "Taiwan earthquakes and power",
@@ -1132,14 +1132,10 @@
    "level": 0,
    "levelName": "Low",
    "last7": 0,
-   "baseline7": 3.0,
+   "baseline7": 2.2,
    "ratio": 0.0,
    "capped": false,
    "daily": [
-    {
-     "date": "2026-11-22",
-     "count": 0
-    },
     {
      "date": "2026-11-23",
      "count": 0
@@ -1198,7 +1194,7 @@
     },
     {
      "date": "2026-12-07",
-     "count": 1
+     "count": 0
     },
     {
      "date": "2026-12-08",
@@ -1226,7 +1222,7 @@
     },
     {
      "date": "2026-12-14",
-     "count": 1
+     "count": 0
     },
     {
      "date": "2026-12-15",
@@ -1242,7 +1238,7 @@
     },
     {
      "date": "2026-12-18",
-     "count": 1
+     "count": 0
     },
     {
      "date": "2026-12-19",
@@ -1275,11 +1271,15 @@
     {
      "date": "2026-12-26",
      "count": 0
+    },
+    {
+     "date": "2026-12-27",
+     "count": 0
     }
    ],
    "articles": [],
    "status": "ok",
-   "fetched": "2026-12-26T21:50:20Z"
+   "fetched": "2026-12-27T05:45:50Z"
   }
  },
  "series": {
@@ -1396,7 +1396,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:47:57Z"
+   "fetched": "2026-12-27T05:42:25Z"
   },
   "henry_hub": {
    "label": "Natural gas, Henry Hub spot",
@@ -1895,7 +1895,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:47:58Z"
+   "fetched": "2026-12-27T05:42:25Z"
   },
   "brent": {
    "label": "Brent crude oil spot",
@@ -2394,7 +2394,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-26T21:47:58Z"
+   "fetched": "2026-12-27T05:42:25Z"
   }
  },
  "deadlines": [
