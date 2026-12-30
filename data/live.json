@@ -1,6 +1,6 @@
 {
  "mode": "live",
- "updated": "2026-12-30T06:23:35Z",
+ "updated": "2026-12-30T19:31:26Z",
  "method": "Topic levels compare the last 7 days of matching news articles (GDELT, or Google News headlines when GDELT is unavailable) with the average week of the 4 weeks before. Price levels compare the latest value with its 90-day average (energy) or 12 months earlier (industrial gas).",
  "topics": {
   "taiwan_strait": {
@@ -9,9 +9,9 @@
    "source": "Google News (fallback)",
    "level": 2,
    "levelName": "Elevated",
-   "last7": 17,
-   "baseline7": 9.8,
-   "ratio": 1.74,
+   "last7": 23,
+   "baseline7": 11.5,
+   "ratio": 2.0,
    "capped": false,
    "daily": [
     {
@@ -32,11 +32,11 @@
     },
     {
      "date": "2026-11-30",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-01",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-02",
@@ -48,7 +48,7 @@
     },
     {
      "date": "2026-12-04",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-05",
@@ -60,7 +60,7 @@
     },
     {
      "date": "2026-12-07",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-08",
@@ -72,7 +72,7 @@
     },
     {
      "date": "2026-12-10",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-11",
@@ -92,7 +92,7 @@
     },
     {
      "date": "2026-12-15",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-16",
@@ -100,7 +100,7 @@
     },
     {
      "date": "2026-12-17",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-18",
@@ -128,7 +128,7 @@
     },
     {
      "date": "2026-12-24",
-     "count": 5
+     "count": 6
     },
     {
      "date": "2026-12-25",
@@ -136,11 +136,11 @@
     },
     {
      "date": "2026-12-26",
-     "count": 3
+     "count": 5
     },
     {
      "date": "2026-12-27",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-28",
@@ -152,10 +152,22 @@
     },
     {
      "date": "2026-12-30",
-     "count": 0
+     "count": 2
     }
    ],
    "articles": [
+    {
+     "title": "Suspected 1-Tonne Chinese Underwater Drone Washes Ashore In Taiwan",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanMxZUpabVFPVWRkQVdPMUowVjMwUFdKMHNDdUthbGdra0kybEtXYzgzLV91N0pMUHlPZHU3ZmEwd0xNc3RTR3lydXQwYXVtVEhsSmdNY29jSm1zbzRJRnFYbGhGdjEyMHR1MkNoMTFEVVJNYlNQcjBWSXIwUWtuQjdJTW51VFJqdUhqZFdWaw?oc=5",
+     "domain": "Marine Insight",
+     "date": "2026-12-30T12:10:41Z"
+    },
+    {
+     "title": "US Military Power Report: PLA Incursions into Taiwan Air Defense Zone Up 22% in 2025, Simulated Port Blockade",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84a3hZWDJTY3R4MURRYUQwM1IzbWRZbzVRV2xSYVpjNmtoNFFSc19haGtiaHdmOHJvZGEwS1pFRnBuR2E1VVVXOTZ6SlB6LWlGQ0xIRzdpRjdzY1FBMElCakpSZ2lLQXNvcUxiMWgwNXZ4V09ybnVWQW04Zw?oc=5",
+     "domain": "VOCO News",
+     "date": "2026-12-30T01:56:32Z"
+    },
     {
      "title": "Four Chinese Coast Guard Vessels Enter Restricted Waters Around Kinmen, Fourth Incursion This Month",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IMzVKTDZPWk5qRXN5YTZpS1JONFNCbWhlYS1PR1B6ZWpUZWFRRU8wUnktYTNDTnhzV21HTmZFTjNZRzh5RVI5b1dUUGh5OFUxalZjWnh3Z1hZeFhGd0tLTGZ2UkpKNHRTX29RUmI3TXJsbkhBSGlkUUFCSQ?oc=5",
@@ -163,32 +175,20 @@
      "date": "2026-12-29T12:08:55Z"
     },
     {
+     "title": "[Big read] Seas, power and networks: Taiwan’s next crisis may not begin with missiles",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnVPNmlQMjBYZHdCbWNiNllJcGNnM0tUdUNPWk9PcUpvNEZVR1dlMGxYVDNVbkZaX3JkSDRCMFNVZ0VRWFVTSzV6STJzNXE2NzhkQ2c1ckx5anRTM0hJeVFNaXFBOFVNY1JWaDdVcmgzd1VQSVBkM2JKRU1xdlplX01QazZDb1ZEZHBvaU5GVTRVWUs1SEhQSWZSam1ScGdyZUxZdWlRRXFmc2toZU1F?oc=5",
+     "domain": "ThinkChina",
+     "date": "2026-12-29T08:51:16Z"
+    },
+    {
      "title": "Taiwan coast guard plans to deploy more less-lethal weapons to counter mainland Chinese maritime militia vessels",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQclNWMzVIYm10eGhZWFlDb0lCYWRjM19zTmdjWHRTUGtQTFBoYW1PMXJhLXZMbm9mM1ZBaE5qbVN5VWhPSnhmVmR5TF8tR2ZBLU0yZFBhVEpWS3VPQ0t6UFpqb2ZaeXY3VVJVZzhDQnEtLWMzOHI5a3pZS1BHRE44U0JfWTc0X3hGS0dZYTk5X3FzM19KRkhwbnJIaktjZ0E3cVJuQTBjSkRBMF94czNDcmkzWWlnbHM4ekxTXzU5OFVCODhMNVlRSXNLTEdkandlV2swag?oc=5",
      "domain": "联合早报",
      "date": "2026-12-29T06:30:06Z"
-    },
-    {
-     "title": "Underwater Vehicle Marked With China's 'Tianhe Defense' Found on Penghu Shore",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VSEd1b3U5cVpNWG9FbzZNcVh5aHQ5SGM3bDZnbW5BOWdidWZYM0VIY29xRjc3MGduTmpYM1VuOUdFdmtHVW5XTktaTHZrdGM4THlRaFVQRUhsWTdEb1BSV2VTTHJRRTBvNTMyenNwYUZLbzdrSGgwdEdwVQ?oc=5",
-     "domain": "VOCO News",
-     "date": "2026-12-29T05:28:51Z"
-    },
-    {
-     "title": "China drills Taiwan strikes",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iMDYzenFyQkhvVnJ5WE5JMi1UaHJMdlUyOG1sSnBtTDNTZkVLVjROLWFKMGNVQTRRVm1VcHZUSlpWWm5BQlJ4OTdpcXRwLUxKcnRkUHdFT0lfaDF0VjZhTzdtSFVzRUdKZ204?oc=5",
-     "domain": "Manila Standard",
-     "date": "2026-12-28T09:20:02Z"
-    },
-    {
-     "title": "US State Department Opposes China's Law Enforcement East of Taiwan, Accuses Beijing of Deliberate Coercion",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xYjFFdEdTV1FyUlBubk9pdThIc01DX2Rwa2ZlNUdNeENIS2tKOHhEWjRuTEZjRmlyaEhBbUdBbWlLa0JwRlZ5X0Rlck1iZFFHTEtNSmJTVUl6NC1yVUE4anBabzduZkNxRTZFRDI4cXdoZVpJd3N3LVd6bw?oc=5",
-     "domain": "VOCO News",
-     "date": "2026-12-28T05:18:38Z"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:22:23Z"
+   "fetched": "2026-12-30T19:30:53Z"
   },
   "shipping_lanes": {
    "label": "South China Sea and Malacca shipping",
@@ -196,22 +196,22 @@
    "source": "Google News (fallback)",
    "level": 0,
    "levelName": "Low",
-   "last7": 29,
-   "baseline7": 32.2,
-   "ratio": 0.9,
+   "last7": 37,
+   "baseline7": 35.0,
+   "ratio": 1.06,
    "capped": false,
    "daily": [
     {
      "date": "2026-11-26",
-     "count": 8
+     "count": 10
     },
     {
      "date": "2026-11-27",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-11-28",
-     "count": 0
+     "count": 1
     },
     {
      "date": "2026-11-29",
@@ -223,15 +223,15 @@
     },
     {
      "date": "2026-12-01",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-02",
-     "count": 4
+     "count": 3
     },
     {
      "date": "2026-12-03",
-     "count": 5
+     "count": 4
     },
     {
      "date": "2026-12-04",
@@ -239,7 +239,7 @@
     },
     {
      "date": "2026-12-05",
-     "count": 7
+     "count": 8
     },
     {
      "date": "2026-12-06",
@@ -259,11 +259,11 @@
     },
     {
      "date": "2026-12-10",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-11",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-12",
@@ -275,15 +275,15 @@
     },
     {
      "date": "2026-12-14",
-     "count": 3
+     "count": 5
     },
     {
      "date": "2026-12-15",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-16",
-     "count": 3
+     "count": 5
     },
     {
      "date": "2026-12-17",
@@ -291,7 +291,7 @@
     },
     {
      "date": "2026-12-18",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-19",
@@ -299,7 +299,7 @@
     },
     {
      "date": "2026-12-20",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-21",
@@ -335,47 +335,47 @@
     },
     {
      "date": "2026-12-29",
-     "count": 9
+     "count": 8
     },
     {
      "date": "2026-12-30",
-     "count": 3
+     "count": 12
     }
    ],
    "articles": [
     {
-     "title": "China’s new Antelope Reef runway is taking shape right off Vietnam",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbXF1ZHc0ZHhwWE1LYWFNY0JnS2ZsT3VCUG41Q21QenVZMW1JOExQMGRsVW5OZ2Z2YUZuUm1SOTJMOTYzZlZJbG5qZzRHUF9kRnJQZUR0c0RqazVqVlZyTUU5WDItZGxrRjdKaW5sLUo4M241U1E?oc=5",
-     "domain": "Il Politico Web",
-     "date": "2026-12-30T06:00:05Z"
+     "title": "China conducts naval, air patrols near Scarborough",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xeWpCeFpoN01xdUZWQVBGT3YyX0hlVDNiXzlJMGdsczFxTkt6S3NkRXE4TUdjYlNIRTYyMktLd0xqVExxUTNVNkJoQlVMNFhubEpMbTJQSTRtS3FuaUpWYzBZcmZwdkdnZlBRbk5QTE96bVZyOGJRbA?oc=5",
+     "domain": "Taipei Times",
+     "date": "2026-12-30T16:00:00Z"
     },
     {
-     "title": "Malaysian ports pour billions into capacity expansion to secure future growth",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2V2Zm1uQjU0bDlzYklXcUpSdW1KOHFwVFR2a0NhM0w1NU1Cc3NVOTh0UlE0VTBGYWwxTkh2WHY1M0dmcVlKamRoZnh0bTNrVzZ2ZDJqRmNwVUdPWU5BamxVZTRuand5R2RTRlM2VjJ6Z0xVY3dobUJJeGtvQUxUNkxtMlVMN2xuZzk5QzBOLTg0WVZPNnNPa21pMlNwQ2l0dVVUY3BqdmVZdWticHpnTVBVTVpGSGtQTzFQNWVfLUJyaXp2Smc?oc=5",
-     "domain": "KLSE Screener",
-     "date": "2026-12-30T02:27:45Z"
+     "title": "China holds naval, air patrols around disputed Scarborough Shoal \n\nSouthern Theater Command says China conducted naval and air patrols around Scarborough Shoal in the South China Sea on Wednesday, December 30. \n\nFull story: https://www.rappler.com/world/asia-pacific/china-naval-air-patrols-disputed-scarborough-shoal/",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeFBfbFViZnctVWphbzktODhpVmdaMm55cWVtN241S2JGN242eUZUZTk1amFyd1FJQUhGbFFCU214YklZV2s4SlZlSjY1dUw5eXpGcGtkcE5zMzZsUzZVVTFqUjFza3BoeXp0Vk40NktSYjVoRllUbjYtWWd3ZzlweWZUUldjcGJGaTY2SGZQWFRRcXBzMkhPYU5WZUlNR3dMUUxaMjlOd0JLNDF3ZnBJZmJYOG8xQ3VoVVZRYkF5dUNhSHVKYWZzbzhUdG5iSDlYcG5hdlN0QnZJYmRM?oc=5",
+     "domain": "Facebook",
+     "date": "2026-12-30T15:32:10Z"
     },
     {
-     "title": "How phantom fleets threaten Malaysia’s security",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNS1wVkxDaHRiNTFIMUJtSnY0czdvNjFSR3Q1bzhuZklBWWdHQnZ1VTJmNTBHa1B5b1pudEJpV016bnYzMTh4UmhqLVZVbHV2YkJtV010Sk9iUTcwazdweUhQVlZmUGZrblNhLXZNNjZLaGh4cVlEY0FKTUFwUzU5Uy15Uk5JYkZjbGUzZkdVT3hQaWVvTjNMT0c4RQ?oc=5",
-     "domain": "The Vibes",
-     "date": "2026-12-30T00:04:00Z"
+     "title": "Japan leverages Philippines' tensions to counter China and justify own coast guard expansion: experts",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GRWVWZ0t6LWh6Zm8tdGJhbFRVUjZHUkNyRGZRQ0RBRzhOZzFOVHBiNlVVcHlnN1ZzemlVOERsU1NQTm9DNHVwX2R1aWRMX3BLMXNocnp6Q2hmLW9qVVdfSW9R?oc=5",
+     "domain": "Global Times",
+     "date": "2026-12-30T15:16:00Z"
     },
     {
-     "title": "Report: Manila's 'reckless maneuvers' fueling tensions in South China Sea",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzI2VnM5Q05HT0pzYllaYlQyUExCVW9EWGFTQkpFS3MwdHp6cGoycENhWUJCd0RHM0FRNUhHYW9aWUNLZWRZTnRhdGF5OEQ1UmMzNWR6a1BNRVVTOFJWbmd0LUFScVM3OUN0WkUyLWJmS05NampjbzdwMnV5VUlua1VR?oc=5",
+     "title": "Patrols reinforce nation's South China Sea maritime rights",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmRvTmN3aWtNZk90TXRFVE84R2FnRVBRQWZHMFRScHZ1RGRzcGx4TFNLMWFZVzFjTjJva29ubkZ1Qll0SXZFM1dPdmFmQlh1ZTVGMDhBOTFIQWhJd0ZwWkpQZF83ZUdCVHg0ejZfbmtEM1hZdURWZ0VSTThHeGI4bU9R?oc=5",
      "domain": "China Daily Global Edition",
-     "date": "2026-12-29T23:20:54Z"
+     "date": "2026-12-30T14:18:30Z"
     },
     {
-     "title": "The South China Sea cauldron threatens to boil over",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGdsZFJIbTJmMlI1ME5nWHktRkFvVEhOak53LWV4QUFBaUctSGdhUExoQjF2UjNBWks4TWh4QkZjdGJuZE5KRFNHNnRaMWJZcnB2NjZDLU85Sm1hQTdiX1F1ZFA3WjlGMmxXTU9hbXhlbUhsNjlSbkhGbVAwSlVOTm1MRXNDOVQ2TlJyNjc4V21tcnIyU3JOVEVLVmxXR1Y1?oc=5",
-     "domain": "Defense News",
-     "date": "2026-12-29T14:08:08Z"
+     "title": "Keeping the South China Sea Code anchored in UNCLOS",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTHFKUG5hSnZEd0hobEJ3SFFOUTJxbUxxS012OUktb0tFVThrbDlreDF1WTVyakdOeldWZUdKV2I3MjRicHZCY3dESVpnVDcyR3BJXzh6aUlaUXJWVXlvVDd3b2pDdkJHOEs5R3hDTnFTWm9NdDZWTmhwX0Y2TVZuYzlqUTVwa1BHeDBOSEtRVS1VQ20zTHJfQdIBmAFBVV95cUxOTHFKUG5hSnZEd0hobEJ3SFFOUTJxbUxxS012OUktb0tFVThrbDlreDF1WTVyakdOeldWZUdKV2I3MjRicHZCY3dESVpnVDcyR3BJXzh6aUlaUXJWVXlvVDd3b2pDdkJHOEs5R3hDTnFTWm9NdDZWTmhwX0Y2TVZuYzlqUTVwa1BHeDBOSEtRVS1VQ20zTHJfQQ?oc=5",
+     "domain": "ANTARA News",
+     "date": "2026-12-30T13:09:03Z"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:22:35Z"
+   "fetched": "2026-12-30T19:31:05Z"
   },
   "hormuz_lng": {
    "label": "Hormuz and LNG supply",
@@ -383,9 +383,9 @@
    "source": "Google News (fallback)",
    "level": 0,
    "levelName": "Low",
-   "last7": 97,
-   "baseline7": 96.0,
-   "ratio": 1.01,
+   "last7": 99,
+   "baseline7": 96.2,
+   "ratio": 1.03,
    "capped": true,
    "daily": [
     {
@@ -402,19 +402,19 @@
     },
     {
      "date": "2026-11-29",
-     "count": 8
+     "count": 9
     },
     {
      "date": "2026-11-30",
-     "count": 13
+     "count": 12
     },
     {
      "date": "2026-12-01",
-     "count": 16
+     "count": 15
     },
     {
      "date": "2026-12-02",
-     "count": 41
+     "count": 42
     },
     {
      "date": "2026-12-03",
@@ -430,7 +430,7 @@
     },
     {
      "date": "2026-12-06",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-07",
@@ -438,7 +438,7 @@
     },
     {
      "date": "2026-12-08",
-     "count": 45
+     "count": 46
     },
     {
      "date": "2026-12-09",
@@ -458,35 +458,35 @@
     },
     {
      "date": "2026-12-13",
-     "count": 14
+     "count": 12
     },
     {
      "date": "2026-12-14",
-     "count": 30
+     "count": 34
     },
     {
      "date": "2026-12-15",
-     "count": 26
+     "count": 28
     },
     {
      "date": "2026-12-16",
-     "count": 13
+     "count": 11
     },
     {
      "date": "2026-12-17",
-     "count": 14
+     "count": 17
     },
     {
      "date": "2026-12-18",
-     "count": 8
+     "count": 7
     },
     {
      "date": "2026-12-19",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-20",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-21",
@@ -494,11 +494,11 @@
     },
     {
      "date": "2026-12-22",
-     "count": 31
+     "count": 29
     },
     {
      "date": "2026-12-23",
-     "count": 29
+     "count": 26
     },
     {
      "date": "2026-12-24",
@@ -506,19 +506,19 @@
     },
     {
      "date": "2026-12-25",
-     "count": 0
+     "count": 1
     },
     {
      "date": "2026-12-26",
-     "count": 6
+     "count": 4
     },
     {
      "date": "2026-12-27",
-     "count": 8
+     "count": 5
     },
     {
      "date": "2026-12-28",
-     "count": 21
+     "count": 15
     },
     {
      "date": "2026-12-29",
@@ -526,43 +526,43 @@
     },
     {
      "date": "2026-12-30",
-     "count": 4
+     "count": 18
     }
    ],
    "articles": [
     {
-     "title": "Three More Tankers Catch Fire East of Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JbUFhLXhXc1NZUnlaem53NmRRRERnMXhNaVlSQlg5dGJkOFZnaUFqb1Y5eFpXUUhsVUNEZUphN2JiOXlBYkoweDZtd2xDdUVIVElTenQ0M2NvYmFXamxiZlJjYzJrOHNyMmN0emdBVzJKSzFqeDJtVFp6ckc5LXc?oc=5",
+     "title": "Shafaq News..IRGC reports fire on oil tanker east of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Zc21FVEdJSmhiV1pIMldyOUROZTFySlRTakxPM2VkM3lQbjNtX1YtT0dpcjN6WW1oZUI2RkZQcWRHbXYyZHNnaXdwd0NVemZGSjFjMXVtOWY2YnVQV0xuaGVzb1RPakhmMW5oZWQ1ZlJMazR3MzhfdmtLVFpyMWc?oc=5",
+     "domain": "شفق نيوز",
+     "date": "2026-12-30T18:39:17Z"
+    },
+    {
+     "title": "Fifth oil tanker burns near Strait of Hormuz: Iranian Navy",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4zaWx2U2gwdmJmOFF0emIxbURuMDMxTkUwaFIyZUxsVW44OFhCVTY0WEQ2Qkc4VDZOZm1z?oc=5",
+     "domain": "Howl.Link",
+     "date": "2026-12-30T18:13:38Z"
+    },
+    {
+     "title": "Oil Tanker Catches Fire East of Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlMDlURzJhSHh1ai0wRlFubFpRMlRsZWxpc1oyOHJjZ2liY0RENTdKY3ZYcHFOZnhFdHd2ZGgtS2dub2h0T1VDdWg3S2dIV253SDZQbnRBd043dW9hREp4dGxkdzhDMVM5SE1MTWdveHFTbS1EaVN3?oc=5",
      "domain": "WANA News Agency",
-     "date": "2026-12-30T06:14:29Z"
+     "date": "2026-12-30T17:34:40Z"
     },
     {
-     "title": "Iran War: Ships Hit Around Strait of Hormuz as U.S. Awaits Answer on Talks",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRm4yWGozX3V2R1NJX0dqZElYLUk5VzQ5WkQ5MVFsaGJnSW9vVjMtV0RzS1RJSkxEMHkzYkhsY1haT01BVHNfWWZOYmVyY2FqQXhkZEJ3VEYzZkpKcjRscVUyNGtXRkNjcVpHWjh5eGVNczBybjhqSDNkbEExZXlkRkM5RXo1Y2RVa1hZVzFucTd4RF9WekM2MjNETUd0WWJkQmxTQUhKSmRiN2paUDMw?oc=5",
-     "domain": "Around Prague",
-     "date": "2026-12-30T05:42:00Z"
+     "title": "Russian LNG tanker heads east through Arctic as EU import ban approaches",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUZ3WjctNkVlbExmNnVPTElzaDlCZXJiSVdUYjJoa2hmZzFxcDN1Q1drZ1JYNTB4ZHpUbERRM1lyU1kwYkhqaVc5MmstelJCMllpZmd4N3dGVzl4ZzE4Q0JmcTZjMXNZX3I5YWJnLXhHUmdCN3NETk9rVXB0NnZrWmpRNTZfRUQyOC1qbzF5bi04b3N3QVRLcjlfZEI?oc=5",
+     "domain": "safety4sea",
+     "date": "2026-12-30T16:47:37Z"
     },
     {
-     "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTg2dUJNdmxUQUgwTjVhVExudHJ2NU9OTXJ4dVRyd1JJcjluN0hOWUtTR2MwSlBVYURuajJZaWxMTXc4MTFwalpEYXlvbTI5RDM5VF9zTFBLWUs5MVJuM2VLYzFGUHRkd1hIeTFfbTA4ZVBqS05XZWRudW9WWmRhUlFqWTVibzFBM2pILUgtS0F4R192VDQ1OHBQQVJPSDdpUEE?oc=5",
-     "domain": "The Kyiv Independent",
-     "date": "2026-12-30T05:00:47Z"
-    },
-    {
-     "title": "Two Oil Tankers Catch Fire in Explosions East and West of Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXlVX2k1QjlpenJpcE5aMU54MUJYNWd3bl9Xcm1tYVRQVkFveTdoZ2tUWlFCNmhMQ3cyeV80OU5sazdyNlQxVkhvSDNpcFhaaGFXWkdVcjVRdkpOTFpOYV9oclQxWTd2cFNLU2FRV01JQV9ReHBCeFp5Q0NHV0x6RGxBT0pUVW52U0UydXRnTVotR2VLbjgxcnpR?oc=5",
-     "domain": "WANA News Agency",
-     "date": "2026-12-30T04:29:29Z"
-    },
-    {
-     "title": "UKMTO says tanker struck by unknown projectile in Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjhiQk91YWtQaF9vcVlIUDFjY2F5czVxUmVibHFobTVrQ2UyZTYwUTUtSmh5dkliSy1kUDVkQkFJeVJScU9OU000N3RNNmNPbnR1Y05uS25UNUJFQTV2RU1oQ1pYMUY3Wk9YSGxYX3VQWFBaTUdEOXhodUVUSGJaMHNOXzMzZFZCX2loUkRzWWRIQ3RPWWZLM0pTN0NXUTE5cUlmeVlBdUIwV0pWY3c?oc=5",
-     "domain": "FXStreet",
-     "date": "2026-12-29T23:48:16Z"
+     "title": "Vehicle Carrier Ablaze After Attack Off UAE Coast",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QVk5TV21yUDE1aWY0S2xpZlBXVjl4NHFpTFphTE8zTHJJVXZrbWgxVjNQVXRscGRIQk1EdEVmajJYRjJrQzNqc0N1WmZGZmRJenN1NVNzMlhBT1g4UWxUZXNHek4yMFBPMENPc2g5aDB6dHRjSk83NlRxTQ?oc=5",
+     "domain": "gCaptain",
+     "date": "2026-12-30T15:41:39Z"
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:22:48Z"
+   "fetched": "2026-12-30T19:31:17Z"
   },
   "us_export": {
    "label": "U.S. chip export controls",
@@ -748,8 +748,9 @@
      "date": "2026-12-29T10:00:00Z"
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-30T06:23:00Z"
+   "status": "error",
+   "fetched": "2026-12-30T06:23:00Z",
+   "error": "GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests"
   },
   "china_minerals": {
    "label": "China minerals export curbs",
@@ -935,8 +936,9 @@
      "date": "2026-12-29T13:15:00Z"
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-30T06:23:13Z"
+   "status": "error",
+   "fetched": "2026-12-30T06:23:13Z",
+   "error": "GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests"
   },
   "helium": {
    "label": "Helium supply",
@@ -1116,8 +1118,9 @@
      "date": "2026-12-27T17:34:21Z"
     }
    ],
-   "status": "ok",
-   "fetched": "2026-12-30T06:23:24Z"
+   "status": "error",
+   "fetched": "2026-12-30T06:23:24Z",
+   "error": "GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests"
   },
   "taiwan_quake": {
    "label": "Taiwan earthquakes and power",
@@ -1272,8 +1275,9 @@
     }
    ],
    "articles": [],
-   "status": "ok",
-   "fetched": "2026-12-30T06:23:35Z"
+   "status": "error",
+   "fetched": "2026-12-30T06:23:35Z",
+   "error": "GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests"
   }
  },
  "series": {
@@ -1390,7 +1394,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:21:05Z"
+   "fetched": "2026-12-30T19:29:35Z"
   },
   "henry_hub": {
    "label": "Natural gas, Henry Hub spot",
@@ -1399,30 +1403,14 @@
    "url": "https://fred.stlouisfed.org/series/DHHNGSP",
    "note": "U.S. benchmark. Asian LNG prices that Taiwan pays are not free to publish, but tend to move with global gas markets.",
    "latest": {
-    "date": "2026-12-22",
-    "value": 2.7
+    "date": "2026-12-29",
+    "value": 2.62
    },
-   "change": -9.2,
+   "change": -11.9,
    "changeLabel": "vs 90-day average",
    "level": 0,
    "levelName": "Low",
    "history": [
-    {
-     "date": "2026-07-06",
-     "value": 3.29
-    },
-    {
-     "date": "2026-07-07",
-     "value": 3.13
-    },
-    {
-     "date": "2026-07-08",
-     "value": 3.13
-    },
-    {
-     "date": "2026-07-09",
-     "value": 3.17
-    },
     {
      "date": "2026-07-10",
      "value": 2.73
@@ -1886,10 +1874,26 @@
     {
      "date": "2026-12-22",
      "value": 2.7
+    },
+    {
+     "date": "2026-12-23",
+     "value": 3.0
+    },
+    {
+     "date": "2026-12-24",
+     "value": 2.99
+    },
+    {
+     "date": "2026-12-28",
+     "value": 2.7
+    },
+    {
+     "date": "2026-12-29",
+     "value": 2.62
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:21:05Z"
+   "fetched": "2026-12-30T19:29:35Z"
   },
   "brent": {
    "label": "Brent crude oil spot",
@@ -1898,26 +1902,14 @@
    "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "note": "Drives jet fuel and air freight costs on every J&J lane.",
    "latest": {
-    "date": "2026-12-22",
-    "value": 93.05
+    "date": "2026-12-29",
+    "value": 88.09
    },
-   "change": -12.4,
+   "change": -17.0,
    "changeLabel": "vs 90-day average",
    "level": 0,
    "levelName": "Low",
    "history": [
-    {
-     "date": "2026-07-07",
-     "value": 71.78
-    },
-    {
-     "date": "2026-07-08",
-     "value": 76.5
-    },
-    {
-     "date": "2026-07-09",
-     "value": 74.46
-    },
     {
      "date": "2026-07-10",
      "value": 74.34
@@ -2385,10 +2377,22 @@
     {
      "date": "2026-12-22",
      "value": 93.05
+    },
+    {
+     "date": "2026-12-23",
+     "value": 90.23
+    },
+    {
+     "date": "2026-12-24",
+     "value": 90.11
+    },
+    {
+     "date": "2026-12-29",
+     "value": 88.09
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-30T06:21:06Z"
+   "fetched": "2026-12-30T19:29:36Z"
   }
  },
  "deadlines": [
@@ -2405,5 +2409,10 @@
    "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
   }
  ],
- "errors": []
+ "errors": [
+  "topic us_export: GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests",
+  "topic china_minerals: GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests",
+  "topic helium: GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests",
+  "topic taiwan_quake: GDELT refused earlier this run; Google News: HTTP 429 Too Many Requests"
+ ]
 }
