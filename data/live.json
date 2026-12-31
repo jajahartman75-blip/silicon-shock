@@ -1,6 +1,6 @@
 {
  "mode": "live",
- "updated": "2026-12-31T14:45:00Z",
+ "updated": "2026-12-31T23:37:29Z",
  "method": "Topic levels compare the last 7 days of matching news articles (GDELT, or Google News headlines when GDELT is unavailable) with the average week of the 4 weeks before. Price levels compare the latest value with its 90-day average (energy) or 12 months earlier (industrial gas). Where a threat is already in force, an analyst floor keeps its topic from scoring below a set level until a stated end date, so a month-long crisis does not read as normal.",
  "topics": {
   "taiwan_strait": {
@@ -187,9 +187,10 @@
      "date": "2026-12-31T06:40:00Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:42:49Z",
-   "computedLevel": 2
+   "computedLevel": 2,
+   "error": "GDELT: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant; Google News: HTTP 503 "
   },
   "shipping_lanes": {
    "label": "South China Sea and Malacca shipping",
@@ -375,9 +376,10 @@
      "date": "2026-12-30T15:32:10Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:43:10Z",
-   "computedLevel": 1
+   "computedLevel": 1,
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   },
   "hormuz_lng": {
    "label": "Hormuz and LNG supply",
@@ -563,9 +565,10 @@
      "date": "2026-12-31T10:48:01Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:43:33Z",
-   "computedLevel": 0
+   "computedLevel": 0,
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   },
   "us_export": {
    "label": "U.S. chip export controls",
@@ -751,7 +754,7 @@
      "date": "2026-12-31T02:12:19Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:43:55Z",
    "computedLevel": 0,
    "floor": {
@@ -759,7 +762,8 @@
     "reason": "The Export Controls Modernization Act takes effect Jan 1, 2027 and China has vowed countermeasures",
     "url": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html",
     "until": "2027-03-31"
-   }
+   },
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   },
   "china_minerals": {
    "label": "China minerals export curbs",
@@ -945,7 +949,7 @@
      "date": "2026-12-31T01:45:52Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:44:17Z",
    "computedLevel": 0,
    "floor": {
@@ -953,7 +957,8 @@
     "reason": "China is weighing wider rare earth curbs in retaliation, and its current suspensions end Jan 10 and Jan 27, 2027",
     "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
     "until": "2027-02-28"
-   }
+   },
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   },
   "helium": {
    "label": "Helium supply",
@@ -1121,9 +1126,10 @@
      "date": "2026-12-31T09:51:28Z"
     }
    ],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:44:38Z",
-   "computedLevel": 0
+   "computedLevel": 0,
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   },
   "taiwan_quake": {
    "label": "Taiwan earthquakes and power",
@@ -1278,9 +1284,10 @@
     }
    ],
    "articles": [],
-   "status": "ok",
+   "status": "error",
    "fetched": "2026-12-31T14:45:00Z",
-   "computedLevel": 0
+   "computedLevel": 0,
+   "error": "GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
   }
  },
  "series": {
@@ -1397,7 +1404,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-31T14:41:01Z"
+   "fetched": "2026-12-31T23:35:43Z"
   },
   "henry_hub": {
    "label": "Natural gas, Henry Hub spot",
@@ -1896,7 +1903,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-31T14:41:02Z"
+   "fetched": "2026-12-31T23:35:43Z"
   },
   "brent": {
    "label": "Brent crude oil spot",
@@ -2395,7 +2402,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2026-12-31T14:41:02Z"
+   "fetched": "2026-12-31T23:35:44Z"
   }
  },
  "deadlines": [
@@ -2419,7 +2426,15 @@
    "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html"
   }
  ],
- "errors": [],
+ "errors": [
+  "topic taiwan_strait: GDELT: HTTP 429 Too Many Requests - Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant; Google News: HTTP 503 Service Unavailable",
+  "topic shipping_lanes: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable",
+  "topic hormuz_lng: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable",
+  "topic us_export: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable",
+  "topic china_minerals: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable",
+  "topic helium: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable",
+  "topic taiwan_quake: GDELT refused earlier this run; Google News: HTTP 503 Service Unavailable"
+ ],
  "watch": [
   {
    "status": "THREAT",
