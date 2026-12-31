@@ -48,25 +48,25 @@ TOPICS = [
         "key": "hormuz_lng",
         "label": "Hormuz and LNG supply",
         "query": '("Strait of Hormuz" OR "Ras Laffan" OR "liquefied natural gas") (closure OR attack OR disruption OR tanker OR shipping) sourcelang:english',
-        "gnews": '("Strait of Hormuz" OR "Ras Laffan" OR LNG) (closure OR attack OR disruption OR tanker)',
+        "gnews": '"Strait of Hormuz" (tanker OR LNG OR shipping) (attack OR attacked OR fire OR seized OR closure OR blocked)',
     },
     {
         "key": "us_export",
         "label": "U.S. chip export controls",
         "query": '("export controls" OR "export ban" OR "Entity List") (chips OR semiconductor OR semiconductors OR Nvidia) China sourcelang:english',
-        "gnews": '"export controls" (chips OR semiconductor OR Nvidia) China',
+        "gnews": '("export controls" OR "chip ban" OR "Export Controls Modernization Act") (chips OR semiconductor OR Nvidia) China',
     },
     {
         "key": "china_minerals",
         "label": "China minerals export curbs",
         "query": '(gallium OR germanium OR "rare earth" OR "rare earths" OR antimony) ("export controls" OR "export control" OR "export ban" OR license OR licence) China sourcelang:english',
-        "gnews": '(gallium OR germanium OR "rare earths" OR antimony) China export',
+        "gnews": '(gallium OR germanium OR "rare earth" OR "rare earths" OR antimony) China ("export controls" OR "export ban" OR "export curbs")',
     },
     {
         "key": "helium",
         "label": "Helium supply",
         "query": 'helium (shortage OR supply OR price OR allocation) (semiconductor OR chips OR chipmakers OR Qatar) sourcelang:english',
-        "gnews": 'helium (shortage OR supply OR price) (semiconductor OR chipmakers OR Qatar)',
+        "gnews": 'helium (shortage OR "supply chain" OR prices) (semiconductor OR chipmakers OR fabs)',
     },
     {
         "key": "taiwan_quake",
@@ -78,6 +78,13 @@ TOPICS = [
 
 # Dated deadlines shown as countdowns on the site (from cited sources).
 DEADLINES = [
+    {
+        "date": "2027-01-01",
+        "label": "U.S. Export Controls Modernization Act takes effect, without the President's signature",
+        "after": "IN FORCE",
+        "source": "Yahoo News, Dec 30, 2026",
+        "url": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html",
+    },
     {
         "date": "2027-01-10",
         "label": "China's suspension of its expanded rare earth export controls ends",
@@ -91,6 +98,55 @@ DEADLINES = [
         "url": "https://www.batongls.com/news/china-dual-use-export-controls-rare-earths.html",
     },
 ]
+
+# Open threats with no fixed date, shown under the deadlines.
+WATCH = [
+    {
+        "status": "THREAT",
+        "label": "China weighs retaliation for the U.S. chip law",
+        "detail": "Reported options include wider rare earth curbs up to a ban and limits on foreign-made chip tools that contain Chinese rare earths",
+        "source": "Seoul Economic Daily, Dec 30, 2026",
+        "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+    },
+]
+
+# Analyst floors: news volume compares this week with the 4 weeks before, so a crisis
+# that has been in the news for a month can score Low. While a floor is active, the
+# topic cannot score below it. Each floor needs a reason, a source and an end date.
+FLOORS = {
+    "us_export": {
+        "level": 2, "until": "2027-03-31",
+        "reason": "The Export Controls Modernization Act takes effect Jan 1, 2027 and China has vowed countermeasures",
+        "url": "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html",
+    },
+    "china_minerals": {
+        "level": 2, "until": "2027-02-28",
+        "reason": "China is weighing wider rare earth curbs in retaliation, and its current suspensions end Jan 10 and Jan 27, 2027",
+        "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
+    },
+    "taiwan_strait": {
+        "level": 1, "until": "2027-01-31",
+        "reason": "China Coast Guard ships entered Kinmen's restricted waters four times in December 2026",
+        "url": "https://news.vocofm.com/en/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/227581/",
+    },
+}
+
+
+def apply_floors(topics):
+    today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    for key, t in topics.items():
+        base = t.get("computedLevel", t.get("level"))
+        if not isinstance(base, int):
+            continue
+        f = FLOORS.get(key)
+        if f and today <= f["until"] and base < f["level"]:
+            t["level"] = f["level"]
+            t["floor"] = {"level": f["level"], "reason": f["reason"], "url": f["url"], "until": f["until"]}
+        else:
+            t["level"] = base
+            t.pop("floor", None)
+        t["computedLevel"] = base
+        t["levelName"] = LEVELS[t["level"]]
 
 
 def log(msg):
@@ -263,7 +319,7 @@ def fetch_topic_gnews(t):
             if w == 0:
                 recent.append(a)
         weeks.append(n)
-        time.sleep(2)
+        time.sleep(4)
     last7 = weeks[0]
     baseline = sum(weeks[1:]) / 4.0
     lvl, ratio = level_from_news(last7, baseline)
@@ -461,6 +517,7 @@ def main():
             except Exception as e:  # noqa: BLE001
                 why = f"{why}; Google News: {e}"
         if result is not None:
+            result["computedLevel"] = result["level"]
             data["topics"][t["key"]] = result
             log(f"ok    topic {t['key']}: {result['levelName']} ({result['source']}, "
                 f"{result['last7']} articles vs {result['baseline7']}/week)")
@@ -472,14 +529,18 @@ def main():
             errors.append(f"topic {t['key']}: {why}")
             log(f"error topic {t['key']}: {why[:300]}")
 
+    apply_floors(data["topics"])
     data["deadlines"] = DEADLINES
+    data["watch"] = WATCH
     data["mode"] = "live"
     data["updated"] = now_iso()
     data["errors"] = errors
     data["method"] = ("Topic levels compare the last 7 days of matching news articles (GDELT, or Google News "
                       "headlines when GDELT is unavailable) with the "
                       "average week of the 4 weeks before. Price levels compare the latest value with its "
-                      "90-day average (energy) or 12 months earlier (industrial gas).")
+                      "90-day average (energy) or 12 months earlier (industrial gas). Where a threat is "
+                      "already in force, an analyst floor keeps its topic from scoring below a set level until a "
+                      "stated end date, so a month-long crisis does not read as normal.")
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
