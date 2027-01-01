@@ -1,22 +1,22 @@
 {
  "mode": "live",
- "updated": "2027-01-01T06:54:17Z",
+ "updated": "2027-01-01T19:53:56Z",
  "method": "Topic levels compare the last 7 days of matching news articles (GDELT, or Google News headlines when GDELT is unavailable) with the average week of the 4 weeks before. Price levels compare the latest value with its 90-day average (energy) or 12 months earlier (industrial gas). Where a threat is already in force, an analyst floor keeps its topic from scoring below a set level until a stated end date, so a month-long crisis does not read as normal.",
  "topics": {
   "taiwan_strait": {
    "label": "Taiwan Strait military activity",
    "method": "news_volume",
    "source": "Google News (fallback)",
-   "level": 3,
-   "levelName": "High",
-   "last7": 38,
-   "baseline7": 14.8,
-   "ratio": 2.58,
+   "level": 2,
+   "levelName": "Elevated",
+   "last7": 43,
+   "baseline7": 17.5,
+   "ratio": 2.46,
    "capped": false,
    "daily": [
     {
      "date": "2026-11-28",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-11-29",
@@ -32,7 +32,7 @@
     },
     {
      "date": "2026-12-02",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-03",
@@ -40,7 +40,7 @@
     },
     {
      "date": "2026-12-04",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-05",
@@ -56,11 +56,11 @@
     },
     {
      "date": "2026-12-08",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2026-12-09",
-     "count": 3
+     "count": 5
     },
     {
      "date": "2026-12-10",
@@ -76,7 +76,7 @@
     },
     {
      "date": "2026-12-13",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-14",
@@ -84,199 +84,11 @@
     },
     {
      "date": "2026-12-15",
-     "count": 1
+     "count": 3
     },
     {
      "date": "2026-12-16",
      "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "count": 5
-    },
-    {
-     "date": "2026-12-18",
-     "count": 4
-    },
-    {
-     "date": "2026-12-19",
-     "count": 1
-    },
-    {
-     "date": "2026-12-20",
-     "count": 0
-    },
-    {
-     "date": "2026-12-21",
-     "count": 1
-    },
-    {
-     "date": "2026-12-22",
-     "count": 0
-    },
-    {
-     "date": "2026-12-23",
-     "count": 2
-    },
-    {
-     "date": "2026-12-24",
-     "count": 2
-    },
-    {
-     "date": "2026-12-25",
-     "count": 2
-    },
-    {
-     "date": "2026-12-26",
-     "count": 5
-    },
-    {
-     "date": "2026-12-27",
-     "count": 5
-    },
-    {
-     "date": "2026-12-28",
-     "count": 6
-    },
-    {
-     "date": "2026-12-29",
-     "count": 5
-    },
-    {
-     "date": "2026-12-30",
-     "count": 6
-    },
-    {
-     "date": "2026-12-31",
-     "count": 13
-    },
-    {
-     "date": "2027-01-01",
-     "count": 1
-    }
-   ],
-   "articles": [
-    {
-     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcWZLakxHcTlwbXd2UkRKbGRsUEZCN3pRQ0lnX1BXV1NkcEI1aEpqS3d3Z1VMT1VKNFdtM3U5bFdxdkFqX3Z3ODFXODc4U0RuSWt2YTBaQjR5ZjEyVGVkNHdtVXQ1amFHNTFiUk5Pd1pBUFV5bnpQeFVBRFhVeGw1bVFn?oc=5",
-     "domain": "Tri-City Herald",
-     "date": "2027-01-01T02:05:57Z"
-    },
-    {
-     "title": "Pentagon flags China’s Taiwan invasion drills: Winds of war gathering?",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3VadmJxcFBKXzBDbExXQS10QXZTR0FNZi1ycjZLMllwUUZsNW1CeEZEZE51T2FKb05fMVJTVExFYzVZVW0xY1g2TzBsdUhtdlJOOEhmZk5CNy1KcXM1S2dlSGxVazcyc2dJTEtyYlVvamZKZjkwYkZhU24zZF81UkJvVDdEN3ZseDVJU2JQZktqSjR5NXROQTJteHFqbFBVRVFR?oc=5",
-     "domain": "Daily Tribune",
-     "date": "2026-12-31T22:40:31Z"
-    },
-    {
-     "title": "Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLOU9DMDh6dk5CdmNaR1hlQzNZRkxmeWE4dTN6b2laa1NmQmsxUW1Ec21ZQ2QwdU53Yk5sOFktMTM4YW5UaFlDeGk2Q2ZaMHZ3Z2pfRVl1M0ZHNHgtdGk2Qmh5Q2ZHQk5LMUtna1BadXVZNkZoWGdPLXBR?oc=5",
-     "domain": "Taipei Times",
-     "date": "2026-12-31T16:00:00Z"
-    },
-    {
-     "title": "China is preparing to attack Taiwan. Is the world ready?",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWhILTEtY0hpWEd0Mm1jVDVRTTA3X3Ftbk1GY3VYMGFFVmdJUXMzb0cxUEhLNWZoakhic0xES2R6Z0RhWVhVUDVaNjVDSkxMWUVwWVRsVEs3WlB3R29CUHphcE5nWUtYRDREUmRXX0NLbTlCM3VqV3NwQVNUT2ZkaUVGcjh0SU9ZNXhweFVWNkRUTlZ6YTdkVUM1QWZ1d1hsSjNkd2Q5VkNSQQ?oc=5",
-     "domain": "The Independent",
-     "date": "2026-12-31T13:31:00Z"
-    },
-    {
-     "title": "Pentagon Says China Kept Refining Taiwan Invasion Options Throughout 2025",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWFdaaG9zdkg5OEo0Y2VCZFYySkJIWGRaQU9ZbFctdE8zN3VUX2Rua1FSUHJjSG1NOUpqRjhnbEZqTGp2SWpOSkFFdlpISEZrUThyNmFhOURyQzJtSURjcEFBSXk4dThQMWFoMlJyekN5cXN0?oc=5",
-     "domain": "The Defense Post",
-     "date": "2026-12-31T10:01:29Z"
-    }
-   ],
-   "status": "ok",
-   "fetched": "2027-01-01T06:52:06Z",
-   "computedLevel": 3
-  },
-  "shipping_lanes": {
-   "label": "South China Sea and Malacca shipping",
-   "method": "news_volume",
-   "source": "Google News (fallback)",
-   "level": 1,
-   "levelName": "Watch",
-   "last7": 42,
-   "baseline7": 30.8,
-   "ratio": 1.37,
-   "capped": false,
-   "daily": [
-    {
-     "date": "2026-11-28",
-     "count": 1
-    },
-    {
-     "date": "2026-11-29",
-     "count": 4
-    },
-    {
-     "date": "2026-11-30",
-     "count": 6
-    },
-    {
-     "date": "2026-12-01",
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "count": 2
-    },
-    {
-     "date": "2026-12-03",
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "count": 6
-    },
-    {
-     "date": "2026-12-05",
-     "count": 12
-    },
-    {
-     "date": "2026-12-06",
-     "count": 13
-    },
-    {
-     "date": "2026-12-07",
-     "count": 9
-    },
-    {
-     "date": "2026-12-08",
-     "count": 2
-    },
-    {
-     "date": "2026-12-09",
-     "count": 1
-    },
-    {
-     "date": "2026-12-10",
-     "count": 1
-    },
-    {
-     "date": "2026-12-11",
-     "count": 0
-    },
-    {
-     "date": "2026-12-12",
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "count": 0
-    },
-    {
-     "date": "2026-12-14",
-     "count": 5
-    },
-    {
-     "date": "2026-12-15",
-     "count": 6
-    },
-    {
-     "date": "2026-12-16",
-     "count": 8
     },
     {
      "date": "2026-12-17",
@@ -284,11 +96,199 @@
     },
     {
      "date": "2026-12-18",
-     "count": 6
+     "count": 4
     },
     {
      "date": "2026-12-19",
+     "count": 1
+    },
+    {
+     "date": "2026-12-20",
+     "count": 0
+    },
+    {
+     "date": "2026-12-21",
+     "count": 1
+    },
+    {
+     "date": "2026-12-22",
+     "count": 0
+    },
+    {
+     "date": "2026-12-23",
      "count": 3
+    },
+    {
+     "date": "2026-12-24",
+     "count": 4
+    },
+    {
+     "date": "2026-12-25",
+     "count": 2
+    },
+    {
+     "date": "2026-12-26",
+     "count": 5
+    },
+    {
+     "date": "2026-12-27",
+     "count": 5
+    },
+    {
+     "date": "2026-12-28",
+     "count": 6
+    },
+    {
+     "date": "2026-12-29",
+     "count": 5
+    },
+    {
+     "date": "2026-12-30",
+     "count": 6
+    },
+    {
+     "date": "2026-12-31",
+     "count": 15
+    },
+    {
+     "date": "2027-01-01",
+     "count": 5
+    }
+   ],
+   "articles": [
+    {
+     "title": "Is China targeting Taiwan? The Economist predicts armed conflict in 2027",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUtuaTdmQmhNN0NJdmZHVThhS3ZzenV5REVQTE5GMGdKWE84WjRUWDREMVo2Z3dOV2xDU2dQUEZTeENaNk4ybHNLb010dFVBSFhMT25ndE1DajZGWFVLUXlOeDQ3bDltUnRCUWhuX2NxSFVqR3RGM3N0cGZnM2J2WGtObERqSlpHQk15VUJsOHlBVWJidGRPNkc0QWM3TGt4bkpuRElTRUpFOS1kZ0Q4dkpfZWZDZTQ2dUw0cV9rTzlSb0dHdWdVYXlB?oc=5",
+     "domain": "Heraldo USA",
+     "date": "2027-01-01T19:12:00Z"
+    },
+    {
+     "title": "EU Calls Out China Over Intrusions in Waters East of Taiwan, Warns of Risk to Shipping Safety",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BcW1KRXVKMlo1X2dleUdwQ3k0THEweWlJbWlLd2pfS1RuQnQwZjBDV0M2SzNDNlZUbDVJajktdld5MHFHUTh0a190ZkN4MGY0SHR4WjFyczBxTDJSdDJ1bVZKOUdvZVJwelJxZ1RwVUNqaTFiYmZVYTdhdw?oc=5",
+     "domain": "VOCO News",
+     "date": "2027-01-01T14:25:25Z"
+    },
+    {
+     "title": "EU warns China’s activities east of Taiwan put shipping safety at risk",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZER2V1lYWmtxbTFhNnV2TExFNU03QUpGTE1ubDdwMDRWU2sxZ2tERUlLME9RTmQzMTZDREZaTi1zWk9vNTFkWmZjRDV1VG03c2lOUnRYY01SSmJpSGZnLVo2QmQ1LVhkS0ZhWUJqa0Q4ZHRJdDNNdGZBSlJKRUxnTjhPV1hkTkwxN1FmekFiWktha251YTdBdU1nYmR1QkFnZ29UaEVB?oc=5",
+     "domain": "联合早报",
+     "date": "2027-01-01T11:30:49Z"
+    },
+    {
+     "title": "EU warns China’s activities near Taiwan pose risks to regional stability and global shipping",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDFLT2JhN2w0Yl9KMnl5T3lxN0dHQ2Rua0xpZkF0UTdlcktuQVNXUm8wcDVuRWp4LURWN0VuX2E5LXhORVhIMl9ERWZEN2dBZ0Z5TmhfbGhSNEh2UUFkUXRtSHVKMVhRdDAyOUluSTd0ekJrV3phWlhPNW1rOWpiTUZDVHI5Nnp2YVFJeklpY0cxSzNyd0xsbEdObXRBc25fcEluMUI3VG1ybnFMZ3dUdXZDQUw4azc0UlVrQkR1aXdKMmM?oc=5",
+     "domain": "Business Upturn",
+     "date": "2027-01-01T10:56:53Z"
+    },
+    {
+     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+     "domain": "Reuters",
+     "date": "2027-01-01T03:05:02Z"
+    }
+   ],
+   "status": "ok",
+   "fetched": "2027-01-01T19:51:43Z",
+   "computedLevel": 2
+  },
+  "shipping_lanes": {
+   "label": "South China Sea and Malacca shipping",
+   "method": "news_volume",
+   "source": "Google News (fallback)",
+   "level": 1,
+   "levelName": "Watch",
+   "last7": 44,
+   "baseline7": 29.8,
+   "ratio": 1.48,
+   "capped": false,
+   "daily": [
+    {
+     "date": "2026-11-28",
+     "count": 0
+    },
+    {
+     "date": "2026-11-29",
+     "count": 4
+    },
+    {
+     "date": "2026-11-30",
+     "count": 6
+    },
+    {
+     "date": "2026-12-01",
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "count": 2
+    },
+    {
+     "date": "2026-12-03",
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "count": 5
+    },
+    {
+     "date": "2026-12-05",
+     "count": 13
+    },
+    {
+     "date": "2026-12-06",
+     "count": 12
+    },
+    {
+     "date": "2026-12-07",
+     "count": 10
+    },
+    {
+     "date": "2026-12-08",
+     "count": 2
+    },
+    {
+     "date": "2026-12-09",
+     "count": 1
+    },
+    {
+     "date": "2026-12-10",
+     "count": 1
+    },
+    {
+     "date": "2026-12-11",
+     "count": 0
+    },
+    {
+     "date": "2026-12-12",
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "count": 0
+    },
+    {
+     "date": "2026-12-14",
+     "count": 5
+    },
+    {
+     "date": "2026-12-15",
+     "count": 7
+    },
+    {
+     "date": "2026-12-16",
+     "count": 8
+    },
+    {
+     "date": "2026-12-17",
+     "count": 6
+    },
+    {
+     "date": "2026-12-18",
+     "count": 4
+    },
+    {
+     "date": "2026-12-19",
+     "count": 2
     },
     {
      "date": "2026-12-20",
@@ -328,7 +328,7 @@
     },
     {
      "date": "2026-12-29",
-     "count": 10
+     "count": 9
     },
     {
      "date": "2026-12-30",
@@ -336,14 +336,26 @@
     },
     {
      "date": "2026-12-31",
-     "count": 4
+     "count": 5
     },
     {
      "date": "2027-01-01",
-     "count": 0
+     "count": 2
     }
    ],
    "articles": [
+    {
+     "title": "10 aberwitzige Prognosen für 2027",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iVWpxWWktRXBlZTlQcEZSYjdFeGZlLTRkQ3JkckpmTEZsdnBYSTB2dEJSZ1FZNzJVUkd6OXROWmFOQVhOelN3VDZSWlJpcS1rMFdHeFA0WkpRYUJs?oc=5",
+     "domain": "Cryptonews.net",
+     "date": "2027-01-01T16:44:08Z"
+    },
+    {
+     "title": "Crew on Chinese Coast Guard vessel holds flag-raising ceremony to welcome new year",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYnZmcURGUC1rSjBzWkZEWTdDVm5kLWZHQ2twbnc1cVhyc3MxUUN2LVJsNkJNOGMybTFrellxX04xMHdWWWZtNnhSdFcyZUM5dUNFdHozcDExUGJ6SThBMUhvTHJ2VGZVVzk4Y2trS2ZKTDNUdmZDSUxObFAxVTZjWHJyTlVlRlVWakV2SE5yOVdyemh4ZE0waFg1cVh6SnVQdHFyR0RkbE14Q0tlZmlFcVB0ell1UGc4TEtaNnRUYm1XRVUxVmJpSk40cHJQRWs?oc=5",
+     "domain": "巴士的報",
+     "date": "2027-01-01T09:27:00Z"
+    },
     {
      "title": "​Chinese step up patrols near Scarborough Shoal",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYW1iYWRZdUU2UjdNRVVEd0VIU05BOTJBTlR1eTZQdDVhOXBjSjhxa012YlpFQUhyMGZQSnNnS1c0R1lLZHFndmtfeXB6RjlFZ09kc19wOHU0czJxUmJDYWd1RGlTVXc5LTg0VmxTTldqM1BGOGJEdVdFcmFzTjdNZDR2a0ttTHYydExxMk84d1hGd2pfbDFHaFZ0blhGX1BxLVA2RUlkS0szdFnSAbABQVVfeXFMUGVsYTc2eGNZWnVNSk54bTgyOXVWeEczZlYtVGMtS19JYmF0TW95VGY5azdEdk9RRmJyX3JZbktCc1BtaUl1N05yVlFkZk85UXY2eW5Yd2ZQci1wWjBXZ2taMllIQjlKdWhQYlZDY2Z0d05TLVdSbTZiNlJ1am1CUXhNRTU1MHlIWUIxQUJlOXdDZVZydGE5RDVNN1ROY2pIa0drbGxyc2stNVlmTlZaVUc?oc=5",
@@ -361,22 +373,10 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNZXZXLVBDMWpkOV9xTDhySDFPQWdraGsxTm9fS1JLYXo5T3MwOFczcFBEZGZUaGh0MEMzUFR1RUJlZFpSNzhGMmJUZHl6SGhxVGxKQW11VWU?oc=5",
      "domain": "파이낸셜뉴스",
      "date": "2026-12-31T08:17:45Z"
-    },
-    {
-     "title": "National marine test site boosts commercialization of research achievements",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUFJuNjczQ3F0YW9iczlidENlTXctbTdHaTNUakswdnZOLXhqZXJ6UWF1X1FHa0hZOTlERGpWVS1VTVZHMm9YUFdsVEpiU3hVYTJFamIwUTJnNEZqTWQxWnJ3VWtBRk1maldzZ3pFMWlDZFNvYU55ekJNby1iYS1FbEVyblZPZURQT0JCRWlXdUtRUU1hTFdMVW9OYXA4N0JYMzZpMGJSbGROc3FxdE15clV4R2VIczZ2VkFCeU9R?oc=5",
-     "domain": "Big News Network.com",
-     "date": "2026-12-31T02:48:00Z"
-    },
-    {
-     "title": "F-16 fighter jets collide while taxiing at Arizona airport",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWF0WThYZkZfa3FGWUhwX0oyR0M0ODlnb21QUjJtY0hQV29QZ1dSUzNCNHlKYnYwMkJJbjhNaW94ejBFNnhYMzNZVWlISF9vczdIMUhRR2M4MTVBYkktazdYdjk3RWwtd0NDSURSUUM1R0YwcnhxcEZ1ZHRTXzZaX081X1o3ZEFhMEJiZ0V2cE9vTkJPcm9JUzdpTkZyTnR3SUlmQ0wydEVfMkRRMC1fTzdmSnpzcVoxWHJr?oc=5",
-     "domain": "Military Times",
-     "date": "2026-12-30T18:13:56Z"
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:52:28Z",
+   "fetched": "2027-01-01T19:52:05Z",
    "computedLevel": 1
   },
   "hormuz_lng": {
@@ -385,9 +385,9 @@
    "source": "Google News (fallback)",
    "level": 0,
    "levelName": "Low",
-   "last7": 97,
-   "baseline7": 95.2,
-   "ratio": 1.02,
+   "last7": 96,
+   "baseline7": 95.8,
+   "ratio": 1.0,
    "capped": true,
    "daily": [
     {
@@ -400,15 +400,15 @@
     },
     {
      "date": "2026-11-30",
-     "count": 5
+     "count": 4
     },
     {
      "date": "2026-12-01",
-     "count": 20
+     "count": 19
     },
     {
      "date": "2026-12-02",
-     "count": 30
+     "count": 31
     },
     {
      "date": "2026-12-03",
@@ -416,7 +416,7 @@
     },
     {
      "date": "2026-12-04",
-     "count": 9
+     "count": 10
     },
     {
      "date": "2026-12-05",
@@ -428,7 +428,7 @@
     },
     {
      "date": "2026-12-07",
-     "count": 13
+     "count": 14
     },
     {
      "date": "2026-12-08",
@@ -440,15 +440,15 @@
     },
     {
      "date": "2026-12-10",
-     "count": 9
+     "count": 8
     },
     {
      "date": "2026-12-11",
-     "count": 12
+     "count": 13
     },
     {
      "date": "2026-12-12",
-     "count": 11
+     "count": 10
     },
     {
      "date": "2026-12-13",
@@ -460,23 +460,23 @@
     },
     {
      "date": "2026-12-15",
-     "count": 26
+     "count": 20
     },
     {
      "date": "2026-12-16",
-     "count": 23
+     "count": 27
     },
     {
      "date": "2026-12-17",
-     "count": 24
+     "count": 25
     },
     {
      "date": "2026-12-18",
-     "count": 12
+     "count": 13
     },
     {
      "date": "2026-12-19",
-     "count": 6
+     "count": 7
     },
     {
      "date": "2026-12-20",
@@ -484,87 +484,87 @@
     },
     {
      "date": "2026-12-21",
-     "count": 7
-    },
-    {
-     "date": "2026-12-22",
-     "count": 20
-    },
-    {
-     "date": "2026-12-23",
-     "count": 22
-    },
-    {
-     "date": "2026-12-24",
-     "count": 26
-    },
-    {
-     "date": "2026-12-25",
      "count": 8
     },
     {
+     "date": "2026-12-22",
+     "count": 22
+    },
+    {
+     "date": "2026-12-23",
+     "count": 21
+    },
+    {
+     "date": "2026-12-24",
+     "count": 21
+    },
+    {
+     "date": "2026-12-25",
+     "count": 9
+    },
+    {
      "date": "2026-12-26",
-     "count": 14
+     "count": 17
     },
     {
      "date": "2026-12-27",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-28",
-     "count": 5
+     "count": 4
     },
     {
      "date": "2026-12-29",
-     "count": 23
+     "count": 19
     },
     {
      "date": "2026-12-30",
-     "count": 25
+     "count": 23
     },
     {
      "date": "2026-12-31",
-     "count": 28
+     "count": 26
     },
     {
      "date": "2027-01-01",
-     "count": 9
+     "count": 16
     }
    ],
    "articles": [
     {
-     "title": "Six Tankers Catch Fire in Strait of Hormuz, Iran Naval Forces Say",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlJOVlBTcGh3WmRjV2xNVGhYekh3VXBSWU05T1JfR1lZeVh6LXpsSUxxNlh6dFdoT1ptbTZTWTJERS1qbEVqRDBiUWt4cnJXbG01X1A1M196WWZjSTU1LUJ4a1pkbDh6MDVGZ3BtU29hMXFHWklnRzNuU2lHYThzdGpjSlZSNkJZZGl2U29NRWVMSzNQYVNDZmRyZFFXVm9Fa3JLUVZPSnc1Q0o2UnRuRGg2bGRRTlVN0gG-AUFVX3lxTE04WEFpbHJVZDRYaTJ2cTRrMzA2X1ROZlpmV3pCQWFWSGhfdnhQYUl5VV9VQlh3N0wtSXRlVndmZ1JfMVU3UDdjdGtJZkpWVGNfSzVsNGZ2Nk5rSG52WGJCaEtHeXdldk91QVQyMU43VmtremVFM3g5Y3dMcmd6akZ3emhRMnp5ZlduR1VWOXdQMVlaY1FNNEVSNnRaUGhYTmI3MmZ5RjVXa0VUNEtQZ1BjTGtTTThnVzVvY3BjTEE?oc=5",
-     "domain": "Tasnim",
-     "date": "2027-01-01T06:11:19Z"
+     "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGVXYlFwTGRab3lzNWdRMElpdnU5c3NzS1RTQVAya1ZKRmtIZWh0akdkV000NUZXX2w5OHhCMWhqSHI4dGN6WXdiT0lhcFZHNDVLbWk4bHBINFhlTHZJQjhrVU9tUmh4SFFoS3dlREt4X00zTV9ucHplTTU1MnlUak5IcnBscHI4UmdqT3ZGZzhwd2FTTzU2U2ZGNVM?oc=5",
+     "domain": "The Maritime Executive",
+     "date": "2027-01-01T17:14:04Z"
     },
     {
-     "title": "2 Indian seafarers missing after Liberia-flagged tanker attacked near Strait of Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYklwb1hscjZnWFJab2JuUm1MaUJEemZkNmJaZmlNN1h5d1lRdm5Oa3pQRUZMWXdZb3VWamNTZ29ydXZ6Wm9HcVBoT2cxcTFxcDlxWDAzUnhlY1ViNkNFb3BBamZscGM1NjNVbHl1QmExem40R08yb2J4b0Z3blpKMW1YWXJMeDdWQngwTVJwOVJndXF6WU8wdVNnb3J3aTc0SHRaVVNKSVF6X0E3RlZjbUk2dFRpODE4MzlKbDJlX3I0MVdHd1dr?oc=5",
-     "domain": "Anadolu Ajansı",
-     "date": "2027-01-01T05:20:51Z"
+     "title": "Two tankers catch fire in eastern part of Hormuz Strait: Iranian army",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjI5VHlzT0t2LXZ5SVIyZ24zcG85ZlJIQVlsMkE5MlBhNlcxOGZHV3ZEQ1d6dnJkcWZnR0pNUlY2R0s4bXI1QUNaVWJRUjNQVmdFN2E4NGlEbWdycV91bnAzc3lzSTFJNHkyWEVYaVJtVGE2ZXpFZDRSTjVnUlFTV2g2dWtLNnduNWJobWl5N0Z5LXVocmtEQmhHa1pGbnZsODF4ay1n?oc=5",
+     "domain": "Tehran Times",
+     "date": "2027-01-01T17:04:39Z"
     },
     {
-     "title": "Attack on oil tanker in Strait of Hormuz: 2 Indians missing",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlJuUGZ0MHo2UGpoLVY2Z1VEYWluYVl4OV9SYmNDOEFNeTU2dDJUNndvMU5vMXpCWko3TVNDb1duLWRtV2VqeDVnVHRvVWxnT1B1NGk2VVN4ZEpIZDNWdFdvR1FFX3N6NUlrVGRCVTY5ZW1RbTV5THlKYVF0aEdoQ0dGWGFRTDFTcEZpOVZqOWZBcmZOandjTXp1cG5BRldjQlHSAacBQVVfeXFMTmttTUY3RFd4WU11NEpZTmphQzg3dzRuRUQyU2ViN1dmX2x1R2JkNzRVTUtvcWNVS0VFaWlJcjI1NUV1c09rdnVPNFdSbkFPZ1M0U0NkdnJlNDVkbnJ4SWY3NnFpRHhldkk3QXlJWkVhXzdFMkVfejJzRjN1cm5lcU90N0lNMURjN0NOQW1KWmVENV9SSy1QR0dLQXpmbTNsU1N4SnYwZ1k?oc=5",
-     "domain": "Madhyamam",
-     "date": "2027-01-01T04:57:42Z"
+     "title": "Strait of Hormuz shipping traffic remains 75% below pre-conflict levels",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS19yUFJGZVdmY2xnUEFSTXZhbWdURVo0UzluWU5mS2MzVTZfWmFhX2Nud014RWZpcmVMa0ZMWjhOZmRHMDl4NzQ5dlVHTTlUQ1kxN29GX3NLUkx3WXc2VUV5cFZaN0o3ci1hMm9TX21JcTEtX2NtenVlT0xabE5zLWhyZWtSUVBMMHIteld0SEdXblFKMjNfMG1hb1VhTHdQQ2ItT01SQkhuZ3c2anlFMDg5OEjSAccBQVVfeXFMTTFwQnczNmx4LXNlTFBOVXdrb0kwT2pwVVJXeVBqRE5QdHp4UkNUMkwweGlTWXdVMko1NmZ3MVAzaFViRUM0eFd3YlRSSTh2cXdld212ODJqdENqdk1vUFZpMDVjV3U1RVA4WkNGWmphU2dZZ2pEbkwzQUlvZXhwNXlQdjRzMUdyWTE3aHVjamJEYzZtRGFYUC1yWl9oYUdRMERQX3o5Ym5KM3NzQUFwRVM5SnlZZmljOGRjNlctS284SmR4R2lDMA?oc=5",
+     "domain": "Gulf News",
+     "date": "2027-01-01T13:17:16Z"
     },
     {
-     "title": "Major Attack on Oil Tanker in Strait of Hormuz: Two Indian Sailors Missing After Liberia-Flagged Vessel Is Hit",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbHJFcC0zaEV5QlZkWHkxck44QmtybXI3ZnZIZVUxcnhlS0d5T1p3NFBRSXp6S1A5cFBRWUZXMVBoTkRpMUxxOWJ0VFR6TGxPT0NOUXpObndUaDQzWDVhaEtkWDJMc2IxXzkzMTA5LWtSN01GeTZUc2tGUkNfZk85TTBseHhhcWJRUXVzTDUzQ0RqYkEtcDlZZ0x1aEJXb2lXT3lvWldOZTVJSU0zbmYtWG9ibU1jckRIWl95d29IM1hEMklvaG11c3dwdDZVSC1zbDNzLUJqcHJjRnFOOWJRaGtJV29zZUMtQzljMHVkNFR5aTNod1pmZG5kbWNTZk5qZjJyQnVwaw?oc=5",
-     "domain": "Gujarat Samachar",
-     "date": "2027-01-01T04:44:51Z"
+     "title": "Two more Indian crew members missing after tanker struck near Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnE5c3VvWlBMaEVHX0dEeEd6R3BGQXhHZ2JGMjMzVllnQlpfZlVISklyVklvSEdzSWppV1dyQzNOMzZuTHc5MHhoZ3hmcXAwUXRmNWg3UC1tTmI2WkVNSWRHNlBmOVNCY0RTcW1QY0VyZHlRUmc4YS1keVJqOEtvRUV3MGp5a3ozMlFaaWZVWnExOGFCVi10dmVQTEZRb3NCOGpXVWJBdURIWmw5Tk5FNTdsY2hSSlRr?oc=5",
+     "domain": "Arab News",
+     "date": "2027-01-01T12:57:59Z"
     },
     {
-     "title": "Two Indians missing after attack on oil tanker with 13 nationals in Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNE9Nb3lWdGRZV1d6d1I4QkpEYTVXRk1JMUZ4N2JUTGJzR2NURG1MdmFVRlZBZ2FNTU4tcHNFaE5yRzJlSmdnUm92RndlUTRYZVlGbXB4NXRhTGhvUEpkaDBWdHFoRURuYV9kcnRISEtsUEc4NURvSkxlRnhwbDJIVkRiM2JvS3gwVmtJTnhfakxyazZ2QjNJendTMGpLNmdXbEtoY1dDU1JmZ2ZOQmxjLXg3R2dUenh5OTV1NHR5MNIBwgFBVV95cUxQU1d2VFoyc2dJY2JRM0lzOENPN2U1WTZ6S244YTVTVU9QTzY0ZFBQcXVHR3V4U19PRUF4QUlGcFBFMDhGTFlLcnVyVDlGcWwwQzFaN0s1Nnl1TmlwQ2xXdl9aRkR2cEhEYllMNUxUaFJ0NjlhSWRUM0ZjbzN0NUhnU1hnNGE4ZHRmU0FZNzFtRkRvXzczbTVZTGdVaWJMUU9mRzJEOWxyUENJdElOQ1lfbi04OUY5eGFnU2hWcmxySnVBQQ?oc=5",
-     "domain": "Rediff.com",
-     "date": "2027-01-01T04:07:22Z"
+     "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ00wZDZWRTZra3hkNkNaeXhmUi1WUlYyOVhGUTRZOEU0UkdEd0VsbVgyejBqYTdHZkRYTlVIc1h6b3dtQW9reTN2NlQ4U29UZlNOOGowZ0ZIMzZjazJRSzRUMmc3cC12TGVPcW9zX1NZV2hfMlJhS0pDRE9KeXloRi1CdFdWNHBCNE9RY25wM05YbjdLb1dla09ibHVHMGo4RW9PUWFHSFVRc1Y2dnRQRlByWHM3X3Z3RUM5V05pSl8zSHhhQ0lvRVdhbENiMUh5Tjhz?oc=5",
+     "domain": "NewsCord",
+     "date": "2027-01-01T12:34:56Z"
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:52:50Z",
+   "fetched": "2027-01-01T19:52:28Z",
    "computedLevel": 0
   },
   "us_export": {
@@ -573,9 +573,9 @@
    "source": "Google News (fallback)",
    "level": 2,
    "levelName": "Elevated",
-   "last7": 80,
-   "baseline7": 91.2,
-   "ratio": 0.88,
+   "last7": 84,
+   "baseline7": 90.8,
+   "ratio": 0.93,
    "capped": true,
    "daily": [
     {
@@ -616,23 +616,23 @@
     },
     {
      "date": "2026-12-07",
-     "count": 15
+     "count": 16
     },
     {
      "date": "2026-12-08",
-     "count": 23
+     "count": 22
     },
     {
      "date": "2026-12-09",
-     "count": 26
+     "count": 28
     },
     {
      "date": "2026-12-10",
-     "count": 17
+     "count": 16
     },
     {
      "date": "2026-12-11",
-     "count": 10
+     "count": 9
     },
     {
      "date": "2026-12-12",
@@ -648,19 +648,19 @@
     },
     {
      "date": "2026-12-15",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-16",
-     "count": 6
+     "count": 4
     },
     {
      "date": "2026-12-17",
-     "count": 45
+     "count": 46
     },
     {
      "date": "2026-12-18",
-     "count": 16
+     "count": 17
     },
     {
      "date": "2026-12-19",
@@ -668,63 +668,75 @@
     },
     {
      "date": "2026-12-20",
-     "count": 2
+     "count": 3
     },
     {
      "date": "2026-12-21",
-     "count": 15
-    },
-    {
-     "date": "2026-12-22",
-     "count": 34
-    },
-    {
-     "date": "2026-12-23",
-     "count": 16
-    },
-    {
-     "date": "2026-12-24",
      "count": 13
     },
     {
-     "date": "2026-12-25",
-     "count": 9
+     "date": "2026-12-22",
+     "count": 30
     },
     {
-     "date": "2026-12-26",
-     "count": 5
+     "date": "2026-12-23",
+     "count": 19
     },
     {
-     "date": "2026-12-27",
+     "date": "2026-12-24",
      "count": 14
     },
     {
-     "date": "2026-12-28",
-     "count": 33
+     "date": "2026-12-25",
+     "count": 10
     },
     {
-     "date": "2026-12-29",
+     "date": "2026-12-26",
+     "count": 4
+    },
+    {
+     "date": "2026-12-27",
      "count": 15
     },
     {
+     "date": "2026-12-28",
+     "count": 32
+    },
+    {
+     "date": "2026-12-29",
+     "count": 16
+    },
+    {
      "date": "2026-12-30",
-     "count": 8
+     "count": 9
     },
     {
      "date": "2026-12-31",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2027-01-01",
-     "count": 0
+     "count": 3
     }
    ],
    "articles": [
     {
-     "title": "Congress Passes Chip Restrictions. Here’s How China Could Respond.",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFBVTzdQMGt5LTg3RHVKdUVrb1U2RWJVcjRLbTZuNEx5NWV3RWczaUc2TmNnVk1abmd4VnhJRE41ZnREc3hTaG9tNk1YclVEZk5YM3lxU0puSXlyNTBvTUMxTlFDdld0bldfYjhXUjl1WlFYQWhJR3gwWDFCWGFwS0tmMTQzYUVMLTluaFdrTkRIbThjUWFFbncxLWo?oc=5",
-     "domain": "Barron's",
-     "date": "2026-12-31T10:16:07Z"
+     "title": "How the new US chip law could hit China, Nvidia and global trade",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpMRldENk1OT3pFV3FHY1hDY01VTU1LRndnR0NGMm5MUG5vSGt3UVlYTXFOZzBEWlBfRFVNNHN6bmtoWGxjR1BZZ05fUnl6dmZ4eHZpRE5OTlY0amF6Nl9faEFQcW4tQXI1T20tZ3lNVDJ0QTdScWR5SVhyV1hEWG9BMnVUYVRmZkIxWmlJVHRkN0NvOXg1R3E2VW1ISkI3TXRSeHJlb1R6bTY4ckxKZVRVd1ZxdE3SAb4BQVVfeXFMT2puN0tqdDc3UDgtZlZDRzVhMThIQkhyZEFaekZULTBGeWstOXpvNFd2bnJRRFdPMEZyaklYTE12Nm9LY3hvNERLQkNBQ1FkbjBIRVp3SUZBZGxUbGZRLXRsWjREbDVCMHlTdlotRExjRVFpcjEtYm54NVJyZV9PMHlhekRmOUcwekpJTk9Xa280Sm5GZEl1dlhaTnk0SFlvcnZ3ZnpKWmlsZ3pMcHNLeWYwcTFwZU9BVG9PY29IQQ?oc=5",
+     "domain": "The Financial Express",
+     "date": "2027-01-01T17:06:25Z"
+    },
+    {
+     "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUlZVlozVk1xcFFiTFQ0TkJjWjR6U3hid2UyM2hHalFZWXozem5ZYTBKaGNvU09OZ0NaemVaQ2FLTHNaeElmdUt6cllQMFZpN1VRRkpTQ0JjU2RYcVJkTzVyQUxuOE5GQThILXh3RTJaMGdvd3FxSDhLMUxVVllQMFBJRF9rR0NBRUt1R0EtaE5idEprdURnNExuSzE2VHVKY1RvN2NWQzBmRTRQbmlTY29n0gFWQVVfeXFMTWZiVDJXU2dUdXN5ZE5WX2JSaTRpR2p2TVdvTG54aC0tZ0RYbXFta2phZXhrUDg5RVNhWGVTY2daSURFdGtlWTdkUUROZTRHdnlTaDhwZVE?oc=5",
+     "domain": "Dunya News",
+     "date": "2027-01-01T15:11:51Z"
+    },
+    {
+     "title": "Key facts: NVIDIA sales up 103%; board probes Huang; U.S. probes alleged China diversion",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd0c2bm4yellFMkYxUXl5VlRUbEc5MW13em9HdTctcWQ5MzZKTERDZk5nSS1jTTU0X09xNl9PQ09Tek1DNENHcE00UUV1UXR5WnE2Z2UwWUJZWGdkYkhfUkwxdTJlcFdPTjhNelNHUUhEenpKMno3b2hjT0pkV3FKeGVreUx0N090Zm1CaEpCa0twUk5KZ2Y2b1NkVHBPZnBkbkNLS1Jra2M2Mkg1QjBMZTJaSy0xanh3Z1JFMDRSSUNLbzBrbGlJbUdXTWluLWhlT0l6RWtleVZSdHRJTHc?oc=5",
+     "domain": "TradingView",
+     "date": "2027-01-01T08:00:00Z"
     },
     {
      "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
@@ -737,22 +749,10 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelRyVWVqNVFqNXRYejlKR3ZzN0NDMjFzdi1uVFNtUEVOUUM1cFhfUGFESF9VYURqYlZRWEVaTkhzRFF6X0JucEZOZkNTdWtnbHpDV1ZncUtidGJxUDI2U2lMR1M1YTV2LXNvUzBHVEppNi1MY0xCV0NZR1IyRDdoY2ZlZ1dNS3Q0N1hhNF8yd2hqXzdLczV0NFppQ2xZbjZ0ekgtcXFBVk5UUQ?oc=5",
      "domain": "NewsBytes",
      "date": "2026-12-31T03:53:09Z"
-    },
-    {
-     "title": "China Likely to Implement Phased Retaliation Against U.S. Semiconductor Export Controls",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yeUIxRlotaEJaY3dfMzZmOFRVRjd2aThOWlJrdktxdkFRQVJ2Z0JOY2RDeXI2eHhwM2NMSXhGbTRBU1F6YUx4Y0tUUnBpbC1WNEJyWGNkY2lNczVncE1NTFln?oc=5",
-     "domain": "재경일보",
-     "date": "2026-12-31T03:35:03Z"
-    },
-    {
-     "title": "Chip export controls draw investor focus as Cuba concerns recede",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oanBaRlpPX1ZTSmxqTVN5cWxMTThaR2pNYVBJZ0I3UXNEYzd3WERDRHJzVHNmUGlsck52WFRUallzd3VPajdKdWlRWGdKRWpHcnluRnpFdGhIUQ?oc=5",
-     "domain": "TOKENPOST",
-     "date": "2026-12-31T02:40:00Z"
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:53:13Z",
+   "fetched": "2027-01-01T19:52:51Z",
    "computedLevel": 0,
    "floor": {
     "level": 2,
@@ -767,9 +767,9 @@
    "source": "Google News (fallback)",
    "level": 2,
    "levelName": "Elevated",
-   "last7": 42,
-   "baseline7": 56.8,
-   "ratio": 0.74,
+   "last7": 45,
+   "baseline7": 56.5,
+   "ratio": 0.8,
    "capped": true,
    "daily": [
     {
@@ -782,11 +782,11 @@
     },
     {
      "date": "2026-11-30",
-     "count": 11
+     "count": 10
     },
     {
      "date": "2026-12-01",
-     "count": 14
+     "count": 16
     },
     {
      "date": "2026-12-02",
@@ -798,7 +798,7 @@
     },
     {
      "date": "2026-12-04",
-     "count": 5
+     "count": 4
     },
     {
      "date": "2026-12-05",
@@ -814,11 +814,11 @@
     },
     {
      "date": "2026-12-08",
-     "count": 11
+     "count": 10
     },
     {
      "date": "2026-12-09",
-     "count": 8
+     "count": 9
     },
     {
      "date": "2026-12-10",
@@ -830,11 +830,11 @@
     },
     {
      "date": "2026-12-12",
-     "count": 3
+     "count": 4
     },
     {
      "date": "2026-12-13",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-14",
@@ -842,15 +842,15 @@
     },
     {
      "date": "2026-12-15",
-     "count": 13
+     "count": 11
     },
     {
      "date": "2026-12-16",
-     "count": 7
+     "count": 6
     },
     {
      "date": "2026-12-17",
-     "count": 5
+     "count": 7
     },
     {
      "date": "2026-12-18",
@@ -862,7 +862,7 @@
     },
     {
      "date": "2026-12-20",
-     "count": 0
+     "count": 1
     },
     {
      "date": "2026-12-21",
@@ -882,7 +882,7 @@
     },
     {
      "date": "2026-12-25",
-     "count": 6
+     "count": 5
     },
     {
      "date": "2026-12-26",
@@ -890,7 +890,7 @@
     },
     {
      "date": "2026-12-27",
-     "count": 4
+     "count": 3
     },
     {
      "date": "2026-12-28",
@@ -898,55 +898,55 @@
     },
     {
      "date": "2026-12-29",
-     "count": 10
+     "count": 9
     },
     {
      "date": "2026-12-30",
-     "count": 6
-    },
-    {
-     "date": "2026-12-31",
      "count": 8
     },
     {
+     "date": "2026-12-31",
+     "count": 7
+    },
+    {
      "date": "2027-01-01",
-     "count": 0
+     "count": 4
     }
    ],
    "articles": [
     {
-     "title": "Reuters: China weighs rare earth export ban over US chip legislation",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80UjBEYk0tS3g3cl9pZ094YlFpU3dEaWNrSGhPQ095dXdNSF9OX2tSRGtJZm5PdC1KdE1pdTY5RUVDQQ?oc=5",
-     "domain": "Digg",
-     "date": "2026-12-31T19:12:15Z"
+     "title": "U.S. Chip Export-Controls Bill Set to Become Law Friday on China",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS0xjSTZiLXUyRGszMU5aZDJxSTNYSmJvOTdyVGZkVHZ3VXJSem1MZXRUNnMwaUZHTU91RWZManF3SGh6SDJrUWFVY2h5YVhhNmJRN2hiUXJRd29DU1dTcTd3NjBudEVnV3NLU0FXRnhjWG93NkR2MUZ1ZUdhTzhQZHBWTWN0MVZJVDJua2Y5bUk3T21Sa3JaMklmZXJKWDRhYnlQRHdlOW83ODA5dEJFUnZrTU5zb0ptRTJxT05RYUJiZw?oc=5",
+     "domain": "ClashReport",
+     "date": "2027-01-01T17:46:00Z"
+    },
+    {
+     "title": "Japan funds seabed rare-earth push as China tightens mineral export controls",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjBCMS0xeG9jbDJiYjF6Qm53R05fT0Q4dVJCaXpSNFU4NlUtcnd5VkZiZlMzTUNYbFBNNlcyUmZFSG5IaUMzYVhwNHhGM0ZLa2NfZndzemhYVE9VbkZUTnI1TU1hcUR3TE5QYlYzWTNVNG8wZXFMaThLN2Y2UmVhcW9lc3A4ejVRampLZVBJWlRfU1dmVTFJLVAtNXVmancz?oc=5",
+     "domain": "dukagjini.com",
+     "date": "2027-01-01T14:30:32Z"
+    },
+    {
+     "title": "USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzZ2d2ZmWTdvTGZ1eFd1WDVJQzNXLUR5OExDU0hablJKVHNrSDdWOUhTcUFfTmgwaWZjZ3ZEWkwzZVcwNDAxa281Ty1ldE1xa0pZbWJzblY1SUZ6d3h2XzV1MXpHbEJXb0VITzVaOGdpRWY2Q2tYci1fNVFVRENMTENJbTU1c2c3dy1JSEtPNUt1WGhpclgzdlRKMmVKRlhSTTBZVTFhTTJqeFExdVNYc2dnYlZDRkdsc1VkajBYUzY5UG5XQnpQZWxUR2ZHVWVOS2NhUkdlYmg4M3FoNWE4?oc=5",
+     "domain": "Stocktwits",
+     "date": "2027-01-01T11:27:50Z"
+    },
+    {
+     "title": "The Chokepoint Trap: Why America’s New AI Chip Law Could Backfire On Its Own Supply Chains",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDdqV2ZNLXk2RFRUMFpFWGNxZ0NFdENRQi0zeWwzcmFoUjhrWHdCRmFmYkl3bHF1dXEya1R5TlVWVU9FdkhWZTNTX2paVkhrWGlXVkdyTGZudl84akMxNmNkMWhudW9UZEkydDJFTXBjbkkxX1dKR1hOODQ2Q1VHYlIzWmZkS2dFOFRxMlVWUU9qcEhDdEhiQ2dKdHNiZkNFV0VBWFRBMndwN19lWTYtVHZkSVctM05aSjhYb3BuQ2RmczFVZ2fSAdMBQVVfeXFMUFlMLTdMbWRNeTg3MUl1c1NSVDVwQllLdkJJQVhHN3JVY2dnQl9TQUdxaXRFOExsNVN1d2JocUNvTmR0YTNrcDd6anY2OE5MN0FNejB6TmJpWWxtUjdjcmU4aHZkRkJtdlZrUEdhUjZEbUpjTUtxUHc1OW5vNWZKczhHWkNYNnpadkVfa1VvSzEtM0hjZjVWYlB0U09HT3ZfYm9nQVdMbnkxSzVhZzNpSFBhWkJGTXIwT29LRGVTM3JENkVHM3dGd2szbUhKenlEaDVwOA?oc=5",
+     "domain": "Outlook India",
+     "date": "2027-01-01T09:23:35Z"
     },
     {
      "title": "China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2p2ckpJM2lscC1NOVEyNUItajBVNHY0VnZ2ZWlrU3V6NUZnSkFVN1JYaGNXdU5mNjMzSE9KZ2dPQ3Z6Nm91OFA1R3g1NmZ2MzVOMFRFd0dCOVBuZVNpeFJHTHZiV2NkcFNtZFpQQUhDOTlNWTF3S19MRWUtSml6OVZQUFNMWXpheGg4U0Q0eWdsS04zNHg5ZUhsY293ZUlOWVV3amFYcU9NY2gwOVNUd2xWVW03a3VaRFBONmZNVDd2REJxeUU2amJjRXZLMzcycEVmUi1zNEdXN1lRYUE?oc=5",
      "domain": "TradingView",
      "date": "2026-12-31T16:55:57Z"
-    },
-    {
-     "title": "Is the China-US Trade War About to Restart?",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3d3Si00V3BMY2tFdnhwVkxaeG50Vzd2VUo2dy05T3M3UmNXSy00eEdFc2I1cUwwTUs4TFEyTkViTVdEc1dqX3NjQlBkRUhDT0UxbmtMTTZIR3Rtb3pBWnV0cjBXZ1FkZDc2WlVQTXlMOXBTZWN3OFd2QUhVanlpdQ?oc=5",
-     "domain": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-     "date": "2026-12-31T14:43:22Z"
-    },
-    {
-     "title": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb1dRVWZKQ2IxUWNHZ3JPcVRZOE5DNzFOQW1JMndweVpPU0hQZEFpZXFManNnSk9iTmVfZmZ6Um9ubFRXUi1pdUg0LTNydjFZZ2FhUkdfSXZyOXdidGszb1lzSTRSZkZYQVhBUUlxVm03cFRBVVduRlVlYUVaajNLTl9UckRkclFiV1NGaTVaVGRXcDQzUHZ6LXdkWHBtdXhqZ004b2R0OGpJTHBGX1pWM2tTeTZZMjJXNjBlR3VyQVFvbl9wdThGQmo3RFNxSzlGRkJJTjBVQQ?oc=5",
-     "domain": "The Star",
-     "date": "2026-12-31T09:08:00Z"
-    },
-    {
-     "title": "China rare earth export curbs: response to US AI chip law",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2phd3NCZFNIMnZSVFJ5d0wzUkFZUFh1Z2xrLWZDanp6RzlfT1B5WkJ2cHloM2tzbU1mTkRnVEtfY2dRWHY0ckVfa0lNSGRKQmRyVGpUc2lyM1l2c3NjR05VZjhPcm9PbTRoUGw3VkwxTGxteGE4ZUlJYTNJWnV2V0lNRFZBMHctRUk4N0dXWE1qM1IwejhRYlIxWFkyTFVBa3RSUnptZ2VXb0lnbVRDSTJWWnliSXR4UnROdndNWU9NV2JOcUNNZ19XcnJEV3hNOXF6NjBKMGk?oc=5",
-     "domain": "Business Upturn",
-     "date": "2026-12-31T07:11:54Z"
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:53:35Z",
+   "fetched": "2027-01-01T19:53:13Z",
    "computedLevel": 0,
    "floor": {
     "level": 2,
@@ -962,8 +962,8 @@
    "level": 0,
    "levelName": "Low",
    "last7": 2,
-   "baseline7": 3.8,
-   "ratio": 0.53,
+   "baseline7": 4.0,
+   "ratio": 0.5,
    "capped": false,
    "daily": [
     {
@@ -1024,7 +1024,7 @@
     },
     {
      "date": "2026-12-12",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-13",
@@ -1109,20 +1109,20 @@
    ],
    "articles": [
     {
-     "title": "Helium Ion Microscopes Market Growth by 2035 as Advanced Semiconductor Inspection Needs Expand",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0ZtWlRqNjJTMDJqZV9oV1RWYnd4d1NCbGoya05lRnFpdXZiLUJKbDV0Qy1pWDdyZ3VuU3d3OVdDOEFpXzYteGJlZ2VicE1HYU95Z2x2MHJEWWJTNnpjQllTVXViY1JGd2xmbGF1OTI2RXpiSFhidElZMWZ2MUZrU0hBeWhEdzVFUml0UThYNEktX3VoRHd6WXRXLUlpMmtmQjl0aE05bjQzeUthOXEwS0ZfazNMbDk0QWw4OU8wSlIzUQ?oc=5",
-     "domain": "IndexBox",
-     "date": "2026-12-31T11:46:18Z"
-    },
-    {
      "title": "US Helium Prices Expected to Ease Further in Early 2027 Amid Improving Global Supply and Easing Middle East Tensions",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlctSEhvbXJuUHBpRk0tWk5ud2ZoM2VlVzJyMzlfLWNFRjI2Z2duQXU4dl9uSUdGTF95aFdaQUcyN0diU1ZEaEo3OUxYXzJJaEljQS1ydWEtd1BpWERGTUU3aGlTZmc5NTdiNFZqbTBfZm5Ta01DekRfOFNkT203SzE2M1MyTi1aWXMzekxDdEVqWVNCeVJBUHVQS2M2NWZ6b1FXdUZ0TUwyZ3hLWXUySlUtWG1YSmJyUXhIVDZPVGpOXzdWQmNJb1VoWHUwMXQ5a3JiekZlYll2ZUE?oc=5",
      "domain": "ChemAnalyst",
      "date": "2026-12-31T09:51:28Z"
+    },
+    {
+     "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
+     "domain": "ABC News - Breaking News, Latest News and Videos",
+     "date": "2026-12-31T02:06:08Z"
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:53:56Z",
+   "fetched": "2027-01-01T19:53:35Z",
    "computedLevel": 0
   },
   "taiwan_quake": {
@@ -1132,7 +1132,7 @@
    "level": 0,
    "levelName": "Low",
    "last7": 0,
-   "baseline7": 2.2,
+   "baseline7": 3.2,
    "ratio": 0.0,
    "capped": false,
    "daily": [
@@ -1214,15 +1214,15 @@
     },
     {
      "date": "2026-12-17",
-     "count": 3
+     "count": 2
     },
     {
      "date": "2026-12-18",
-     "count": 0
+     "count": 4
     },
     {
      "date": "2026-12-19",
-     "count": 1
+     "count": 2
     },
     {
      "date": "2026-12-20",
@@ -1279,7 +1279,7 @@
    ],
    "articles": [],
    "status": "ok",
-   "fetched": "2027-01-01T06:54:17Z",
+   "fetched": "2027-01-01T19:53:56Z",
    "computedLevel": 0
   }
  },
@@ -1397,7 +1397,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:50:45Z"
+   "fetched": "2027-01-01T19:50:19Z"
   },
   "henry_hub": {
    "label": "Natural gas, Henry Hub spot",
@@ -1896,7 +1896,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:50:46Z"
+   "fetched": "2027-01-01T19:50:19Z"
   },
   "brent": {
    "label": "Brent crude oil spot",
@@ -2395,7 +2395,7 @@
     }
    ],
    "status": "ok",
-   "fetched": "2027-01-01T06:50:46Z"
+   "fetched": "2027-01-01T19:50:19Z"
   }
  },
  "deadlines": [
